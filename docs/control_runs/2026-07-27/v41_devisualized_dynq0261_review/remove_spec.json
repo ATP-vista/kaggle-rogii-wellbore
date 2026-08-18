@@ -1,0 +1,32 @@
+[
+  {
+    "raw_index": 29,
+    "source_sha256": "334a5a47ad750ddd001713a8640742b02f1f5e8659b546ec4833d5b526c98d85",
+    "reason": "删除 fig_overview/fig_correlation/fig_drift_tail 三个纯绘图函数定义；不参与预测"
+  },
+  {
+    "raw_index": 30,
+    "source_sha256": "a9d0989871be8a9981e3c1ecb566b8b81f83a20835fe858907803c00e5b32c2e",
+    "reason": "删除上述绘图函数的 DEMO 调用点"
+  },
+  {
+    "raw_index": 33,
+    "source_sha256": "ed85dcab051738630d68fc974d18d81cd961424cbeaa3dff899196842c76853b",
+    "reason": "删除 fig_tracker_vs_truth 的纯绘图调用点"
+  },
+  {
+    "raw_index": 39,
+    "source_sha256": "6e7911f07c18ec0af9a8e2294ee85675c4141f64d35f40a057c4d23243a8a52d",
+    "reason": "删除 fig_results 定义及调用；仅显示固定 ablation 图"
+  },
+  {
+    "raw_index": 51,
+    "source_sha256": "2503805529c758d097a161ff1e1783d6773b55136c2ab10c8220e8f9dd74a8ea",
+    "reason": "删除 DYNQ0261 之后默认关闭的逐井 full-stack CV/report 循环，彻底消除误启风险"
+  },
+  {
+    "raw_index": 55,
+    "source_sha256": "790999014bcaece2f78baa306eaa6cc6ebd114ab0970f2cdf1e927aedbddc012",
+    "reason": "删除 14989 字符逐井视觉 appendix；submission.csv 在此前已定稿"
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "development_only": {
+    "metrics": {
+      "prediction_0": {
+        "nan_or_nonfinite_rows": 0,
+        "pooled_rmse": 12.629788765693668,
+        "rows": 2872073
+      },
+      "prediction_1": {
+        "nan_or_nonfinite_rows": 0,
+        "pooled_rmse": 12.928467298048998,
+        "rows": 2872073
+      },
+      "prediction_2": {
+        "nan_or_nonfinite_rows": 0,
+        "pooled_rmse": 12.907399075049241,
+        "rows": 2872073
+      },
+      "prediction_3": {
+        "nan_or_nonfinite_rows": 0,
+        "pooled_rmse": 12.290365155289223,
+        "rows": 2872073
+      },
+      "prediction_4": {
+        "nan_or_nonfinite_rows": 0,
+        "pooled_rmse": 12.143858481204594,
+        "rows": 2872073
+      },
+      "prediction_5": {
+        "nan_or_nonfinite_rows": 0,
+        "pooled_rmse": 12.037217137825744,
+        "rows": 2872073
+      },
+      "prediction_6": {
+        "nan_or_nonfinite_rows": 0,
+        "pooled_rmse": 11.343074719062459,
+        "rows": 2872073
+      },
+      "prediction_7": {
+        "nan_or_nonfinite_rows": 0,
+        "pooled_rmse": 11.808749077605487,
+        "rows": 2872073
+      },
+      "proxy_prediction_mean": {
+        "nan_or_nonfinite_rows": 0,
+        "pooled_rmse": 11.89259663378621,
+        "rows": 2872073
+      }
+    },
+    "rows": 2872073,
+    "target_alignment_max_abs_diff": 0.0,
+    "unique_ids": 2872073,
+    "wells": 593
+  },
+  "metadata_csv": {
+    "columns": [
+      "well",
+      "id",
+      "target",
+      "last_known_tvt",
+      "md_since",
+      "pf_ancc",
+      "aug_k"
+    ],
+    "covers_all_773_training_wells": true,
+    "rows": 3783989,
+    "unique_wells_structural_only": 773
+  },
+  "npz": {
+    "arrays": {
+      "predictions": {
+        "dtype": "float32",
+        "shape": [
+          3783989,
+          8
+        ]
+      },
+      "target": {
+        "dtype": "float32",
+        "shape": [
+          3783989
+        ]
+      },
+      "val_indices": {
+        "dtype": "int64",
+        "shape": [
+          3783989
+        ]
+      }
+    },
+    "keys": [
+      "predictions",
+      "target",
+      "val_indices"
+    ]
+  },
+  "output_parquet": {
+    "bytes": 80774541,
+    "mtime_utc": "2026-07-25T11:13:17.589184+00:00",
+    "name": "proxy_control_thbdh_dev593.parquet",
+    "sha256": "fae8c322069b987ee971c067b907e6bcda7b08f294442bd92efa9e85e7669862"
+  },
+  "proxy_definition": "Mechanical row mean of 8 unidentified OOF prediction columns.",
+  "safety": {
+    "lockbox_exclusion": "Applied as the first operation on every Arrow record batch; targets and predictions were accessed only at development indices.",
+    "lockbox_status": "sealed",
+    "lockbox_wells_in_output": 0,
+    "np_load_allow_pickle": false,
+    "third_party_pickle_or_torch_loaded_locally": false
+  },
+  "source_date": "2026-05-11",
+  "source_files": [
+    {
+      "bytes": 92714112,
+      "mtime_utc": "2026-05-11T12:09:29+00:00",
+      "name": "oof_val_predictions.npz",
+      "sha256": "00974b89e4b552571a96b468fc795653fcfb611ed47b98de5727188c380bd43e"
+    },
+    {
+      "bytes": 237088030,
+      "mtime_utc": "2026-05-11T12:09:36+00:00",
+      "name": "oof_val_meta.csv",
+      "sha256": "0ea94c3f4e22f19a2ecc57dee9fb7004f9c81e108596c0940f6f297504f8ca53"
+    }
+  ],
+  "source_label": "[\u516c\u5f00][\u4ee3\u7406]",
+  "status": "proxy only; must not be treated as formal rho"
+}

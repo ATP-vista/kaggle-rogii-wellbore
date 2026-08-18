@@ -1,0 +1,298 @@
+{
+  "source_notebook": "docs/control_audit/2026-07-25/private_kernel_control_oof_arnav/rogii-control-oof-arnav-private.ipynb",
+  "source_notebook_sha256": "07c6703cd35fd1cf78272b09d199741b9f823510612d5e6e52ce51b9a781b7df",
+  "source_code_sha256": "b1b84011fe0dbeaf13419c1045ff03ab5bfb429c0020fe267ad01369cab9203e",
+  "built_code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+  "diff": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/notebook_code.diff",
+  "diff_sha256": "499070a72cd0deee077e4630a23250948fdd4edfc3bac8e1e3b332ac5d44380a",
+  "run_count": 6,
+  "metadata_fidelity": {
+    "docker_image": null,
+    "enable_gpu": true,
+    "dataset_sources": [
+      "phongnguyn23021656/koolbox-offline",
+      "nina2025/rogii-03",
+      "pilkwang/rogii-model-package",
+      "thbdh5765/rogii-v10-fresh-artifacts",
+      "yuki16/rogii-model-package",
+      "fleongg/rogii-claude-models-pub",
+      "needless090/rogii-tabicl-mirror",
+      "ravaghi/wellbore-geology-prediction-artifacts"
+    ],
+    "kernel_sources": []
+  },
+  "changes": [
+    {
+      "cell": 2,
+      "change": "embed authoritative dev593 IDs and zero-submission boundary"
+    },
+    {
+      "cell": 14,
+      "change": "filter three model-package train enumerations to dev593"
+    },
+    {
+      "cell": 16,
+      "change": "construct spatial imputers from dev593 only"
+    },
+    {
+      "cell": 17,
+      "change": "force feature rebuild and restrict OOF feature/training rows to dev593 before raw-file reads"
+    },
+    {
+      "cell": 20,
+      "change": "refit LightGBM on dev593 so artifact OOF rows from sealed wells are never loaded"
+    },
+    {
+      "cell": 21,
+      "change": "refit CatBoost on dev593 so artifact OOF rows from sealed wells are never loaded"
+    },
+    {
+      "cell": 25,
+      "change": "verify exact dev593 OOF coverage and stop before submission cells"
+    }
+  ],
+  "c_lockbox_access": "none",
+  "competition_submit_authorized": false,
+  "runs": [
+    {
+      "run": 1,
+      "slug": "jinzhouli/rogii-round5-c1-dev593-r1-20260729",
+      "upload_dir": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/run1/kernel_upload_v1",
+      "notebook_sha256": "421c13f7f94b4b5b2eeac189cb5681f6c829d66ee6428138b804bf3c776de2f1",
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "metadata": {
+        "code_file": "rogii-round5-c1-dev593-r1-20260729.ipynb",
+        "competition_sources": [
+          "rogii-wellbore-geology-prediction"
+        ],
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "enable_internet": false,
+        "enable_tpu": false,
+        "id": "jinzhouli/rogii-round5-c1-dev593-r1-20260729",
+        "is_private": true,
+        "kernel_sources": [],
+        "kernel_type": "notebook",
+        "language": "python",
+        "machine_shape": "NvidiaTeslaT4",
+        "model_sources": [],
+        "title": "rogii-round5-c1-dev593-r1-20260729",
+        "keywords": [
+          "private-diagnostic",
+          "round5-c1",
+          "dev593-only",
+          "zero-submission"
+        ]
+      }
+    },
+    {
+      "run": 2,
+      "slug": "jinzhouli/rogii-round5-c1-dev593-r2-20260729",
+      "upload_dir": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/run2/kernel_upload_v1",
+      "notebook_sha256": "421c13f7f94b4b5b2eeac189cb5681f6c829d66ee6428138b804bf3c776de2f1",
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "metadata": {
+        "code_file": "rogii-round5-c1-dev593-r2-20260729.ipynb",
+        "competition_sources": [
+          "rogii-wellbore-geology-prediction"
+        ],
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "enable_internet": false,
+        "enable_tpu": false,
+        "id": "jinzhouli/rogii-round5-c1-dev593-r2-20260729",
+        "is_private": true,
+        "kernel_sources": [],
+        "kernel_type": "notebook",
+        "language": "python",
+        "machine_shape": "NvidiaTeslaT4",
+        "model_sources": [],
+        "title": "rogii-round5-c1-dev593-r2-20260729",
+        "keywords": [
+          "private-diagnostic",
+          "round5-c1",
+          "dev593-only",
+          "zero-submission"
+        ]
+      }
+    },
+    {
+      "run": 3,
+      "slug": "jinzhouli/rogii-round5-c1-dev593-r3-20260729",
+      "upload_dir": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/run3/kernel_upload_v1",
+      "notebook_sha256": "421c13f7f94b4b5b2eeac189cb5681f6c829d66ee6428138b804bf3c776de2f1",
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "metadata": {
+        "code_file": "rogii-round5-c1-dev593-r3-20260729.ipynb",
+        "competition_sources": [
+          "rogii-wellbore-geology-prediction"
+        ],
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "enable_internet": false,
+        "enable_tpu": false,
+        "id": "jinzhouli/rogii-round5-c1-dev593-r3-20260729",
+        "is_private": true,
+        "kernel_sources": [],
+        "kernel_type": "notebook",
+        "language": "python",
+        "machine_shape": "NvidiaTeslaT4",
+        "model_sources": [],
+        "title": "rogii-round5-c1-dev593-r3-20260729",
+        "keywords": [
+          "private-diagnostic",
+          "round5-c1",
+          "dev593-only",
+          "zero-submission"
+        ]
+      }
+    },
+    {
+      "run": 4,
+      "slug": "jinzhouli/rogii-round5-c1-dev593-r4-20260729",
+      "upload_dir": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/run4/kernel_upload_v1",
+      "notebook_sha256": "421c13f7f94b4b5b2eeac189cb5681f6c829d66ee6428138b804bf3c776de2f1",
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "metadata": {
+        "code_file": "rogii-round5-c1-dev593-r4-20260729.ipynb",
+        "competition_sources": [
+          "rogii-wellbore-geology-prediction"
+        ],
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "enable_internet": false,
+        "enable_tpu": false,
+        "id": "jinzhouli/rogii-round5-c1-dev593-r4-20260729",
+        "is_private": true,
+        "kernel_sources": [],
+        "kernel_type": "notebook",
+        "language": "python",
+        "machine_shape": "NvidiaTeslaT4",
+        "model_sources": [],
+        "title": "rogii-round5-c1-dev593-r4-20260729",
+        "keywords": [
+          "private-diagnostic",
+          "round5-c1",
+          "dev593-only",
+          "zero-submission"
+        ]
+      }
+    },
+    {
+      "run": 5,
+      "slug": "jinzhouli/rogii-round5-c1-dev593-r5-20260729",
+      "upload_dir": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/run5/kernel_upload_v1",
+      "notebook_sha256": "421c13f7f94b4b5b2eeac189cb5681f6c829d66ee6428138b804bf3c776de2f1",
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "metadata": {
+        "code_file": "rogii-round5-c1-dev593-r5-20260729.ipynb",
+        "competition_sources": [
+          "rogii-wellbore-geology-prediction"
+        ],
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "enable_internet": false,
+        "enable_tpu": false,
+        "id": "jinzhouli/rogii-round5-c1-dev593-r5-20260729",
+        "is_private": true,
+        "kernel_sources": [],
+        "kernel_type": "notebook",
+        "language": "python",
+        "machine_shape": "NvidiaTeslaT4",
+        "model_sources": [],
+        "title": "rogii-round5-c1-dev593-r5-20260729",
+        "keywords": [
+          "private-diagnostic",
+          "round5-c1",
+          "dev593-only",
+          "zero-submission"
+        ]
+      }
+    },
+    {
+      "run": 6,
+      "slug": "jinzhouli/rogii-round5-c1-dev593-r6-20260729",
+      "upload_dir": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/run6/kernel_upload_v1",
+      "notebook_sha256": "421c13f7f94b4b5b2eeac189cb5681f6c829d66ee6428138b804bf3c776de2f1",
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "metadata": {
+        "code_file": "rogii-round5-c1-dev593-r6-20260729.ipynb",
+        "competition_sources": [
+          "rogii-wellbore-geology-prediction"
+        ],
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "enable_internet": false,
+        "enable_tpu": false,
+        "id": "jinzhouli/rogii-round5-c1-dev593-r6-20260729",
+        "is_private": true,
+        "kernel_sources": [],
+        "kernel_type": "notebook",
+        "language": "python",
+        "machine_shape": "NvidiaTeslaT4",
+        "model_sources": [],
+        "title": "rogii-round5-c1-dev593-r6-20260729",
+        "keywords": [
+          "private-diagnostic",
+          "round5-c1",
+          "dev593-only",
+          "zero-submission"
+        ]
+      }
+    }
+  ]
+}

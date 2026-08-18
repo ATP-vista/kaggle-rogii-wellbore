@@ -1,0 +1,126 @@
+{
+  "appended_cells": 1,
+  "arm": "global_shift_a=-0.55",
+  "built_cells": 59,
+  "built_code_cells": 46,
+  "built_metadata": "docs/control_runs/2026-07-31/global_shift_neg055/draw_4/kernel_upload_v1/kernel-metadata.json",
+  "built_metadata_sha256": "201aadcf8ebb001e386076e6c7b0fdb1f7b74c9623f248d945222ab956ce9863",
+  "built_notebook": "docs/control_runs/2026-07-31/global_shift_neg055/draw_4/kernel_upload_v1/rogii-global-shift-neg055-draw-4-20260731.ipynb",
+  "built_notebook_sha256": "64d8015f1544399a713af3e825a5ab66cf7d2f15f26f394c2c687669d8b6d976",
+  "change_list": [
+    "append one fail-closed vectorized postprocessor cell",
+    "add -0.55 ft to every submission row"
+  ],
+  "draw": 4,
+  "estimated_runtime_increment": "<2 min; vectorized arithmetic only",
+  "global_shift_ft": -0.55,
+  "independent_kernel_id": "jinzhouli/rogii-round9-neg055-draw-4-retry-20260731",
+  "kernel_version": 1,
+  "metadata_fidelity": {
+    "dataset_sources": {
+      "built": [
+        "phongnguyn23021656/koolbox-offline",
+        "nina2025/rogii-03",
+        "pilkwang/rogii-model-package",
+        "thbdh5765/rogii-v10-fresh-artifacts",
+        "yuki16/rogii-model-package",
+        "fleongg/rogii-claude-models-pub",
+        "needless090/rogii-tabicl-mirror",
+        "ravaghi/wellbore-geology-prediction-artifacts"
+      ],
+      "equal": true,
+      "source": [
+        "phongnguyn23021656/koolbox-offline",
+        "nina2025/rogii-03",
+        "pilkwang/rogii-model-package",
+        "thbdh5765/rogii-v10-fresh-artifacts",
+        "yuki16/rogii-model-package",
+        "fleongg/rogii-claude-models-pub",
+        "needless090/rogii-tabicl-mirror",
+        "ravaghi/wellbore-geology-prediction-artifacts"
+      ]
+    },
+    "docker_image": {
+      "built": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+      "equal": true,
+      "source": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461"
+    },
+    "enable_gpu": {
+      "built": true,
+      "equal": true,
+      "source": true
+    },
+    "kernel_sources": {
+      "built": [],
+      "equal": true,
+      "source": []
+    }
+  },
+  "authoring_retry": {
+    "failed_authoring_ref": "jinzhouli/rogii-global-shift-neg055-draw-4-20260731",
+    "reason": "The initial SaveKernel body reported the two-session GPU cap while returning process exit 0; a fresh title-matching private slug was used after a GPU slot became available."
+  },
+  "cloud_run_audit": {
+    "applied_rows": 14151,
+    "before_sha256": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+    "changed_rows": 14151,
+    "cloud_metadata_sha256": "0d8f3bda9448a490f0819fe3255c795e55969a4e636f1005d1b35f0376a4d9c3",
+    "cloud_notebook_sha256": "a98837022172616cdce70976aca41416ab0e9a3cf858a88ca72bcbed9237c300",
+    "deterministic_fingerprint_match": true,
+    "metadata_four_fields_equal": true,
+    "postprocessor_elapsed_seconds": 0.05214655400004631,
+    "rows": 14151,
+    "source_cells_unchanged": true,
+    "status": "PASS",
+    "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+  },
+  "preflight_gate": {
+    "appended_cell_is_last": true,
+    "assignment_scope": "entire _p1_out['tvt'] column",
+    "carrier": "docs/control_runs/2026-07-30/p1_global_shift_a1/draw_1/kernel_upload_v1/rogii-p1-global-shift-a1-draw-1-20260730.ipynb",
+    "carrier_sha256": "32094b1df1342fe973b1c3e0f6610464e0d1324abe91ea8893f3285f159b195b",
+    "conclusion": "No well, MD, row-index, mask, join, or clip condition applies to the scalar shift; ||u||^2/n = 1 for u_i = 1.",
+    "confidence": ">0.999",
+    "falsifier": "The exact archived carrier SHA changes, source cells differ, or the final-cell AST is not full-array base plus one scalar.",
+    "mask_join_clip_calls": [],
+    "post_assignment_all_rows_assertion": "_p1_np.allclose(_p1_out_tvt - _p1_base_tvt, _p1_shift_ft, rtol=0.0, atol=1e-12)",
+    "source_cells_unchanged": true,
+    "status": "PASS",
+    "tvt_assignment_ast": "_p1_out['tvt'] = _p1_base_tvt + _p1_shift_ft"
+  },
+  "public_score": null,
+  "pushed": true,
+  "runtime_gate_seconds": 120.0,
+  "script_version_id": 339207802,
+  "source_cells": 58,
+  "source_cells_canonical_sha256": "40dfadcbc9c501cb2372a3b87080424fbe4ea593d63024a294c87e09f6374400",
+  "source_cells_unchanged": true,
+  "source_code_cells": 45,
+  "source_kernel_ref": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+  "source_kernel_version": 1,
+  "source_notebook": "docs/control_runs/2026-07-28/jinzhouli__rogii-arnav-control-byod-pin-20260728a/kernel_upload_v1/rogii-public-6-451-base.ipynb",
+  "source_notebook_sha256": "d3f8258e24effe67d29c5ea79b97ef6a981fda04c2e67cd33fd711d06688cb90",
+  "source_script_version_id": 338352660,
+  "submission_id": 55128470,
+  "submitted": true,
+  "submitted_at_utc": "2026-07-31T05:45:18.053Z",
+  "visible_smoke_test": {
+    "applied_rows": 14151,
+    "arm": "global_shift",
+    "changed_rows": 14151,
+    "delta_rms_ft": 0.5499999999992723,
+    "elapsed_seconds": 0.04229454230517149,
+    "global_shift_ft": -0.55,
+    "max_delta_ft": -0.5499999999992724,
+    "min_delta_ft": -0.5499999999992724,
+    "output": "/private/var/folders/63/hd04z_fx2px_8skp4xf3nb_c0000gn/T/rogii-round9-smoke-qbqmvmqj/submission.csv",
+    "pushed": false,
+    "rows": 14151,
+    "sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095",
+    "source_submission": "/private/var/folders/63/hd04z_fx2px_8skp4xf3nb_c0000gn/T/rogii-round9-smoke-qbqmvmqj/submission_before_round9_global_shift.csv",
+    "status": "ok",
+    "submitted": false,
+    "u_definition": "u_i = 1 for every submission row",
+    "u_rms": 1.0
+  }
+}

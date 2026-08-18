@@ -1,0 +1,28 @@
+{
+  "arm": "S1_md_ramp_on_a=-0.55",
+  "canonical_carrier": "docs/control_runs/2026-08-01/shape_probe_shells/s1_md_ramp/kernel_upload_v1/rogii-round10-s1-neg055-probe-20260801.ipynb",
+  "canonical_notebook_sha256": "9f9c20ba3c261bf5a708c2335cefaf011e40fa2bcf24c28e052432e59d3888b5",
+  "confidence": ">0.999",
+  "draw": 3,
+  "falsifier": "Notebook bytes differ from the canonical audited S1 carrier, a fidelity field differs, or Kaggle does not create a distinct private V1/scriptVersionId.",
+  "independent_kernel_ref": "jinzhouli/rogii-round10-s1-neg055-draw-3-20260801",
+  "kernel_version": 1,
+  "metadata": "docs/control_runs/2026-08-01/shape_probe_shells/s1_md_ramp/independent_draw_3/kernel_upload_v1/kernel-metadata.json",
+  "metadata_fidelity": {
+    "dataset_sources": true,
+    "docker_image": true,
+    "enable_gpu": true,
+    "kernel_sources": true
+  },
+  "metadata_sha256": "226a261999933383d993fcacdb71b0c7601b657a286bf5834203b8d74e34c29e",
+  "notebook": "docs/control_runs/2026-08-01/shape_probe_shells/s1_md_ramp/independent_draw_3/kernel_upload_v1/rogii-round10-s1-neg055-draw-3-20260801.ipynb",
+  "notebook_bytes_equal_to_canonical": true,
+  "notebook_sha256": "9f9c20ba3c261bf5a708c2335cefaf011e40fa2bcf24c28e052432e59d3888b5",
+  "public_score": null,
+  "pushed": true,
+  "round": 10,
+  "script_version_id": 339395355,
+  "submission_id": 55151525,
+  "submitted": true,
+  "submitted_at_utc": "2026-08-01T02:05:23.760Z"
+}

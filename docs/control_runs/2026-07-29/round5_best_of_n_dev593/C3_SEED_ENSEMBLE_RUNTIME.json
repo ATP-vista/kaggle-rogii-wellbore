@@ -1,0 +1,129 @@
+{
+  "acceptance_reference": "ratio <= 1.0",
+  "c_lockbox_access": "none",
+  "competition_submission": "none",
+  "confidence_and_falsification": {
+    "confidence": "high that serial seed-group work is approximately linear; not a direct grouped execution",
+    "falsified_by": "two direct matched 2x/3x no-Gold warmed-repeat runs producing materially non-linear marginal costs"
+  },
+  "decision": "numbers only; no deployment decision",
+  "direct_2x_3x_cloud_execution": false,
+  "method": "component-linear paired estimate: seed groups duplicate selector and learned-likPF; Gold is absent; numerator is 2x/3x the measured A1-noGold marginal loop platform",
+  "pairs": [
+    {
+      "control_pass_samples": {
+        "gold": [
+          131.42745149500024,
+          131.4956783939997,
+          133.382339021,
+          129.41550765400007,
+          129.35126772400008,
+          128.94726320500013
+        ],
+        "likpf": [
+          37.9072155179997,
+          34.27189912199992,
+          40.25245440300023,
+          39.321035719000065,
+          40.876701572,
+          40.00427364300003
+        ],
+        "selector": [
+          168.70363314999986,
+          167.05359166800008,
+          167.7931980610001,
+          169.51728346799996,
+          168.408791543,
+          169.17755090799983
+        ]
+      },
+      "control_report": "docs/control_runs/2026-07-28/v41_runtime_cut_round3/warmed-repeat/control-r1/kaggle_output_v1/round3_warmed_repeat_report.json",
+      "control_report_sha256": "219058328ad7193ac224fde05fe780085669b4a9030de9dda7d8d148c0a353c7",
+      "m_control_seconds_per_well": 112.60952428000003,
+      "m_nogold_1x_seconds_per_well": 81.9289271523334,
+      "m_seed_2x_nogold_seconds_per_well": 163.8578543046668,
+      "m_seed_3x_nogold_seconds_per_well": 245.7867814570002,
+      "nogold_pass_samples": {
+        "likpf": [
+          53.19317514400018,
+          55.04257072300015,
+          51.61956701400004,
+          55.35400501799995,
+          54.43692357500004,
+          55.59941217400001
+        ],
+        "selector": [
+          192.30666559000008,
+          189.77830262700013,
+          192.5962697079999,
+          190.74421073400003,
+          191.21039403200007,
+          190.67909529000008
+        ]
+      },
+      "nogold_report": "docs/control_runs/2026-07-28/v41_runtime_cut_round3/warmed-repeat/a1-nogold-r1/kaggle_output_v1/round3_warmed_repeat_report.json",
+      "nogold_report_sha256": "cd6afafc14d7365a20c85e0651f18bf4a72dd554757429d67c51715629c14587",
+      "ratio_seed_2x_nogold_to_control": 1.455097651396159,
+      "ratio_seed_3x_nogold_to_control": 2.1826464770942384,
+      "repeat": "r1"
+    },
+    {
+      "control_pass_samples": {
+        "gold": [
+          130.5534754610003,
+          130.44318565899994,
+          142.92325778699978,
+          155.59156055300036,
+          145.84613245599985,
+          144.50198097600014
+        ],
+        "likpf": [
+          39.96289974499996,
+          40.373912437999934,
+          38.14808605400003,
+          39.79742351200002,
+          40.31697884899995,
+          33.625869976000104
+        ],
+        "selector": [
+          166.99841873900004,
+          166.44198510699994,
+          166.21258406399988,
+          166.43093766200013,
+          163.9534881730001,
+          165.27725170299982
+        ]
+      },
+      "control_report": "docs/control_runs/2026-07-28/v41_runtime_cut_round3/warmed-repeat/control-r2/kaggle_output_v1/round3_warmed_repeat_report.json",
+      "control_report_sha256": "5a7e1d9899460a9b4e9ba47221141215f44ec8b50287b70a847cd9b5f586c690",
+      "m_control_seconds_per_well": 116.83732951733334,
+      "m_nogold_1x_seconds_per_well": 83.14021500699998,
+      "m_seed_2x_nogold_seconds_per_well": 166.28043001399996,
+      "m_seed_3x_nogold_seconds_per_well": 249.42064502099993,
+      "nogold_pass_samples": {
+        "likpf": [
+          55.98866161299975,
+          52.404497483999876,
+          53.785940827000104,
+          56.24186740599998,
+          54.56191493999995,
+          54.681978210000125
+        ],
+        "selector": [
+          191.76665582500004,
+          193.809099136,
+          197.03427364799995,
+          193.34627889099988,
+          196.76214652799968,
+          194.85873008099998
+        ]
+      },
+      "nogold_report": "docs/control_runs/2026-07-28/v41_runtime_cut_round3/warmed-repeat/a1-nogold-r2/kaggle_output_v1/round3_warmed_repeat_report.json",
+      "nogold_report_sha256": "1aaa76c9c932450edee1537d3d5615e45cb99b2fcdc440009c8a06b30de3ba7a",
+      "ratio_seed_2x_nogold_to_control": 1.4231789677230813,
+      "ratio_seed_3x_nogold_to_control": 2.134768451584622,
+      "repeat": "r2"
+    }
+  ],
+  "source_measurement": "two independent private N=6 hidden-path warmed-repeat pairs; pass 2..6 median platforms"
+}

@@ -1,0 +1,16 @@
+[公开] Read at 2026-08-03T14:40Z after the user reported Round 12 scoring complete.
+单次 kaggle competitions submissions --csv；另于 14:41Z 读取公开榜快照
+(data/intel/20260803T1445Z/)。本次未做提交、额度探测、cloud push/run、C-lockbox 访问。
+最终选槽页面本次未打开（今日最好 6.470 > 槽 A 6.437，无需替换）。
+
+Kaggle official CLI submission rows (Round 12 五抽):
+
+ref,fileName,date,<desc elided>,status,publicScore,privateScore
+55201097,submission.csv,2026-08-03 03:18:28.300000,<desc elided>,SubmissionStatus.COMPLETE,6.476,
+55201093,submission.csv,2026-08-03 03:18:17.890000,<desc elided>,SubmissionStatus.COMPLETE,6.499,
+55201088,submission.csv,2026-08-03 03:18:07.583000,<desc elided>,SubmissionStatus.COMPLETE,6.491,
+55201084,submission.csv,2026-08-03 03:17:57.287000,<desc elided>,SubmissionStatus.COMPLETE,6.470,
+55201080,submission.csv,2026-08-03 03:17:46.283000,<desc elided>,SubmissionStatus.COMPLETE,6.484,
+
+公开榜快照 2026-08-03T14:41:57Z: 6,084 队；银/铜线 6.365 / 6.412 (rank 304 / 608)。
+本账号最好 6.437，官方 Rank 830（08-02 时 773，08-01 时 727）。

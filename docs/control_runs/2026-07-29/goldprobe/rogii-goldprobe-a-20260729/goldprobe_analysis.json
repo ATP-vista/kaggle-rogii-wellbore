@@ -1,0 +1,102 @@
+[
+  {
+    "alpha_curve": {
+      "best_multiplier": 0.02,
+      "best_rmse": 8.024930331904818,
+      "rmse_at_0x": 8.027626275217552,
+      "rmse_at_1x": 10.444440795964162
+    },
+    "contrasts": [
+      {
+        "ci95_high": 1.0223450730888086,
+        "ci95_low": 0.004081514730819928,
+        "contrast": "balanced - base_anchor",
+        "delta_rmse": 0.46800955354816587,
+        "p_better": 0.024
+      },
+      {
+        "ci95_high": 4.262047884131263,
+        "ci95_low": 1.3238251101225949,
+        "contrast": "aggressive - balanced",
+        "delta_rmse": 2.708299773939297,
+        "p_better": 0.0
+      },
+      {
+        "ci95_high": 0.08623682829285842,
+        "ci95_low": -0.6590816503995267,
+        "contrast": "conservative - balanced",
+        "delta_rmse": -0.2807831971072101,
+        "p_better": 0.92975
+      },
+      {
+        "ci95_high": 4.820680630240235,
+        "ci95_low": 1.6349868640585528,
+        "contrast": "aggressive - base_anchor",
+        "delta_rmse": 3.1763093274874628,
+        "p_better": 0.00025
+      }
+    ],
+    "displacement_rows_identified": 284319,
+    "displacement_wells_identified": 59,
+    "rmse": {
+      "aggressive": 11.203935602705014,
+      "balanced": 8.495635828765717,
+      "base_anchor": 8.027626275217552,
+      "conservative": 8.214852631658507,
+      "final_submission": 8.495635828765717
+    },
+    "rows": 397192,
+    "run": "kaggle_output_v1",
+    "wells": 80
+  },
+  {
+    "alpha_curve": {
+      "best_multiplier": 0.0,
+      "best_rmse": 8.399622998491965,
+      "rmse_at_0x": 8.399622998491965,
+      "rmse_at_1x": 11.928220945244965
+    },
+    "contrasts": [
+      {
+        "ci95_high": 0.7353887013257053,
+        "ci95_low": -0.6714850221482244,
+        "contrast": "balanced - base_anchor",
+        "delta_rmse": 0.020735096926852492,
+        "p_better": 0.46575
+      },
+      {
+        "ci95_high": 4.0441459820807655,
+        "ci95_low": 1.6841384853149048,
+        "contrast": "aggressive - balanced",
+        "delta_rmse": 2.8650896569608193,
+        "p_better": 0.0
+      },
+      {
+        "ci95_high": 0.6982107132578347,
+        "ci95_low": -0.4516285982640339,
+        "contrast": "conservative - balanced",
+        "delta_rmse": 0.08255493668174019,
+        "p_better": 0.40225
+      },
+      {
+        "ci95_high": 4.440595199205812,
+        "ci95_low": 1.2878196548779808,
+        "contrast": "aggressive - base_anchor",
+        "delta_rmse": 2.885824753887672,
+        "p_better": 0.0
+      }
+    ],
+    "displacement_rows_identified": 298760,
+    "displacement_wells_identified": 64,
+    "rmse": {
+      "aggressive": 11.285447752379637,
+      "balanced": 8.420358095418818,
+      "base_anchor": 8.399622998491965,
+      "conservative": 8.502913032100558,
+      "final_submission": 8.420358095418818
+    },
+    "rows": 383162,
+    "run": "kaggle_output_v1",
+    "wells": 80
+  }
+]

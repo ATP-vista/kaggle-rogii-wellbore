@@ -1,0 +1,12 @@
+[公开] Read at 2026-07-31T17:46Z (用户本地 2026-08-01) after the user reported Round 9 scoring complete.
+只读一次 kaggle competitions submissions --csv；本次未做任何提交、额度探测、cloud push/run、
+C-lockbox 访问或 final-slot 页面修改。
+
+Kaggle official CLI submission rows (Round 9 五抽):
+
+ref,fileName,date,<desc elided>,status,publicScore,privateScore
+55128511,submission.csv,2026-07-31 05:47:35.533000,<desc elided>,SubmissionStatus.COMPLETE,6.538,
+55128470,submission.csv,2026-07-31 05:45:18.053000,<desc elided>,SubmissionStatus.COMPLETE,6.475,
+55128338,submission.csv,2026-07-31 05:38:42.953000,<desc elided>,SubmissionStatus.COMPLETE,6.503,
+55128337,submission.csv,2026-07-31 05:38:38.317000,<desc elided>,SubmissionStatus.COMPLETE,6.480,
+55128083,submission.csv,2026-07-31 05:23:27.390000,<desc elided>,SubmissionStatus.COMPLETE,6.474,

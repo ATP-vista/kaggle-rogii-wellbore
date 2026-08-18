@@ -1,0 +1,13 @@
+{
+  "columns": [
+    "id",
+    "tvt"
+  ],
+  "id_order_matches_sample": true,
+  "rows": 14151,
+  "sha256_submission_csv": "3aa70259ad4c4064783c42893d94d3cbc82c1c1a07597edd480c51f647ab1d01",
+  "tvt_max": 12240.016065617148,
+  "tvt_mean": 11904.317272500692,
+  "tvt_min": 11589.299593358395,
+  "tvt_std": 277.2852767344326
+}

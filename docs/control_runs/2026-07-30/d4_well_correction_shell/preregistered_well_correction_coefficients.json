@@ -1,0 +1,20 @@
+{
+  "status": "GATE_FAILED",
+  "source": "docs/12_loocv_gate_result_and_two_probes_2026-07-30.md",
+  "registered_at_utc": "2026-07-30T13:12:00Z",
+  "feature_names": [],
+  "beta": [],
+  "clip_abs_ft": null,
+  "loo_cv_gain_ft": null,
+  "beta_sign_bidirectional_stable": false,
+  "truth_free_features": true,
+  "observed_loo_cv_gain_ft": -0.0099,
+  "observed_loo_cv_r2_well_mean_residual": -0.0404,
+  "decision": "DO_NOT_PUSH_DO_NOT_TUNE",
+  "gate": {
+    "minimum_loo_cv_gain_ft": 0.08,
+    "require_bidirectional_beta_sign_stability": true,
+    "no_threshold_sweep": true,
+    "no_per_row_tuning": true
+  }
+}

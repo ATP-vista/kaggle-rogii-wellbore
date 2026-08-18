@@ -1,0 +1,59 @@
+{
+  "label": "【我们的改动】去可视化审阅版",
+  "review_only": true,
+  "source_notebook": "data/intel/20260727T0255Z/candidates/evgendvorkin__roggi-physics-lb-7-872-v48/roggi-physics-lb-7-872-v48.ipynb",
+  "source_sha256": "35b9aabf264bc7157dd39c02fc63ac830d1e831fcb0c2935ea38b6b93a96c7b9",
+  "derived_notebook": "docs/control_runs/2026-07-27/v60_devisualized_review/kernel_upload_v1/roggi-physics-v60-devisualized-review.ipynb",
+  "derived_sha256": "37e4cda2aa48fcf16b85e61c945446144b9e66f7e496bb208b53ad692651e5e1",
+  "source_cells": 99,
+  "derived_cells_including_notice": 94,
+  "removed_cells": [
+    {
+      "raw_index": 52,
+      "source_sha256": "ec309932278a131cad0898dc04bd4490ab07c7bb2989063bda7fa58a378e9ca4",
+      "characters": 3492,
+      "reason": "删除纯绘图函数定义；不参与预测",
+      "label": "raw-cell-52 code def fig_overview(wid):"
+    },
+    {
+      "raw_index": 54,
+      "source_sha256": "7725be35dbf3bd256da7ffa00f072ded54c8a63d05671844a1580b255de2f08d",
+      "characters": 237,
+      "reason": "删除 DEMO 绘图调用点",
+      "label": "raw-cell-54 code DEMO = \"00bbac68\" if (CFG.DATA/\"train\"/\"00bbac68__horizontal_well.csv\").exists() else _demo_well()"
+    },
+    {
+      "raw_index": 59,
+      "source_sha256": "6c3dd1cc762dccb41187f9eef36589640830eb11a65e8ea78bc0df1959c6395d",
+      "characters": 57,
+      "reason": "删除 fig_tracker_vs_truth 调用点",
+      "label": "raw-cell-59 code if CFG.SHOW_FIGS and DEMO:"
+    },
+    {
+      "raw_index": 71,
+      "source_sha256": "69bb288fdefeda9801c50807d2c7154f6a2dc968793febc4bc085afbffd29001",
+      "characters": 701,
+      "reason": "删除 fig_results 定义及调用",
+      "label": "raw-cell-71 code def fig_results():"
+    },
+    {
+      "raw_index": 91,
+      "source_sha256": "ac336433d23097cdeb8225a886700f9c4ec88a1834700e9bc625772245a700ac",
+      "characters": 20199,
+      "reason": "删除最终 submission 后默认关闭的逐井 full-stack CV/report 循环",
+      "label": "raw-cell-91 code # Full-stack bimodal CV ablation. Read-only; never writes submission.csv."
+    },
+    {
+      "raw_index": 93,
+      "source_sha256": "701d3b16a9bc98e857a79c84727934e2470c5ee56c0de17a7f7a5761a1eaf102",
+      "characters": 25724,
+      "reason": "删除被重复拼接两遍的 25724 字符纯视觉 appendix",
+      "label": "raw-cell-93 code # Read-only GS1.30+Q0522 visual appendix. The scoring pipeline is already final."
+    }
+  ],
+  "diff_file": "docs/control_runs/2026-07-27/v60_devisualized_review/v60_devisualized_source.diff",
+  "diff_sha256": "6c565223258c6a12e7f5d9ee76f68c6764465eee1dc989f4bcd6c2883fc22602",
+  "prediction_math_changed": false,
+  "competition_submitted": false,
+  "kernel_pushed": false
+}

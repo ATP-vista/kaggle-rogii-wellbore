@@ -1,0 +1,30 @@
+{
+  "additional_shift_magnitude_ft": 0.261,
+  "applied_branch_count": 1,
+  "applied_branches": [
+    {
+      "additional_shift_ft": 0.261,
+      "extension_direction": 1,
+      "moved_rows": 4301,
+      "source_shift_ft": 2.0,
+      "well": "00e12e8b"
+    }
+  ],
+  "changed_rows": 4301,
+  "experiment": "DYNQ0261",
+  "final_file_sha": "3aa70259ad4c4064783c42893d94d3cbc82c1c1a07597edd480c51f647ab1d01",
+  "final_prediction_sha": "f5a687db893efc708768d1cd0e726c7a6749b08012d47a11f05e9c1a34f05b16",
+  "final_tvt_max": 12240.016065617148,
+  "final_tvt_mean": 11904.317272500692,
+  "final_tvt_min": 11589.299593358395,
+  "final_tvt_std": 277.2852767344326,
+  "finite_tvt": true,
+  "hidden_test_compatible": true,
+  "named_output": "/kaggle/working/submission_dynq0261_hidden_dynamic.csv",
+  "non_branch_max_abs_move_ft": 0.0,
+  "rows": 14151,
+  "source_file_sha": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+  "source_prediction_sha": "5e7b6d65f54498ffc2d071b705385da11e5aa2e6c3a4d16d4a2d7439878ba328",
+  "unchanged_rows": 9850,
+  "visible_shape_constants_used": false
+}

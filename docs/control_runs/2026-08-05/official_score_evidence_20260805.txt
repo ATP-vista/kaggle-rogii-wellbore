@@ -1,0 +1,15 @@
+[公开] Read at 2026-08-05T12:28Z after the user reported Round 14 scoring complete.
+单次 kaggle competitions submissions --csv。12:31Z 打开选槽页面**只读核验**（未修改）：
+2/2，55151528/6.437 与 55056680/6.446，页面显示 "11 HOURS TO GO"。
+截图 docs/control_runs/2026-08-05/final_slot_verification_20260805.png
+
+Kaggle official CLI submission rows (Round 14 最后五抽):
+
+55257069,2026-08-05 03:31:03.140000,<desc elided>,SubmissionStatus.COMPLETE,6.447
+55257065,2026-08-05 03:30:58.600000,<desc elided>,SubmissionStatus.COMPLETE,6.473
+55257063,2026-08-05 03:30:54.047000,<desc elided>,SubmissionStatus.COMPLETE,6.574
+55257058,2026-08-05 03:30:40.833000,<desc elided>,SubmissionStatus.COMPLETE,6.513
+55257055,2026-08-05 03:30:36.050000,<desc elided>,SubmissionStatus.COMPLETE,6.497
+
+全赛季 46 条已判分提交的 public 前三：6.437 (55151528) / 6.446 (55056680) / 6.447 (55257069, 55225992)。
+两个选定槽位即全局前二，无需替换。

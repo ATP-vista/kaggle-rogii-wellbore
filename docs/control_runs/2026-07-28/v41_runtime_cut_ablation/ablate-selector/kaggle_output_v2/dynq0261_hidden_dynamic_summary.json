@@ -1,0 +1,16 @@
+{
+  "additional_shift_magnitude_ft": 0.261,
+  "applied_branch_count": 0,
+  "applied_branches": [],
+  "changed_rows": 0,
+  "experiment": "DYNQ0261",
+  "final_file_sha": "fe81fa3a368ce3a5eda9cc4775fd92d67b98e609cddbb5dd2432899bc87cd77c",
+  "final_prediction_sha": "0a04862c90609af885eb1024abde27350cf1c54932270e69aa20a0a3551b5cef",
+  "hidden_test_compatible": true,
+  "named_output": "/kaggle/working/submission_dynq0261_hidden_dynamic.csv",
+  "non_branch_max_abs_move_ft": 0.0,
+  "source_file_sha": "fe81fa3a368ce3a5eda9cc4775fd92d67b98e609cddbb5dd2432899bc87cd77c",
+  "source_prediction_sha": "0a04862c90609af885eb1024abde27350cf1c54932270e69aa20a0a3551b5cef",
+  "unchanged_rows": 14151,
+  "visible_shape_constants_used": false
+}

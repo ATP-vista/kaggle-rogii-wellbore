@@ -1,0 +1,56 @@
+{
+  "c1": {
+    "fisher_95_ci": [
+      -0.9871783991618116,
+      -0.25289048653943236
+    ],
+    "interpretation": "positive suggests shared run quality across disjoint wells; near zero suggests composition/local effects; negative suggests run-level tradeoff. With only six pairs, use the reported wide interval and do not turn the sign into a deployment claim.",
+    "n_run_pairs": 6,
+    "pearson_r": -0.8831893946543732,
+    "pearson_two_sided_p": 0.019670152425106256,
+    "rmse_full_sample_sd": 0.15025608802693446,
+    "rmse_half_a_sample_sd": 0.5146952168159755,
+    "rmse_half_b_sample_sd": 0.2993628016635274
+  },
+  "c2": {
+    "all_six_mean_prediction_rmse": 12.11676669975453,
+    "c3_trigger_rule": "trigger C3 only when all-six prediction mean beats the best individual run on this PF proxy",
+    "c3_triggered": true,
+    "delta_all_six_vs_best_single": -1.0324555306169962,
+    "delta_all_six_vs_single_mean": -1.2435283334271325,
+    "positive_vs_single_mean": true,
+    "single_rmse_best_oracle": 13.149222230371526,
+    "single_rmse_mean": 13.360295033181663,
+    "strict_positive_vs_best_single": true
+  },
+  "c_lockbox_access": "none",
+  "competition_submission": "none",
+  "confidence_and_falsification": {
+    "falsified_by": "six full-pipeline dev593 or hidden-safe paired predictions showing materially different half correlation or averaging direction",
+    "split_and_metrics": "high confidence for the saved proxy bytes and fixed split",
+    "transfer": "low confidence for transfer to full A1-noGold/hidden LB"
+  },
+  "input": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/local_pf/round5_c1_dev593_pf_predictions.parquet",
+  "input_sha256": "09fefd9b451e7013263643342a424ec3df5f88771a7f7e14abe9b7acfe1db358",
+  "rows": 2900305,
+  "run_columns": [
+    "run_01",
+    "run_02",
+    "run_03",
+    "run_04",
+    "run_05",
+    "run_06"
+  ],
+  "scope": "local dev593 clean NumPy public U=TVT+Z PF-component proxy; not complete A1-noGold and not hidden-LB",
+  "split": {
+    "half_a_rows": 1462203,
+    "half_a_well_ids_sha256": "7e6f211e01f026dec183c165713c606f3bb49fc4bee61a8a805f712884d118d5",
+    "half_a_wells": 296,
+    "half_b_rows": 1438102,
+    "half_b_well_ids_sha256": "1b3ce0d9a0d94600f906406f3c9b514dd65266cec54fe70bea0e5a8e4c35f6d2",
+    "half_b_wells": 297,
+    "rule": "sorted dev593 IDs, numpy default_rng permutation, first floor(593/2) to A",
+    "seed": 20260729
+  },
+  "wells": 593
+}

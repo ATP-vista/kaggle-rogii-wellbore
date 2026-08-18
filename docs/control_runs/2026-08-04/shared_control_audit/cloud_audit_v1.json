@@ -1,0 +1,40 @@
+{
+  "audit_root": "docs/control_runs/2026-08-04/shared_control_audit",
+  "cloud_kernel_ref": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+  "cloud_metadata_sha256": "7d1b4c1a03c34b52d16a5c69dc134953143655afe5751927b045e593dfb3d7f3",
+  "cloud_title": "ROGII Arnav Control BYOD Pin 20260728A",
+  "confidence": ">0.999",
+  "deterministic_fingerprint_lines": [
+    ",{\"stream_name\":\"stdout\",\"time\":380.178190285,\"data\":\"Loaded lightgbm-1 with overall RMSE: 10.7668\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":387.315259222,\"data\":\"Loaded lightgbm-2 with overall RMSE: 10.4852\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":399.352151865,\"data\":\"Loaded lightgbm-3 with overall RMSE: 10.4733\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":408.541996304,\"data\":\"Loaded catboost-1 with overall RMSE: 10.5750\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":412.490852587,\"data\":\"Loaded catboost-2 with overall RMSE: 10.5550\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":415.694038737,\"data\":\"--- Fold 0 - root_mean_squared_error: 9.4973 - Time: 0.68 s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":416.815531607,\"data\":\"--- Fold 1 - root_mean_squared_error: 10.8118 - Time: 0.69 s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":417.685653823,\"data\":\"--- Fold 2 - root_mean_squared_error: 9.3836 - Time: 0.63 s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":418.540010831,\"data\":\"--- Fold 3 - root_mean_squared_error: 11.4277 - Time: 0.61 s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":419.280590335,\"data\":\"--- Fold 4 - root_mean_squared_error: 10.8220 - Time: 0.66 s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":419.280634148,\"data\":\"------ Overall root_mean_squared_error: 10.4197 - Mean root_mean_squared_error: 10.3885 \u00b1 0.8064 - Time: 6.64 s\\n\"}"
+  ],
+  "falsifier": "Any source cell or metadata fidelity field differs, visible IDs/rows change, output differs from the immutable archived control, or the runtime log fingerprint gate fails.",
+  "finite_tvt": true,
+  "id_order_matches_sample": true,
+  "kernel_version": 1,
+  "log_sha256": "7f5cad9977f83a1e064f53046900be9fcb47e3369cb2ff645b055322940051f4",
+  "metadata_fidelity": {
+    "dataset_sources": true,
+    "docker_image": true,
+    "enable_gpu": true,
+    "kernel_sources": true
+  },
+  "notebook_sha256": "d3f8258e24effe67d29c5ea79b97ef6a981fda04c2e67cd33fd711d06688cb90",
+  "rows": 14151,
+  "script_version_id": 338352660,
+  "source_cells_unchanged": true,
+  "status": "PASS",
+  "submission_sha256": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+  "tvt_max": 12240.016065617148,
+  "tvt_min": 11589.038593358397,
+  "visible_output_byte_identical_to_archived_control": true
+}

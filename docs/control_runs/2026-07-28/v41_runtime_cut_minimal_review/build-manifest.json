@@ -1,0 +1,46 @@
+{
+  "source": "docs/control_runs/2026-07-27/v41_devisualized_dynq0261_review/kernel_upload_v1/rogii-v41-devisualized-dynq0261-review.ipynb",
+  "source_sha256": "b35245ed78b5b277a4859937e845c7dfd4678e1f188d88c6ec1c4f1898a69dcd",
+  "source_code_sha256": "4a691d348d16efc25210a65aa02bfbb91dbeed1a846e438a6cfc16060a71d78f",
+  "built_sha256": "cd56e5e928edaf2deb89691566720a44a7d3fce957fe788c851760c13221ca6d",
+  "built_code_sha256": "f868f4a314d767fade826e462fa7ae7b24e018c29584b625732e7f1650342cd3",
+  "code_cells": 42,
+  "change": {
+    "cell": 2,
+    "old": "RUN_VISIBLE_PREFIX_CALIBRATION = bool(_profile['run_visible_prefix_calibration'])",
+    "new": "RUN_VISIBLE_PREFIX_CALIBRATION = False  # OUR CHANGE: output-neutral runtime cut"
+  },
+  "metadata": {
+    "id": "jinzhouli/rogii-v41-runtime-cut-minimal-review-20260728",
+    "title": "rogii-v41-runtime-cut-minimal-review-20260728",
+    "code_file": "rogii-v41-runtime-cut-minimal-review-20260728.ipynb",
+    "language": "python",
+    "kernel_type": "notebook",
+    "is_private": true,
+    "enable_gpu": false,
+    "enable_tpu": false,
+    "enable_internet": false,
+    "docker_image": "gcr.io/kaggle-images/python@sha256:dafd4ce5668bbf1ad422e4c109e0f18c9623c3a7c7f48b0235f13142755c40b9",
+    "keywords": [
+      "review-only",
+      "runtime-cut",
+      "our-modification"
+    ],
+    "dataset_sources": [
+      "phongnguyn23021656/koolbox-offline",
+      "nina2025/rogii-03",
+      "pilkwang/rogii-model-package",
+      "thbdh5765/rogii-v10-fresh-artifacts",
+      "fleongg/rogii-claude-models-pub",
+      "needless090/rogii-tabicl-mirror",
+      "ravaghi/wellbore-geology-prediction-artifacts"
+    ],
+    "kernel_sources": [
+      "AmgedAlfaqih/7-091-public"
+    ],
+    "competition_sources": [
+      "rogii-wellbore-geology-prediction"
+    ],
+    "model_sources": []
+  }
+}

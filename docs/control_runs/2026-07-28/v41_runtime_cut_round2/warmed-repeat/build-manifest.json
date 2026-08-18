@@ -1,0 +1,38 @@
+{
+  "slug": "jinzhouli/rogii-v41-warmed-repeat-n6-20260728a",
+  "notebook_sha256": "fbce55b856313ee602cc9651f6c497b0e9393c2a72bdeb477ece32b1e79f4f41",
+  "changes": [
+    {
+      "cell": 23,
+      "change": "repeat selector loop N=6; retain final pass output"
+    },
+    {
+      "cell": 34,
+      "change": "repeat learned likPF test loop N=6; train path unchanged"
+    },
+    {
+      "cell": 43,
+      "change": "repeat Gold calibration loop N=6; retain final pass report"
+    },
+    {
+      "cell": 52,
+      "change": "insert warmed-repeat m/preheat/n summary before expected legacy SHA failure"
+    }
+  ],
+  "metadata_fidelity": {
+    "docker_image": "gcr.io/kaggle-images/python@sha256:dafd4ce5668bbf1ad422e4c109e0f18c9623c3a7c7f48b0235f13142755c40b9",
+    "enable_gpu": false,
+    "dataset_sources": [
+      "phongnguyn23021656/koolbox-offline",
+      "nina2025/rogii-03",
+      "pilkwang/rogii-model-package",
+      "thbdh5765/rogii-v10-fresh-artifacts",
+      "fleongg/rogii-claude-models-pub",
+      "needless090/rogii-tabicl-mirror",
+      "ravaghi/wellbore-geology-prediction-artifacts"
+    ],
+    "kernel_sources": [
+      "AmgedAlfaqih/7-091-public"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+Single user-authorized Round 13 Kaggle score read at 2026-08-04T14:45Z.
+The Kaggle CLI projection was exactly csv(ref,fileName,date,description,status,publicScore,privateScore).
+All five requested records were COMPLETE. privateScore was blank for every record.
+No repeat score polling follows this read.
+
+55225992 | 2026-08-04T01:45:05.423Z | exact-BYOD control draw 1/2 | SubmissionStatus.COMPLETE | publicScore=6.447 | privateScore blank
+55225995 | 2026-08-04T01:45:09.793Z | exact-BYOD control draw 2/2 | SubmissionStatus.COMPLETE | publicScore=6.518 | privateScore blank
+55226343 | 2026-08-04T02:02:04.903Z | a=-0.55 shift draw 1/3 | SubmissionStatus.COMPLETE | publicScore=6.570 | privateScore blank
+55226345 | 2026-08-04T02:02:09.547Z | a=-0.55 shift draw 2/3 | SubmissionStatus.COMPLETE | publicScore=6.463 | privateScore blank
+55226544 | 2026-08-04T02:12:05.530Z | a=-0.55 shift draw 3/3 | SubmissionStatus.COMPLETE | publicScore=6.510 | privateScore blank
+
+Slot checks, lower is better:
+shift best 6.463 > selected slot A 6.437 -> no replacement
+control best 6.447 > selected slot B 6.446 -> no replacement
+The final-slot page was not opened or changed.

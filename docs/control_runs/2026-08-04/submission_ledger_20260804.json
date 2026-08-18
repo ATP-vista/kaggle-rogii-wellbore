@@ -1,0 +1,279 @@
+{
+  "authorization": {
+    "composition": "three independent a=-0.55,c1=0,c2=0 private V1 carriers plus two independent competition resubmissions of unchanged exact-BYOD control V1",
+    "does_not_authorize": [
+      "any later-day submission",
+      "quota probing",
+      "score monitoring or readout",
+      "final-slot page access or modification",
+      "C-lockbox identity or label access",
+      "public upload or publication"
+    ],
+    "expires": "2026-08-04T23:59:59Z",
+    "scope": "exactly the five Round 13 Kaggle competition draws defined by docs/HANDOFF_codex_round13_2026-08-04.md section 3",
+    "source": "Round 13 handoff plus the user's explicit score-deferred instruction"
+  },
+  "batch_composition": {
+    "control_draws": 2,
+    "cross_arm_substitution": false,
+    "global_shift_draws": 3,
+    "requested_ratio": "3 shift : 2 control",
+    "status": "MATCHED"
+  },
+  "confidence": ">0.999 that all five authorized submissions entered the judging queue",
+  "date_utc": "2026-08-04",
+  "draws": [
+    {
+      "a": 0.0,
+      "actual_submit_sequence": 1,
+      "arm": "exact-BYOD control unchanged",
+      "authoring_kernel_status": "COMPLETE",
+      "cloud_public_sample_audit": {
+        "audit_path": "docs/control_runs/2026-08-04/shared_control_audit/cloud_audit_v1.json",
+        "metadata_four_fields_equal": true,
+        "rows": 14151,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+        "visible_output_byte_identical_to_archived_control": true
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 4 submissions remaining today",
+      "draw_within_arm": 1,
+      "independent_hidden_rerun": true,
+      "kernel_ref": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+      "kernel_version": 1,
+      "private_score": null,
+      "public_score": 6.447,
+      "registration_status": "COMPLETE",
+      "reuses_same_immutable_authoring_version": true,
+      "score_read_at_utc": "2026-08-04T14:45Z",
+      "score_readout_deferred": false,
+      "script_version_id": 338352660,
+      "submission_confirmed": true,
+      "submission_id": 55225992,
+      "submitted_at_utc": "2026-08-04T01:45:05.423Z"
+    },
+    {
+      "a": 0.0,
+      "actual_submit_sequence": 2,
+      "arm": "exact-BYOD control unchanged",
+      "authoring_kernel_status": "COMPLETE",
+      "cloud_public_sample_audit": {
+        "audit_path": "docs/control_runs/2026-08-04/shared_control_audit/cloud_audit_v1.json",
+        "metadata_four_fields_equal": true,
+        "rows": 14151,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+        "visible_output_byte_identical_to_archived_control": true
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 3 submissions remaining today",
+      "draw_within_arm": 2,
+      "independent_hidden_rerun": true,
+      "kernel_ref": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+      "kernel_version": 1,
+      "private_score": null,
+      "public_score": 6.518,
+      "registration_status": "COMPLETE",
+      "reuses_same_immutable_authoring_version": true,
+      "score_read_at_utc": "2026-08-04T14:45Z",
+      "score_readout_deferred": false,
+      "script_version_id": 338352660,
+      "submission_confirmed": true,
+      "submission_id": 55225995,
+      "submitted_at_utc": "2026-08-04T01:45:09.793Z"
+    },
+    {
+      "a": -0.55,
+      "actual_submit_sequence": 3,
+      "arm": "global shift a=-0.55 exploitation",
+      "authoring_kernel_status": "COMPLETE",
+      "c1": 0.0,
+      "c2": 0.0,
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "audit_path": "docs/control_runs/2026-08-04/shift_draws/draw_1/cloud_audit_v1.json",
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.05428901400000541,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 2 submissions remaining today",
+      "draw_within_arm": 1,
+      "independent_hidden_rerun": true,
+      "kernel_ref": "jinzhouli/rogii-round13-neg055-draw-1-20260804",
+      "kernel_version": 1,
+      "private_score": null,
+      "public_score": 6.57,
+      "registration_status": "COMPLETE",
+      "score_read_at_utc": "2026-08-04T14:45Z",
+      "score_readout_deferred": false,
+      "script_version_id": 340028694,
+      "submission_confirmed": true,
+      "submission_id": 55226343,
+      "submitted_at_utc": "2026-08-04T02:02:04.903Z"
+    },
+    {
+      "a": -0.55,
+      "actual_submit_sequence": 4,
+      "arm": "global shift a=-0.55 exploitation",
+      "authoring_kernel_status": "COMPLETE",
+      "c1": 0.0,
+      "c2": 0.0,
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "audit_path": "docs/control_runs/2026-08-04/shift_draws/draw_2/cloud_audit_v1.json",
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.05229667300000074,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 1 submissions remaining today",
+      "draw_within_arm": 2,
+      "independent_hidden_rerun": true,
+      "kernel_ref": "jinzhouli/rogii-round13-neg055-draw-2-20260804",
+      "kernel_version": 1,
+      "private_score": null,
+      "public_score": 6.463,
+      "registration_status": "COMPLETE",
+      "score_read_at_utc": "2026-08-04T14:45Z",
+      "score_readout_deferred": false,
+      "script_version_id": 340028706,
+      "submission_confirmed": true,
+      "submission_id": 55226345,
+      "submitted_at_utc": "2026-08-04T02:02:09.547Z"
+    },
+    {
+      "a": -0.55,
+      "actual_submit_sequence": 5,
+      "arm": "global shift a=-0.55 exploitation",
+      "authoring_kernel_status": "COMPLETE",
+      "c1": 0.0,
+      "c2": 0.0,
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "audit_path": "docs/control_runs/2026-08-04/shift_draws/draw_3/cloud_audit_v1.json",
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.05094978200008882,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 0 submissions remaining today",
+      "draw_within_arm": 3,
+      "independent_hidden_rerun": true,
+      "kernel_ref": "jinzhouli/rogii-round13-neg055-draw-3-20260804",
+      "kernel_version": 1,
+      "private_score": null,
+      "public_score": 6.51,
+      "registration_status": "COMPLETE",
+      "score_read_at_utc": "2026-08-04T14:45Z",
+      "score_readout_deferred": false,
+      "script_version_id": 340030332,
+      "submission_confirmed": true,
+      "submission_id": 55226544,
+      "submitted_at_utc": "2026-08-04T02:12:05.530Z"
+    }
+  ],
+  "endpoint_anomalies": [
+    "The immutable control and each of the three new shift kernels returned one 403 from exact versioned pull; status, exact output, logs, and unversioned pull succeeded, so these were recorded as endpoint-specific faults rather than access blocks.",
+    "The public V59 candidate audited during routine also returned one exact-version pull 403 while status and output succeeded; it was separately blocked by visible-well hardcoding."
+  ],
+  "falsifier": "An official Kaggle record maps an id to a different arm/kernel/score or changes a COMPLETE object to rejected/error.",
+  "final_slot_baseline": {
+    "selected_on_kaggle_before_round13": true,
+    "slot_a": "55151528 / 6.437 / a=-0.55 shift",
+    "slot_b": "55056680 / 6.446 / exact-BYOD control",
+    "status": "UNTOUCHED_NO_REPLACEMENT_TRIGGER"
+  },
+  "final_slots_changed_on_kaggle": false,
+  "metadata_fidelity_fields": [
+    "docker_image",
+    "enable_gpu",
+    "dataset_sources",
+    "kernel_sources"
+  ],
+  "post_score_snapshot": {
+    "bronze_line": 6.407,
+    "gold_line": 5.518,
+    "leaderboard_archive": "data/intel/20260804T1445Z/rogii-wellbore-geology-prediction.zip",
+    "leaderboard_archive_sha256": "1f90f7a1e82b0162af42bfbffecdb3ebec669d7bdf85a51b9ad813614af48e51",
+    "official_account_rank": 887,
+    "silver_line": 6.356,
+    "teams": 6119,
+    "timestamp_utc": "2026-08-04T14:45:49Z"
+  },
+  "public_scores_recorded": true,
+  "score_dependent_work": "COMPLETED_2026-08-04T14:48Z_BY_CODEX_ON_USER_REQUEST",
+  "score_monitoring": false,
+  "score_readout": {
+    "allocation_analysis": {
+      "control_after": {
+        "mean": 6.503636,
+        "n": 11,
+        "sd": 0.048804
+      },
+      "decision": "PLAN_5_CONTROL_IF_SEPARATELY_AUTHORIZED",
+      "evidence": "scripts/analyze_round13_variance_and_allocation.py",
+      "mean_control_minus_shift": 0.006386,
+      "pooled_sd": 0.040037,
+      "shift_after": {
+        "mean": 6.49725,
+        "n": 16,
+        "sd": 0.032919
+      },
+      "variance_ratio": 2.197959,
+      "variance_ratio_95pct_ci": [
+        0.718241,
+        7.740492
+      ],
+      "variance_test_two_sided_p": 0.163359
+    },
+    "evidence": "docs/control_runs/2026-08-04/official_score_evidence_20260804.txt",
+    "final_slot_page_opened": false,
+    "private_scores_blank": true,
+    "read_at_utc": "2026-08-04T14:45Z",
+    "round_control_best": 6.447,
+    "round_shift_best": 6.463,
+    "slot_a_check": "6.463 > 6.437, so no replacement",
+    "slot_a_replacement_needed": false,
+    "slot_b_check": "6.447 > 6.446, so no replacement",
+    "slot_b_replacement_needed": false
+  },
+  "single_post_batch_registration_read": {
+    "evidence": "docs/control_runs/2026-08-04/official_registration_evidence_20260804.txt",
+    "projection": "csv(ref,fileName,date,description,status)",
+    "read_at_utc": "2026-08-04T02:12Z",
+    "records": 5,
+    "retained_fields": [
+      "ref",
+      "fileName",
+      "date",
+      "description",
+      "status"
+    ],
+    "score_fields_accessed": false,
+    "statuses_at_read": [
+      "PENDING",
+      "PENDING",
+      "PENDING",
+      "PENDING",
+      "PENDING"
+    ]
+  },
+  "submission_version_note": "The three shift draws use distinct private V1 scriptVersionIds. The two controls deliberately reuse immutable scriptVersionId 338352660 as required by the handoff's same-version rerun clause; distinct competition submission IDs are the independent hidden-rerun evidence for those two draws.",
+  "submissions_confirmed": 5,
+  "tripwires": {
+    "bronze_line": 6.41,
+    "deadline_forecast_short_window": 6.401319574,
+    "forecast_delta_vs_6_3998": 0.001519574,
+    "reference_best": 6.437,
+    "tripwire_1_triggered": false,
+    "tripwire_2_triggered": false
+  }
+}

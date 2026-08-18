@@ -1,0 +1,38 @@
+{
+  "status": "DO_NOT_USE",
+  "reason": "These notebooks embed or precede a retired dev-derived Track-B deployment weight. The current A-v2 leaderboard result is unavailable, so no deployment weight is selected.",
+  "retired_forbidden_historical_track_b_weight": 0.4404573672039607,
+  "replacement": "control_a_v2_plus_track_b_local_review_pending_weight_v3.ipynb",
+  "superseded_notebooks": [
+    {
+      "path": "control_a_v2_plus_track_b_local_review.ipynb",
+      "sha256": "3ef4761c6f65e79cf3afdd658bf322374c3fbbd62ea13e4ef9d3693493a06741"
+    },
+    {
+      "path": "control_a_v2_plus_track_b_local_review_strict.ipynb",
+      "sha256": "975602c0800e1a0e654e654a334db4f67ca3cfc986f43234f6b4a2d6de0c84e1"
+    },
+    {
+      "path": "control_a_v2_plus_track_b_local_review_strict_raw.ipynb",
+      "sha256": "49b9fe673d29aa7f26ec336717715d0b2a5c159fcad2cd3c63d9c84e47ab6ebe"
+    },
+    {
+      "path": "control_a_v2_plus_track_b_local_review_final.ipynb",
+      "sha256": "e8662bbb458973348149f36a5dda80b48ab20fa002fc69e64c5d6e0e7441268c"
+    },
+    {
+      "path": "control_a_v2_plus_track_b_local_review_pending_weight.ipynb",
+      "sha256": "a16afc527e0fca3a2f6ffe699593783bbef9617e037930043e499e7afb2ac188"
+    },
+    {
+      "path": "control_a_v2_plus_track_b_local_review_pending_weight_v2.ipynb",
+      "sha256": "b8c63efe8af70f343913225073618f2869f132b041618b35c1b5d0ac05063134"
+    }
+  ],
+  "actions": {
+    "files_deleted": false,
+    "pushed": false,
+    "submitted": false,
+    "published": false
+  }
+}

@@ -1,0 +1,16 @@
+Single score-filtered Round 13 Kaggle registration read at 2026-08-04T02:12Z.
+The Kaggle CLI projection was exactly csv(ref,fileName,date,description,status).
+publicScore and privateScore were excluded at the CLI projection layer and were not displayed or recorded.
+No repeat competition-submission status or score polling follows this read.
+
+55225992 | 2026-08-04T01:45:05.423Z | SubmissionStatus.PENDING | submission.csv | ROUND13 CONTROL DRAW 1/2: independent hidden rerun of unchanged exact-BYOD V1 / scriptVersionId 338352660. No code or metadata change. Authorized 2026-08-04 mixed 3-shift+2-control batch; score readout deferred.
+55225995 | 2026-08-04T01:45:09.793Z | SubmissionStatus.PENDING | submission.csv | ROUND13 CONTROL DRAW 2/2: independent hidden rerun of unchanged exact-BYOD V1 / scriptVersionId 338352660. No code or metadata change. Authorized 2026-08-04 mixed 3-shift+2-control batch; score readout deferred.
+55226343 | 2026-08-04T02:02:04.903Z | SubmissionStatus.PENDING | submission.csv | ROUND13 NEG055 DRAW 1/3: independent a=-0.55,c1=0,c2=0 hidden rerun. Authorized 2026-08-04 mixed 3-shift+2-control batch; score readout deferred.
+55226345 | 2026-08-04T02:02:09.547Z | SubmissionStatus.PENDING | submission.csv | ROUND13 NEG055 DRAW 2/3: independent a=-0.55,c1=0,c2=0 hidden rerun. Authorized 2026-08-04 mixed 3-shift+2-control batch; score readout deferred.
+55226544 | 2026-08-04T02:12:05.530Z | SubmissionStatus.PENDING | submission.csv | ROUND13 NEG055 DRAW 3/3: independent a=-0.55,c1=0,c2=0 hidden rerun. Authorized 2026-08-04 mixed 3-shift+2-control batch; score readout deferred.
+
+Separate private authoring-page evidence, read only in a Codex-created background tab and then closed:
+jinzhouli/rogii-round13-neg055-draw-1-20260804 | Version 1 of 1 | edit/run/340028694
+jinzhouli/rogii-round13-neg055-draw-2-20260804 | Version 1 of 1 | edit/run/340028706
+jinzhouli/rogii-round13-neg055-draw-3-20260804 | Version 1 of 1 | edit/run/340030332
+The existing competition Submissions tab and the final-slot selection page were not opened or changed.

@@ -1,0 +1,203 @@
+{
+  "authorization": {
+    "composition": "four independent a=-0.55 runs plus one unchanged exact-BYOD control rerun",
+    "does_not_authorize": [
+      "quota probing",
+      "any later-day submission",
+      "final-slot selection",
+      "C-lockbox identity or label access",
+      "public upload or publication"
+    ],
+    "expires": "2026-07-31T23:59:59Z",
+    "scope": "exactly five Kaggle competition draws on 2026-07-31 UTC",
+    "source": "docs/HANDOFF_codex_round9_2026-07-31.md section 0 and the user's instruction to confirm submission without monitoring score completion"
+  },
+  "date_utc": "2026-07-31",
+  "draws": [
+    {
+      "actual_submit_sequence": 2,
+      "arm": "global shift a=-0.55",
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.05668883799989999,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 3 submissions remaining today",
+      "global_shift_ft": -0.55,
+      "independent_run": true,
+      "kernel_ref": "jinzhouli/rogii-global-shift-0-55-draw-1-20260731",
+      "kernel_version": 1,
+      "official_status": "COMPLETE",
+      "order": 1,
+      "private_score": null,
+      "public_score": 6.48,
+      "score_readout_deferred": false,
+      "script_version_id": 339205398,
+      "submission_confirmed": true,
+      "submission_id": 55128337,
+      "submit_message": "ROUND9 NEG055 DRAW 1/4: exact-BYOD base plus sole final vectorized global shift a=-0.55 ft on every row. Independent kernel V1; source 58 cells unchanged, metadata four fields preserved, cloud 14151/14151 rows moved exactly -0.55, runtime increment <2 min. Authorized 2026-07-31 batch; score readout and interpretation deferred.",
+      "submitted_at_utc": "2026-07-31T05:38:38.317Z"
+    },
+    {
+      "actual_submit_sequence": 3,
+      "arm": "global shift a=-0.55",
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.05390079299991157,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 2 submissions remaining today",
+      "global_shift_ft": -0.55,
+      "independent_run": true,
+      "kernel_ref": "jinzhouli/rogii-global-shift-0-55-draw-2-20260731",
+      "kernel_version": 1,
+      "official_status": "COMPLETE",
+      "order": 2,
+      "private_score": null,
+      "public_score": 6.503,
+      "score_readout_deferred": false,
+      "script_version_id": 339205409,
+      "submission_confirmed": true,
+      "submission_id": 55128338,
+      "submit_message": "ROUND9 NEG055 DRAW 2/4: exact-BYOD base plus sole final vectorized global shift a=-0.55 ft on every row. Independent kernel V1; source 58 cells unchanged, metadata four fields preserved, cloud 14151/14151 rows moved exactly -0.55, runtime increment <2 min. Authorized 2026-07-31 batch; score readout and interpretation deferred.",
+      "submitted_at_utc": "2026-07-31T05:38:42.953Z"
+    },
+    {
+      "actual_submit_sequence": 5,
+      "arm": "global shift a=-0.55",
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.05417075400009708,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 0 submissions remaining today",
+      "failed_authoring_ref": "jinzhouli/rogii-global-shift-neg055-draw-3-20260731",
+      "failed_authoring_summary": "Initial SaveKernel body reported the two-session GPU cap while returning process exit 0; after draw 1 completed, the title-derived retry returned HTTP 409. Read-only status found no runnable object, so a fresh title-matching private slug was used.",
+      "global_shift_ft": -0.55,
+      "independent_run": true,
+      "kernel_ref": "jinzhouli/rogii-round9-neg055-draw-3-retry-20260731",
+      "kernel_version": 1,
+      "official_status": "COMPLETE",
+      "order": 3,
+      "private_score": null,
+      "public_score": 6.538,
+      "score_readout_deferred": false,
+      "script_version_id": 339207765,
+      "submission_confirmed": true,
+      "submission_id": 55128511,
+      "submit_message": "ROUND9 NEG055 DRAW 3/4: exact-BYOD base plus sole final vectorized global shift a=-0.55 ft on every row. Third independent kernel V1; source 58 cells unchanged, metadata four fields preserved, cloud 14151/14151 rows moved exactly -0.55, runtime increment <2 min. Authorized 2026-07-31 batch; score readout and interpretation deferred.",
+      "submitted_at_utc": "2026-07-31T05:47:35.533Z"
+    },
+    {
+      "actual_submit_sequence": 4,
+      "arm": "global shift a=-0.55",
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.05214655400004631,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 1 submissions remaining today",
+      "failed_authoring_ref": "jinzhouli/rogii-global-shift-neg055-draw-4-20260731",
+      "failed_authoring_summary": "Initial SaveKernel body reported the two-session GPU cap while returning process exit 0; a fresh title-matching private slug was used after a GPU slot became available.",
+      "global_shift_ft": -0.55,
+      "independent_run": true,
+      "kernel_ref": "jinzhouli/rogii-round9-neg055-draw-4-retry-20260731",
+      "kernel_version": 1,
+      "official_status": "COMPLETE",
+      "order": 4,
+      "private_score": null,
+      "public_score": 6.475,
+      "score_readout_deferred": false,
+      "script_version_id": 339207802,
+      "submission_confirmed": true,
+      "submission_id": 55128470,
+      "submit_message": "ROUND9 NEG055 DRAW 4/4: exact-BYOD base plus sole final vectorized global shift a=-0.55 ft on every row. Fourth independent kernel V1; source 58 cells unchanged, metadata four fields preserved, cloud 14151/14151 rows moved exactly -0.55, runtime increment <2 min. Authorized 2026-07-31 batch; score readout and interpretation deferred.",
+      "submitted_at_utc": "2026-07-31T05:45:18.053Z"
+    },
+    {
+      "actual_submit_sequence": 1,
+      "arm": "exact-BYOD control unchanged",
+      "confirmation": "Kaggle CLI exit 0; response: 4 submissions remaining today",
+      "independent_hidden_rerun": true,
+      "kernel_ref": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+      "kernel_version": 1,
+      "official_status": "COMPLETE",
+      "order": 5,
+      "private_score": null,
+      "public_score": 6.474,
+      "score_readout_deferred": false,
+      "script_version_id": 338352660,
+      "submission_confirmed": true,
+      "submission_id": 55128083,
+      "submit_message": "ROUND9 CONTROL DRAW: independent hidden rerun of unchanged exact-BYOD V1 / scriptVersionId 338352660. No code or metadata change. Authorized 2026-07-31 five-draw batch; score readout and interpretation deferred.",
+      "submitted_at_utc": "2026-07-31T05:23:27.390Z"
+    }
+  ],
+  "final_slots_changed_on_kaggle": false,
+  "metadata_fidelity_fields": [
+    "docker_image",
+    "enable_gpu",
+    "dataset_sources",
+    "kernel_sources"
+  ],
+  "preflight_gate": {
+    "appended_cell_is_last": true,
+    "assignment_scope": "entire _p1_out['tvt'] column",
+    "carrier": "docs/control_runs/2026-07-30/p1_global_shift_a1/draw_1/kernel_upload_v1/rogii-p1-global-shift-a1-draw-1-20260730.ipynb",
+    "carrier_sha256": "32094b1df1342fe973b1c3e0f6610464e0d1324abe91ea8893f3285f159b195b",
+    "conclusion": "No well, MD, row-index, mask, join, or clip condition applies to the scalar shift; ||u||^2/n = 1 for u_i = 1.",
+    "confidence": ">0.999",
+    "falsifier": "The exact archived carrier SHA changes, source cells differ, or the final-cell AST is not full-array base plus one scalar.",
+    "mask_join_clip_calls": [],
+    "post_assignment_all_rows_assertion": "_p1_np.allclose(_p1_out_tvt - _p1_base_tvt, _p1_shift_ft, rtol=0.0, atol=1e-12)",
+    "source_cells_unchanged": true,
+    "status": "PASS",
+    "tvt_assignment_ast": "_p1_out['tvt'] = _p1_base_tvt + _p1_shift_ft"
+  },
+  "public_scores_recorded": true,
+  "score_dependent_work": "COMPLETED_2026-07-31T17:46Z_BY_CLAUDE",
+  "score_monitoring": false,
+  "score_readout": {
+    "all_five_complete": true,
+    "analysis": "docs/control_runs/2026-07-31/round9_score_readout_20260731.md",
+    "arm_means": {
+      "a=-0.55 (n=4)": 6.499,
+      "exact-BYOD control (this draw)": 6.474
+    },
+    "evidence": "docs/control_runs/2026-07-31/official_score_evidence_20260731.txt",
+    "final_slot_change": false,
+    "read_at_utc": "2026-07-31T17:46Z",
+    "source": "kaggle competitions submissions --csv (single read)"
+  },
+  "shift_notebook_sha256": [
+    "64d8015f1544399a713af3e825a5ab66cf7d2f15f26f394c2c687669d8b6d976"
+  ],
+  "single_post_batch_registration_read": {
+    "fields_read": [
+      "submission id",
+      "submitted time",
+      "description",
+      "status"
+    ],
+    "public_score_field_filtered_out": true,
+    "read_at_utc": "2026-07-31T05:48:16Z",
+    "repeat_polling": false
+  },
+  "submissions_confirmed": 5
+}

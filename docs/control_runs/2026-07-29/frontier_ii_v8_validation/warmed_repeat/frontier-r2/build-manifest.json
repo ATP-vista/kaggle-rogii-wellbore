@@ -1,0 +1,66 @@
+{
+  "slug": "jinzhouli/rogii-r4-wr-frontier-ii-r2-20260729",
+  "repeat": "r2",
+  "source_notebook": "docs/control_runs/2026-07-29/frontier_ii_v8_validation/source_exact_v8/rogii-public-score-frontier-ii-visuals-v8.ipynb",
+  "source_notebook_sha256": "3efeed099bf16126fbb3ec436f2c2c7c51c07165f0a21e39961661d6faa605c4",
+  "built_notebook_sha256": "cdd5ba40bf6bf8f0c569d5417761423eadf1eac1372755c5b252aa72ce7bcc46",
+  "source_code_sha256": "53f333924d817f6bf95e1aad18b93cf27b9a0b4393ca5f18ecfc9450d574d981",
+  "built_code_sha256": "d9838414bc64f2dd745e326abbf904bc171b332b96814b98251ca0fbf082b82c",
+  "code_diff": "docs/control_runs/2026-07-29/frontier_ii_v8_validation/warmed_repeat/frontier-r2/notebook_code.diff",
+  "code_diff_sha256": "0cda031dc13399e64596e955f3b16c4b0b1f293de6bf862bdceb1f0c10e6a7db",
+  "operational_loops": [
+    "selector",
+    "likpf"
+  ],
+  "control_report": "docs/control_runs/2026-07-28/v41_runtime_cut_round3/warmed-repeat/control-r2/kaggle_output_v1/round3_warmed_repeat_report.json",
+  "metadata_fidelity": {
+    "docker_image": "gcr.io/kaggle-images/python@sha256:c370a5ff133d162d17c2dca332b50f3e85c0b0ed1471ee18e98e3009eee80b08",
+    "enable_gpu": false,
+    "dataset_sources": [
+      "phongnguyn23021656/koolbox-offline",
+      "nina2025/rogii-03",
+      "thbdh5765/rogii-v10-fresh-artifacts",
+      "fleongg/rogii-claude-models-pub",
+      "needless090/rogii-tabicl-mirror",
+      "ravaghi/wellbore-geology-prediction-artifacts"
+    ],
+    "kernel_sources": [
+      "packagemanager/pm-125564438-at-07-07-2026-07-28-00"
+    ],
+    "competition_sources": [
+      "rogii-wellbore-geology-prediction"
+    ]
+  },
+  "changes": [
+    {
+      "cell": 2,
+      "change": "insert private warmed-repeat timer helper"
+    },
+    {
+      "cell": 1,
+      "change": "disable guarded overlap override for hidden-path timing"
+    },
+    {
+      "cell": 22,
+      "change": "disable selector same-well train-copy branch"
+    },
+    {
+      "cell": 46,
+      "change": "disable Gold same-well contact candidate"
+    },
+    {
+      "cell": 22,
+      "change": "repeat selector loop N=6; retain final pass output"
+    },
+    {
+      "cell": 36,
+      "change": "repeat learned likPF test loop N=6; train path unchanged"
+    },
+    {
+      "cell": 57,
+      "change": "append Round3 summary and expected private-run stop"
+    }
+  ],
+  "competition_submit_authorized": false,
+  "prediction_output_relevant": false
+}

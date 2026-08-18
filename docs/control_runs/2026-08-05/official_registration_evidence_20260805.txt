@@ -1,0 +1,25 @@
+Round 14 exact-BYOD control batch registration evidence.
+Five effective submit commands each included -f submission.csv and exited 0.
+The exact Kaggle response bodies, in effective draw order, were:
+
+draw 1: 4 submissions remaining today.
+draw 2: 3 submissions remaining today.
+draw 3: 2 submissions remaining today.
+draw 4: 1 submissions remaining today.
+draw 5: 0 submissions remaining today.
+
+Single score-filtered registration read at 2026-08-05T03:31Z.
+The Kaggle CLI projection was exactly csv(ref,fileName,date,description,status).
+publicScore and privateScore were excluded at the CLI projection layer and were not displayed or recorded.
+No repeat competition-submission status or score polling follows this read.
+
+55257069 | 2026-08-05T03:31:03.140Z | SubmissionStatus.PENDING | submission.csv | Round14 exact-BYOD control draw 5/5
+55257065 | 2026-08-05T03:30:58.600Z | SubmissionStatus.PENDING | submission.csv | Round14 exact-BYOD control draw 4/5
+55257063 | 2026-08-05T03:30:54.047Z | SubmissionStatus.PENDING | submission.csv | Round14 exact-BYOD control draw 3/5
+55257058 | 2026-08-05T03:30:40.833Z | SubmissionStatus.PENDING | submission.csv | Round14 exact-BYOD control draw 2/5
+55257055 | 2026-08-05T03:30:36.050Z | SubmissionStatus.PENDING | submission.csv | Round14 exact-BYOD control draw 1/5
+
+All five records reuse the immutable private authoring object:
+jinzhouli/rogii-arnav-control-byod-pin-20260728a | kernel version 1 | scriptVersionId 338352660 | authoring status COMPLETE
+The five distinct competition submission IDs are the evidence for five independent hidden reruns; they are not represented as five authoring versions.
+The final-slot selection page was not opened or changed.

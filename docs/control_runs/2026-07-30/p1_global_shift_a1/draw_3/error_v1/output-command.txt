@@ -1,0 +1,1 @@
+Kernel log downloaded to docs/control_runs/2026-07-30/p1_global_shift_a1/draw_3/error_v1/output/rogii-p1-global-shift-a1-draw-3-20260730.log 

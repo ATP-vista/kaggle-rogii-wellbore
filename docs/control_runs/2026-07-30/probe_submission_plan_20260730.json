@@ -1,0 +1,68 @@
+{
+  "authorization_source": "user message accompanying codex-clipboard-3ee49232-609a-4433-83ae-153ea010ade8.png",
+  "date_utc": "2026-07-30",
+  "draws": [
+    {
+      "arm": "P-1",
+      "independent_run": true,
+      "kernel": "jinzhouli/rogii-p1-global-shift-a1-draw-1-20260730",
+      "kernel_version": 1,
+      "script_version_id": 339069616,
+      "submission_id": 55110404,
+      "public_score": 6.713,
+      "order": 1
+    },
+    {
+      "arm": "P-1",
+      "independent_run": true,
+      "kernel": "jinzhouli/rogii-p1-global-shift-a1-draw-2-20260730",
+      "kernel_version": 1,
+      "script_version_id": 339069642,
+      "submission_id": 55110427,
+      "public_score": 6.632,
+      "order": 2
+    },
+    {
+      "arm": "P-1",
+      "independent_run": true,
+      "kernel": "jinzhouli/rogii-p1-global-shift-a1-draw-3-retry-20260730",
+      "kernel_version": 1,
+      "script_version_id": 339078747,
+      "submission_id": 55111370,
+      "public_score": 6.668,
+      "order": 3
+    },
+    {
+      "arm": "P-3",
+      "independent_run": true,
+      "kernel": "jinzhouli/rogii-p3-sp45-w000-retry-20260730",
+      "kernel_version": 1,
+      "script_version_id": 339079108,
+      "submission_id": 55111374,
+      "public_score": 6.553,
+      "order": 4
+    },
+    {
+      "arm": "exact-BYOD lottery fallback",
+      "independent_hidden_rerun": true,
+      "kernel": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+      "kernel_version": 1,
+      "script_version_id": 338352660,
+      "submission_id": 55110529,
+      "public_score": 6.454,
+      "order": 5,
+      "rationale": "docs/12 section 4 assigns otherwise unused quota to the best existing configuration"
+    }
+  ],
+  "p1_built_notebook_sha256": [
+    "32094b1df1342fe973b1c3e0f6610464e0d1324abe91ea8893f3285f159b195b",
+    "32094b1df1342fe973b1c3e0f6610464e0d1324abe91ea8893f3285f159b195b",
+    "32094b1df1342fe973b1c3e0f6610464e0d1324abe91ea8893f3285f159b195b"
+  ],
+  "p3_built_notebook_sha256": "a7809487913eb31ce2d4ad6e4f8e029fd35b518a5da80adbfc27970d6f2c192a",
+  "public_scores_recorded": true,
+  "pushed": true,
+  "score_dependent_work_deferred": false,
+  "score_monitoring": false,
+  "submissions_confirmed": 5
+}

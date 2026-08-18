@@ -1,0 +1,53 @@
+{
+  "a": -0.55,
+  "actual_submit_sequence": 3,
+  "arm": "global_shift_a=-0.55",
+  "authoring_status": "COMPLETE",
+  "c1": 0.0,
+  "c2": 0.0,
+  "canonical_carrier": "docs/control_runs/2026-07-31/global_shift_neg055/draw_1/kernel_upload_v1/rogii-global-shift-neg055-draw-1-20260731.ipynb",
+  "canonical_notebook_sha256": "64d8015f1544399a713af3e825a5ab66cf7d2f15f26f394c2c687669d8b6d976",
+  "changed_metadata_fields": [
+    "id",
+    "title",
+    "code_file"
+  ],
+  "cloud_public_sample_audit": {
+    "applied_rows": 14151,
+    "audit_path": "docs/control_runs/2026-08-04/shift_draws/draw_1/cloud_audit_v1.json",
+    "changed_rows": 14151,
+    "metadata_four_fields_equal": true,
+    "postprocessor_elapsed_seconds": 0.05428901400000541,
+    "source_cells_unchanged": true,
+    "status": "PASS",
+    "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+  },
+  "confirmation": "Kaggle CLI exit 0; response: 2 submissions remaining today",
+  "confidence": ">0.999",
+  "draw_within_arm": 1,
+  "falsifier": "Notebook bytes differ from the frozen cloud-audited shift carrier, a fidelity field differs, or Kaggle does not create a distinct private V1/scriptVersionId.",
+  "independent_kernel_ref": "jinzhouli/rogii-round13-neg055-draw-1-20260804",
+  "kernel_version": 1,
+  "metadata": "docs/control_runs/2026-08-04/shift_draws/draw_1/kernel_upload_v1/kernel-metadata.json",
+  "metadata_fidelity": {
+    "dataset_sources": true,
+    "docker_image": true,
+    "enable_gpu": true,
+    "kernel_sources": true
+  },
+  "metadata_sha256": "c8a65d73612401e05d1db7e79511a95b8c1dfd69fa864e41a8cd259964184894",
+  "notebook": "docs/control_runs/2026-08-04/shift_draws/draw_1/kernel_upload_v1/rogii-round13-neg055-draw-1-20260804.ipynb",
+  "notebook_bytes_equal_to_canonical": true,
+  "notebook_sha256": "64d8015f1544399a713af3e825a5ab66cf7d2f15f26f394c2c687669d8b6d976",
+  "private_score": null,
+  "public_score": 6.57,
+  "pushed": true,
+  "registration_status": "COMPLETE",
+  "round": 13,
+  "score_read_at_utc": "2026-08-04T14:45Z",
+  "score_readout_deferred": false,
+  "script_version_id": 340028694,
+  "submission_id": 55226343,
+  "submitted": true,
+  "submitted_at_utc": "2026-08-04T02:02:04.903Z"
+}

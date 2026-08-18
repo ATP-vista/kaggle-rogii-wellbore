@@ -1,0 +1,31 @@
+{
+  "CONTROL_WEIGHT": 0.88,
+  "TRACK_B_WEIGHT": 0.12,
+  "control_copy_sha256": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+  "control_sha256_before_blend": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+  "development_well_ids_sha256": "e7c6ed048b7f9e14f854c01bf978b8e7aee2bbc0673fbad448ac5e5d7d6463d0",
+  "expected_std_order_ft": 1.4,
+  "failed_wells": 0,
+  "global_u_source_sha256": "ade9624539535efbb5328c68fd447a2c6a45572e84d40d5d581f0a8a71ac8960",
+  "max": 1.9170249888666149,
+  "max_abs": 3.110117079168049,
+  "max_allowed_std_ft": 2.0,
+  "mean": 0.00547557809871997,
+  "min": -3.110117079168049,
+  "model_fallback_wells": 0,
+  "nonzero_rows": 14151,
+  "quantiles": {
+    "max": 1.9170249888666149,
+    "min": -3.110117079168049,
+    "q01": -3.050216908359289,
+    "q05": -1.8718113946843005,
+    "q25": -0.4233249489616355,
+    "q50": -0.04965751284362341,
+    "q75": 0.9079489728437693,
+    "q95": 1.6681577974422908,
+    "q99": 1.853516430610398
+  },
+  "rows": 14151,
+  "std": 1.0475654001545036,
+  "weight_derivation": "[\u81ea\u6d4b\u00b7\u672c\u8d26\u53f7 LB \u5b9e\u6d4b] sigma1=6.566; closed-form unscaled sigma2=11.503475941844014 gives w*=0.11984588478935536; user-directed deployment rounding fixes TRACK_B_WEIGHT=0.12."
+}

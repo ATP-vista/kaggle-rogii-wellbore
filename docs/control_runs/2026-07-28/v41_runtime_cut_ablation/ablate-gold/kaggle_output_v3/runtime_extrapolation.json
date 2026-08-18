@@ -1,0 +1,117 @@
+{
+  "F_seconds": 511.9102509770005,
+  "T_292_hours": 7.356207388103221,
+  "T_292_seconds": 26482.346597171596,
+  "T_total_3_seconds": 778.7298024789998,
+  "T_well_3_seconds": 266.8195515019993,
+  "c_seconds_per_well": 88.93985050066642,
+  "disabled_or_unused_per_well_reports": [
+    "optional_oracle_ladder_report (disabled by flag)",
+    "optional_selector_sensitivity_report (disabled by flag)",
+    "optional_heel_rule_report (disabled by flag)",
+    "fig_tracker_vs_truth demo (definition only; calls removed)"
+  ],
+  "gate_under_9h": true,
+  "measurement_scope": "single private run, 3 public sample wells",
+  "per_well_loop_events": [
+    {
+      "label": "legacy_offset_imputer_train_wells",
+      "scalable_with_hidden_wells": false,
+      "seconds": 20.050298274999932,
+      "wells": 773
+    },
+    {
+      "label": "legacy_dense_imputer_train_wells",
+      "scalable_with_hidden_wells": false,
+      "seconds": 12.366508866999993,
+      "wells": 773
+    },
+    {
+      "label": "ridge_savgol_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.02171190000012757,
+      "wells": 3
+    },
+    {
+      "label": "selector_pf_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 200.3612393689998,
+      "wells": 3
+    },
+    {
+      "label": "projection_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.05599948500002938,
+      "wells": 3
+    },
+    {
+      "label": "learned_plane_imputer_train_wells",
+      "scalable_with_hidden_wells": false,
+      "seconds": 10.856300984999962,
+      "wells": 773
+    },
+    {
+      "label": "learned_dense_imputer_train_wells",
+      "scalable_with_hidden_wells": false,
+      "seconds": 8.985450373000276,
+      "wells": 773
+    },
+    {
+      "label": "learned_likpf_parallel_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 56.64931385299997,
+      "wells": 3
+    },
+    {
+      "label": "learned_features_parallel_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 9.261626134999915,
+      "wells": 3
+    },
+    {
+      "label": "learned_savgol_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.007081110999934026,
+      "wells": 3
+    },
+    {
+      "label": "overlap_probe_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.02348729799996363,
+      "wells": 3
+    },
+    {
+      "label": "model_package_tcn_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.42348326299998007,
+      "wells": 3
+    },
+    {
+      "label": "model_package_savgol_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.007969892999881267,
+      "wells": 3
+    },
+    {
+      "label": "pf_branch_report_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.004444636999778595,
+      "wells": 3
+    },
+    {
+      "label": "dynq0261_applied_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.003194557999904646,
+      "wells": 1
+    }
+  ],
+  "runtime_anchor": {
+    "current_over_anchor_three_well_ratio": 0.9621003581379429,
+    "hidden_run_result": "COMPLETE, self-tested score 6.566",
+    "hidden_runtime_hours_approx": 6.6,
+    "name": "jinzhouli/rogii-public-6-451-control-notebook-20260725@v1",
+    "three_well_seconds": 809.406
+  },
+  "safety_factor_9h_over_T292": 1.2234565347566453,
+  "submission_sha256": "e74b406ff82733f18577bebee0da781046a15f7a5ff39e20af37527b4b03811c"
+}

@@ -1,0 +1,315 @@
+{
+  "all_six_present": false,
+  "c_lockbox_access": "none",
+  "competition_submission": "none",
+  "expected_run_count": 6,
+  "mount_failed_runs": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "mount_failures": [
+    {
+      "classification": "competition input mount absent",
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "enable_internet": false,
+      "included_in_k": false,
+      "is_private": true,
+      "metadata_fidelity": {
+        "cloud_resolved_docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "kernel_sources": [],
+        "upload_docker_image_field": null
+      },
+      "observed_train_wids": 0,
+      "run": 2
+    },
+    {
+      "classification": "competition input mount absent",
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "enable_internet": false,
+      "included_in_k": false,
+      "is_private": true,
+      "metadata_fidelity": {
+        "cloud_resolved_docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "kernel_sources": [],
+        "upload_docker_image_field": null
+      },
+      "observed_train_wids": 0,
+      "run": 3
+    },
+    {
+      "classification": "competition input mount absent",
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "enable_internet": false,
+      "included_in_k": false,
+      "is_private": true,
+      "metadata_fidelity": {
+        "cloud_resolved_docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "kernel_sources": [],
+        "upload_docker_image_field": null
+      },
+      "observed_train_wids": 0,
+      "run": 4
+    },
+    {
+      "classification": "competition input mount absent",
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "enable_internet": false,
+      "included_in_k": false,
+      "is_private": true,
+      "metadata_fidelity": {
+        "cloud_resolved_docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "kernel_sources": [],
+        "upload_docker_image_field": null
+      },
+      "observed_train_wids": 0,
+      "run": 5
+    }
+  ],
+  "runs": [
+    {
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "development_well_ids_sha256": "e7c6ed048b7f9e14f854c01bf978b8e7aee2bbc0673fbad448ac5e5d7d6463d0",
+      "development_wells": 593,
+      "duplicate_rows": 0,
+      "enable_internet": false,
+      "is_private": true,
+      "metadata_fidelity": {
+        "cloud_resolved_docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "kernel_sources": [],
+        "upload_docker_image_field": null
+      },
+      "nan_values": 0,
+      "parquet_bytes": 20359995,
+      "parquet_sha256": "244d9894de1b6348788bde5415c61ba4f4c8b2923e7ba58cabf1ec390f1d7939",
+      "rows": 2900305,
+      "run": 1,
+      "scores": {
+        "fold_scores": {
+          "catboost-1": [
+            12.960163345783789,
+            9.533510592443362,
+            12.39586025503341,
+            10.045885284129302,
+            10.344244226782271
+          ],
+          "catboost-2": [
+            13.013565276825345,
+            9.298407553059828,
+            12.723692565734922,
+            9.906364969938823,
+            10.5007427689641
+          ],
+          "lightgbm-1": [
+            13.87495995011062,
+            9.859633612154603,
+            12.86980896831332,
+            10.538202018962643,
+            10.42737091512676
+          ],
+          "lightgbm-2": [
+            13.223638694272658,
+            9.541681466979053,
+            12.471346269113345,
+            10.38058036084445,
+            10.16894650145214
+          ],
+          "lightgbm-3": [
+            13.296952516322982,
+            9.49011432141101,
+            12.663170054334385,
+            10.258006393262695,
+            10.081276905715066
+          ],
+          "ridge": [
+            13.017672209729861,
+            9.441954487240775,
+            12.578543522859329,
+            9.987028728288887,
+            10.258631807582365
+          ],
+          "ridge (pp)": [
+            11.07163644817154,
+            11.07163644817154,
+            11.07163644817154,
+            11.07163644817154,
+            11.07163644817154
+          ]
+        },
+        "nan_control_tvt": 0,
+        "nan_ytrue": 0,
+        "overall_scores": {
+          "catboost-1": 11.14004804415902,
+          "catboost-2": 11.191032228942968,
+          "lightgbm-1": 11.620735469293411,
+          "lightgbm-2": 11.24869047560793,
+          "lightgbm-3": 11.261892019173233,
+          "ridge": 11.152443586124285,
+          "ridge (pp)": 11.07163644817154
+        },
+        "pooled_rmse_recomputed": 11.071636429447109,
+        "rows": 2900305,
+        "wells": 593
+      },
+      "terminal_markers_in_order": true
+    },
+    {
+      "code_sha256": "2ed4f9063bb804cb805b02d28f1172b0779e942e2a57921640b5ff3735332f8e",
+      "development_well_ids_sha256": "e7c6ed048b7f9e14f854c01bf978b8e7aee2bbc0673fbad448ac5e5d7d6463d0",
+      "development_wells": 593,
+      "duplicate_rows": 0,
+      "enable_internet": false,
+      "is_private": true,
+      "metadata_fidelity": {
+        "cloud_resolved_docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+        "dataset_sources": [
+          "phongnguyn23021656/koolbox-offline",
+          "nina2025/rogii-03",
+          "pilkwang/rogii-model-package",
+          "thbdh5765/rogii-v10-fresh-artifacts",
+          "yuki16/rogii-model-package",
+          "fleongg/rogii-claude-models-pub",
+          "needless090/rogii-tabicl-mirror",
+          "ravaghi/wellbore-geology-prediction-artifacts"
+        ],
+        "enable_gpu": true,
+        "kernel_sources": [],
+        "upload_docker_image_field": null
+      },
+      "nan_values": 0,
+      "parquet_bytes": 20358277,
+      "parquet_sha256": "9e78d8fa35d559e865f6e72d80129ed360fdc13dfcc5dda2cc10df9bef493a26",
+      "rows": 2900305,
+      "run": 6,
+      "scores": {
+        "fold_scores": {
+          "catboost-1": [
+            13.009045579528106,
+            9.831190563754847,
+            12.833737677603747,
+            10.307717612973498,
+            10.814307133331909
+          ],
+          "catboost-2": [
+            12.874451297176895,
+            9.892821015422701,
+            12.702811507759053,
+            10.180833476580824,
+            10.800247073596923
+          ],
+          "lightgbm-1": [
+            13.620747556723506,
+            10.738117796113897,
+            13.164122894197552,
+            10.542114514228558,
+            10.947286835571294
+          ],
+          "lightgbm-2": [
+            13.391919958797704,
+            10.101443563816709,
+            12.732305473303285,
+            10.26474303958018,
+            10.449065320793228
+          ],
+          "lightgbm-3": [
+            13.2053720085801,
+            9.918760790557656,
+            12.853656684201171,
+            10.305744496686907,
+            10.40085322338907
+          ],
+          "ridge": [
+            13.007035979235768,
+            9.849503242091167,
+            12.786352066406197,
+            10.09807275162759,
+            10.622968191436847
+          ],
+          "ridge (pp)": [
+            11.294800698244735,
+            11.294800698244735,
+            11.294800698244735,
+            11.294800698244735,
+            11.294800698244735
+          ]
+        },
+        "nan_control_tvt": 0,
+        "nan_ytrue": 0,
+        "overall_scores": {
+          "catboost-1": 11.435649968246937,
+          "catboost-2": 11.360929157210487,
+          "lightgbm-1": 11.87579950197469,
+          "lightgbm-2": 11.472629484868083,
+          "lightgbm-3": 11.42308733696995,
+          "ridge": 11.354149286728607,
+          "ridge (pp)": 11.294800698244735
+        },
+        "pooled_rmse_recomputed": 11.294800675975631,
+        "rows": 2900305,
+        "wells": 593
+      },
+      "terminal_markers_in_order": true
+    }
+  ],
+  "status": "PASS",
+  "valid_downloaded_runs": [
+    1,
+    6
+  ]
+}

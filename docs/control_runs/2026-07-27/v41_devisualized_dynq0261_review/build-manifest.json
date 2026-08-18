@@ -1,0 +1,59 @@
+{
+  "label": "【我们的改动】去可视化审阅版",
+  "review_only": true,
+  "source_notebook": "docs/control_audit/2026-07-26/v41_prvsiyan/rogii-public-frontier-blend-research-visuals-v41.ipynb",
+  "source_sha256": "f7008bdbc77e7dd5e55967fe3c4a72ac70a49e6c8b7de2787b682475a08672af",
+  "derived_notebook": "docs/control_runs/2026-07-27/v41_devisualized_dynq0261_review/kernel_upload_v1/rogii-v41-devisualized-dynq0261-review.ipynb",
+  "derived_sha256": "b35245ed78b5b277a4859937e845c7dfd4678e1f188d88c6ec1c4f1898a69dcd",
+  "source_cells": 56,
+  "derived_cells_including_notice": 51,
+  "removed_cells": [
+    {
+      "raw_index": 29,
+      "source_sha256": "334a5a47ad750ddd001713a8640742b02f1f5e8659b546ec4833d5b526c98d85",
+      "characters": 3493,
+      "reason": "删除 fig_overview/fig_correlation/fig_drift_tail 三个纯绘图函数定义；不参与预测",
+      "label": "raw-cell-29 code def fig_overview(wid):"
+    },
+    {
+      "raw_index": 30,
+      "source_sha256": "a9d0989871be8a9981e3c1ecb566b8b81f83a20835fe858907803c00e5b32c2e",
+      "characters": 238,
+      "reason": "删除上述绘图函数的 DEMO 调用点",
+      "label": "raw-cell-30 code DEMO = \"00bbac68\" if (CFG.DATA/\"train\"/\"00bbac68__horizontal_well.csv\").exists() else _demo_well()"
+    },
+    {
+      "raw_index": 33,
+      "source_sha256": "ed85dcab051738630d68fc974d18d81cd961424cbeaa3dff899196842c76853b",
+      "characters": 58,
+      "reason": "删除 fig_tracker_vs_truth 的纯绘图调用点",
+      "label": "raw-cell-33 code if CFG.SHOW_FIGS and DEMO:"
+    },
+    {
+      "raw_index": 39,
+      "source_sha256": "6e7911f07c18ec0af9a8e2294ee85675c4141f64d35f40a057c4d23243a8a52d",
+      "characters": 702,
+      "reason": "删除 fig_results 定义及调用；仅显示固定 ablation 图",
+      "label": "raw-cell-39 code def fig_results():"
+    },
+    {
+      "raw_index": 51,
+      "source_sha256": "2503805529c758d097a161ff1e1783d6773b55136c2ab10c8220e8f9dd74a8ea",
+      "characters": 20200,
+      "reason": "删除 DYNQ0261 之后默认关闭的逐井 full-stack CV/report 循环，彻底消除误启风险",
+      "label": "raw-cell-51 code # Full-stack bimodal CV ablation. Read-only; never writes submission.csv."
+    },
+    {
+      "raw_index": 55,
+      "source_sha256": "790999014bcaece2f78baa306eaa6cc6ebd114ab0970f2cdf1e927aedbddc012",
+      "characters": 14989,
+      "reason": "删除 14989 字符逐井视觉 appendix；submission.csv 在此前已定稿",
+      "label": "raw-cell-55 code # Read-only GS1.30+DYNQ0261 hidden-shape-safe visual appendix."
+    }
+  ],
+  "diff_file": "docs/control_runs/2026-07-27/v41_devisualized_dynq0261_review/v41_devisualized_source.diff",
+  "diff_sha256": "334544813560662ab4380090321070d8205950a4e6523b0ad4d21fd88a558ab9",
+  "prediction_math_changed": false,
+  "competition_submitted": false,
+  "kernel_pushed": false
+}

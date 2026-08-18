@@ -1,0 +1,14 @@
+{
+  "changed_rows": 14151,
+  "elapsed_seconds": 0.052878220999900805,
+  "global_shift_ft": 1.0,
+  "max_abs_delta_ft": 1.0,
+  "output": "/kaggle/working/submission.csv",
+  "probe": "P-1",
+  "pushed": false,
+  "rows": 14151,
+  "sha256": "60013a74f2365839baaf09210a4476a820e9b6d11db3c32453a12ee8a839a6d0",
+  "source_submission": "/kaggle/working/submission_before_p1_global_shift.csv",
+  "status": "ok",
+  "submitted": false
+}

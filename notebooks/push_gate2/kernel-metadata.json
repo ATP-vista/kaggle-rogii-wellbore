@@ -1,0 +1,13 @@
+{
+  "id": "jinzhouli/rogii-submit-gate2",
+  "title": "rogii-submit-gate2",
+  "code_file": "submit_gate2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["jinzhouli/rogii-gate2-lgb-models"],
+  "competition_sources": ["rogii-wellbore-geology-prediction"],
+  "kernel_sources": []
+}

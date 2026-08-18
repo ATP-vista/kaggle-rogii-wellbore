@@ -1,0 +1,41 @@
+{
+  "bimodal_guard_enabled": false,
+  "bimodal_guard_low_trust_threshold": 0.25,
+  "bimodal_guard_requires_low_trust": false,
+  "bimodal_guard_wells": [],
+  "candidates_with_final_values": 14151,
+  "chosen_path": "/kaggle/working/submission_gold_prefix_balanced.csv",
+  "contact_override_enabled": false,
+  "elapsed_sec": 155.17900371551514,
+  "final_selection": "profile",
+  "profiles": {
+    "aggressive": {
+      "applied_wells": 3,
+      "file": "/kaggle/working/submission_gold_prefix_aggressive.csv",
+      "max_abs_move": 7.980167882965207,
+      "mean_abs_move": 2.35867524946806,
+      "rows": 14151,
+      "sha256": "d030ffc13a06b6f158e16af60b3ceb7642100c628a8ffb963109408d45077f36"
+    },
+    "balanced": {
+      "applied_wells": 0,
+      "file": "/kaggle/working/submission_gold_prefix_balanced.csv",
+      "max_abs_move": 0.0,
+      "mean_abs_move": 0.0,
+      "rows": 14151,
+      "sha256": "fe81fa3a368ce3a5eda9cc4775fd92d67b98e609cddbb5dd2432899bc87cd77c"
+    },
+    "conservative": {
+      "applied_wells": 2,
+      "file": "/kaggle/working/submission_gold_prefix_conservative.csv",
+      "max_abs_move": 2.522646564309956,
+      "mean_abs_move": 0.532788813960739,
+      "rows": 14151,
+      "sha256": "115f18260c7e7367e5342a2cac6ca1d9032231f481d719f570d9e9a552173173"
+    }
+  },
+  "selected_profile": "balanced",
+  "selected_sha256": "fe81fa3a368ce3a5eda9cc4775fd92d67b98e609cddbb5dd2432899bc87cd77c",
+  "self_verified_anchor_sha256": "fe81fa3a368ce3a5eda9cc4775fd92d67b98e609cddbb5dd2432899bc87cd77c",
+  "wells": 3
+}

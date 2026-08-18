@@ -1,0 +1,238 @@
+{
+  "arm_lock": {
+    "a": -0.55,
+    "c1": 0.0,
+    "c2": 0.0,
+    "new_parameters_or_shapes": false,
+    "status": "FROZEN_PURE_EXPLOITATION"
+  },
+  "authorization": {
+    "composition": "five independent code-identical a=-0.55, c1=0, c2=0 hidden reruns on five distinct private V1 kernels",
+    "does_not_authorize": [
+      "any later-day submission",
+      "quota probing",
+      "score monitoring or readout",
+      "final-slot page access or modification",
+      "C-lockbox identity or label access",
+      "public upload or publication"
+    ],
+    "expires": "2026-08-03T23:59:59Z",
+    "scope": "exactly the five Round 12 Kaggle competition draws defined by docs/HANDOFF_codex_round12_2026-08-03.md section 3",
+    "source": "Round 12 handoff plus the user's instruction to complete today's work"
+  },
+  "confidence": ">0.999 that all five authorized submissions entered the judging queue",
+  "date_utc": "2026-08-03",
+  "draws": [
+    {
+      "a": -0.55,
+      "actual_submit_sequence": 1,
+      "arm": "global shift a=-0.55 exploitation",
+      "authoring_kernel_status": "COMPLETE",
+      "c1": 0.0,
+      "c2": 0.0,
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.054653469999948356,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 4 submissions remaining today",
+      "independent_hidden_rerun": true,
+      "kernel_ref": "jinzhouli/rogii-round12-neg055-draw-1-20260803",
+      "kernel_version": 1,
+      "private_score": null,
+      "public_score": 6.484,
+      "registration_status": "COMPLETE",
+      "score_readout_deferred": false,
+      "script_version_id": 339804314,
+      "submission_confirmed": true,
+      "submission_id": 55201080,
+      "submitted_at_utc": "2026-08-03T03:17:46.283Z"
+    },
+    {
+      "a": -0.55,
+      "actual_submit_sequence": 2,
+      "arm": "global shift a=-0.55 exploitation",
+      "authoring_kernel_status": "COMPLETE",
+      "c1": 0.0,
+      "c2": 0.0,
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.04953187099999923,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 3 submissions remaining today",
+      "independent_hidden_rerun": true,
+      "kernel_ref": "jinzhouli/rogii-round12-neg055-draw-2-20260803",
+      "kernel_version": 1,
+      "private_score": null,
+      "public_score": 6.47,
+      "registration_status": "COMPLETE",
+      "score_readout_deferred": false,
+      "script_version_id": 339804327,
+      "submission_confirmed": true,
+      "submission_id": 55201084,
+      "submitted_at_utc": "2026-08-03T03:17:57.287Z"
+    },
+    {
+      "a": -0.55,
+      "actual_submit_sequence": 3,
+      "arm": "global shift a=-0.55 exploitation",
+      "authoring_kernel_status": "COMPLETE",
+      "c1": 0.0,
+      "c2": 0.0,
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.05650637500002631,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 2 submissions remaining today",
+      "independent_hidden_rerun": true,
+      "kernel_ref": "jinzhouli/rogii-round12-neg055-draw-3-20260803",
+      "kernel_version": 1,
+      "private_score": null,
+      "public_score": 6.491,
+      "registration_status": "COMPLETE",
+      "score_readout_deferred": false,
+      "script_version_id": 339806141,
+      "submission_confirmed": true,
+      "submission_id": 55201088,
+      "submitted_at_utc": "2026-08-03T03:18:07.583Z"
+    },
+    {
+      "a": -0.55,
+      "actual_submit_sequence": 4,
+      "arm": "global shift a=-0.55 exploitation",
+      "authoring_kernel_status": "COMPLETE",
+      "c1": 0.0,
+      "c2": 0.0,
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.06408081299991863,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 1 submissions remaining today",
+      "independent_hidden_rerun": true,
+      "kernel_ref": "jinzhouli/rogii-round12-neg055-draw-4-20260803",
+      "kernel_version": 1,
+      "private_score": null,
+      "public_score": 6.499,
+      "registration_status": "COMPLETE",
+      "score_readout_deferred": false,
+      "script_version_id": 339806142,
+      "submission_confirmed": true,
+      "submission_id": 55201093,
+      "submitted_at_utc": "2026-08-03T03:18:17.890Z"
+    },
+    {
+      "a": -0.55,
+      "actual_submit_sequence": 5,
+      "arm": "global shift a=-0.55 exploitation",
+      "authoring_kernel_status": "COMPLETE",
+      "c1": 0.0,
+      "c2": 0.0,
+      "cloud_public_sample_audit": {
+        "applied_rows": 14151,
+        "changed_rows": 14151,
+        "metadata_four_fields_equal": true,
+        "postprocessor_elapsed_seconds": 0.05188017800014677,
+        "source_cells_unchanged": true,
+        "status": "PASS",
+        "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+      },
+      "confirmation": "Kaggle CLI exit 0; response: 0 submissions remaining today",
+      "independent_hidden_rerun": true,
+      "kernel_ref": "jinzhouli/rogii-round12-neg055-draw-5-20260803",
+      "kernel_version": 1,
+      "private_score": null,
+      "public_score": 6.476,
+      "registration_status": "COMPLETE",
+      "score_readout_deferred": false,
+      "script_version_id": 339807975,
+      "submission_confirmed": true,
+      "submission_id": 55201097,
+      "submitted_at_utc": "2026-08-03T03:18:28.300Z"
+    }
+  ],
+  "endpoint_anomalies": [
+    "For each of the five new authoring kernels, exact versioned pull /1 returned one 403; status, output, and unversioned pull succeeded, so each was recorded as an endpoint-specific fault rather than an access block."
+  ],
+  "falsifier": "An official Kaggle record is absent, maps an id to a different kernel/version, or later marks one of the five objects rejected/error; no active read is authorized to test the latter condition.",
+  "final_slot_baseline": {
+    "selected_on_kaggle_before_round12": true,
+    "slot_a": "55151528 / 6.437 / a=-0.55",
+    "slot_b": "55056680 / 6.446 / exact-BYOD control",
+    "status": "UNTOUCHED"
+  },
+  "final_slots_changed_on_kaggle": false,
+  "local_preflight_anomalies": [
+    "Two initial local push invocations used a non-existent relative .venv path from the kernel subdirectories and exited 127 before any Kaggle request. The absolute project venv path was then used; no kernel version or submission was duplicated."
+  ],
+  "metadata_fidelity_fields": [
+    "docker_image",
+    "enable_gpu",
+    "dataset_sources",
+    "kernel_sources"
+  ],
+  "public_scores_recorded": true,
+  "score_dependent_work": "COMPLETED_2026-08-03T14:40Z_BY_CLAUDE",
+  "score_monitoring": false,
+  "score_readout": {
+    "analysis": "docs/control_runs/2026-08-03/round12_score_readout_20260803.md",
+    "evidence": "docs/control_runs/2026-08-03/official_score_evidence_20260803.txt",
+    "read_at_utc": "2026-08-03T14:40Z",
+    "round_best": 6.47,
+    "shift_arm_after": {
+      "mean": 6.493308,
+      "n": 13,
+      "sd": 0.028025
+    },
+    "slot_a_check": "6.470 > 6.437, so no swap. Final-slot page was NOT opened this round.",
+    "slot_a_current": 6.437,
+    "slot_a_replacement_needed": false
+  },
+  "single_post_batch_registration_read": {
+    "evidence": "docs/control_runs/2026-08-03/official_registration_evidence_20260803.txt",
+    "read_at_utc": "2026-08-03T03:18:45Z",
+    "records": 5,
+    "retained_fields": [
+      "ref",
+      "submitted time",
+      "status",
+      "URL/scriptVersionId",
+      "description"
+    ],
+    "score_fields_accessed": false,
+    "statuses_at_read": [
+      "PENDING",
+      "PENDING",
+      "PENDING",
+      "PENDING",
+      "PENDING"
+    ]
+  },
+  "submissions_confirmed": 5,
+  "tripwires": {
+    "bronze_line": 6.415,
+    "deadline_forecast_short_window": 6.40252965,
+    "forecast_delta_vs_6_4051": -0.00257035,
+    "reference_best": 6.437,
+    "tripwire_1_triggered": false,
+    "tripwire_2_triggered": false
+  }
+}

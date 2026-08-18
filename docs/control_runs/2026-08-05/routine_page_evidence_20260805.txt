@@ -1,0 +1,41 @@
+Round 14 routine page evidence, read 2026-08-05 UTC in Codex-created background Chrome tabs.
+All tabs listed below were closed after reading. The pre-existing competition Submissions tab was not used.
+
+evgendvorkin/rogii-physics-lb-7-872-v48
+  current page: Version 105 of 105
+  Best Score: 6.361 V59
+  current runtime: 14m 0s, GPU T4 x2
+  license: Apache 2.0
+  prior exact V59 hidden-compatibility evidence remains BLOCKED by q0522 target_well=00e12e8b, changed_rows=4301, rows=14151 and a manifest fixed to the three visible sample wells.
+
+taylorclark637/hellbore-v-6
+  current page: Version 48 of 48
+  Best Score: 394.379 V4
+  current runtime: 27s
+  license: Apache 2.0
+
+paulodmayra/rogii-geologia-v92-geographic-restoration
+  current page: Version 145 of 145
+  Best Score: 14.814 V76
+  current runtime: 8s
+  license: Apache 2.0
+
+anubhavtyagi1212/rogii-wellbore-prediction-challenge
+  current page: Version 95 of 95
+  Best Score: 1332.268 V9
+  current runtime: 1h 58m 49s
+  license: Apache 2.0
+
+yaroslavkholmirzayev/reproduce-strongest-reference-aeroridge-v34
+  current page: Version 25 of 25
+  Best Score: 6.511 V22
+  current runtime: 14m 10s, GPU T4 x2
+  license: Apache 2.0
+  exact input-page failure: one of eight inputs is displayed as [Private Dataset]
+  same-family page evidence: table of contents contains Codex Q0522 Consensus Gate and GS1.30 + Q0522 Full-Source Frontier
+
+Discussion recent-comments page and three current topics:
+  - Inference time inconsistency: participant report of about 1.0x/1.6x/1.8x timing swings; only participant speculation, no organizer answer.
+  - How should we choose the final two submissions: participant discussion of CV/public-LB divergence; no organizer rule or scoring clarification.
+  - Regarding the scoring time: participants restated the competition description's about-200-wells line; no new official runtime rule.
+No organizer rule change, official leak clarification, or new legality conclusion was present in the inspected recent topics.

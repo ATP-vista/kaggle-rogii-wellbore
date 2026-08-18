@@ -1,0 +1,162 @@
+{
+  "different_hidden_runs": true,
+  "different_script_versions": true,
+  "final_verification": {
+    "at_utc": "2026-08-05T12:31Z",
+    "closest_miss": "6.447 twice (55225992 on 08-04, 55257069 on 08-05) — 0.001 short of slot B",
+    "counter": "2/2",
+    "deadline_shown_on_page": "11 HOURS TO GO",
+    "evidence": "docs/control_runs/2026-08-05/final_slot_verification_20260805.png",
+    "method": "read-only check via logged-in browser; nothing modified",
+    "note": "Hedge selection and pure-top-2-by-public coincided exactly at the end, so the hedge cost nothing.",
+    "replacements_made_over_the_season": 0,
+    "selected": [
+      {
+        "public_score": 6.437,
+        "submission_id": 55151528
+      },
+      {
+        "public_score": 6.446,
+        "submission_id": 55056680
+      }
+    ],
+    "slots_are_global_top_two_by_public": true
+  },
+  "kaggle_default_behaviour": {
+    "implication_after_selection": "explicit selection overrides auto-selection, so the reverse risk now applies: a LATER better shift draw will NOT be picked up automatically and must be swapped in by hand.",
+    "implication_before_selection": "auto-selection is by best PUBLIC score, which would have put two shift-arm draws in both slots once a second draw beat 6.446 — silently destroying the two-arm hedge.",
+    "quote": "If less than 2 are selected, Kaggle will automatically select from your best scoring submissions.",
+    "source": "competition Submissions page header, read 2026-08-02T15:44Z",
+    "status": "RESOLVED_FROM_OFFICIAL_PAGE_TEXT"
+  },
+  "mapping_changed": false,
+  "mapping_reviewed_at_utc": "2026-08-04T14:45Z",
+  "migration_conflict_resolution": {
+    "confidence": 0.65,
+    "decision": "KEEP_SLOT_B_CONTROL_AS_HEDGE",
+    "falsifier": "Official private scores or an official assignment-unit statement identifies the migration regime and shows that two a=-0.55 slots dominate the one-shift/one-control hedge.",
+    "minimax_comparison": "Known endpoint regret is about 0.0188 if slot B remains control and public luck does not migrate, versus 0.029 if slot B switches to shift and the observed public ordering migrates. Keep control; confidence is limited because the mixture weight is unidentified.",
+    "no_public_migration_endpoint": {
+      "estimated_arm_advantage": 0.018805,
+      "fitted_control_rmse": 6.514007,
+      "fitted_shift_rmse": 6.495202
+    },
+    "previous_status": "PARTIALLY_SELF_RESOLVED_ON_SLOT_A",
+    "public_migration_endpoint": {
+      "counterfactual_public_loss": 0.029,
+      "counterfactual_second_shift": "55128470 / a=-0.55 / 6.475",
+      "preferred_slot_b": "55056680 / control / 6.446"
+    },
+    "reason": "The public/private assignment unit remains NOT ESTIMABLE. Keeping one a=-0.55 run and one control run hedges the two endpoint scenarios and preserves the preregistered public-score rule.",
+    "status": "RESOLVED_WITHOUT_RULE_CHANGE"
+  },
+  "note": "Local mapping and decision record only. No final-score selection UI was opened or changed.",
+  "open_conflict_for_2026-08-03": {
+    "decision": "keep the two-arm hedge: slot A = best public among shift-arm draws, slot B = frozen at the best control draw 55056680/6.446. Do NOT use global top-2-by-public.",
+    "rationale": "the shift is a +-0.02 RMSE bet on b transferring to private (~204 ranks at 8.8 teams per 0.001); split unit remains NOT ESTIMABLE; Kaggle scores both slots and takes the better one, so one draw per arm covers both branches. Pure-public break-even is lambda=0.241 and evidence points to lambda>0.241, so control 6.446 is also the better single slot-B pick on public terms.",
+    "status": "RESOLVED_BY_USER_2026-08-02"
+  },
+  "round11_scores": [
+    {
+      "arm": "S2 probe",
+      "public_score": 6.544,
+      "submission_id": 55175426
+    },
+    {
+      "arm": "S2 probe",
+      "public_score": 6.603,
+      "submission_id": 55175431
+    },
+    {
+      "arm": "S2 probe",
+      "public_score": 6.515,
+      "submission_id": 55175436
+    },
+    {
+      "arm": "global shift a=-0.55",
+      "public_score": 6.519,
+      "submission_id": 55175439
+    },
+    {
+      "arm": "global shift a=-0.55",
+      "public_score": 6.504,
+      "submission_id": 55175443
+    }
+  ],
+  "round13_scores": [
+    {
+      "arm": "exact-BYOD control",
+      "public_score": 6.447,
+      "submission_id": 55225992
+    },
+    {
+      "arm": "exact-BYOD control",
+      "public_score": 6.518,
+      "submission_id": 55225995
+    },
+    {
+      "arm": "global shift a=-0.55",
+      "public_score": 6.57,
+      "submission_id": 55226343
+    },
+    {
+      "arm": "global shift a=-0.55",
+      "public_score": 6.463,
+      "submission_id": 55226345
+    },
+    {
+      "arm": "global shift a=-0.55",
+      "public_score": 6.51,
+      "submission_id": 55226544
+    }
+  ],
+  "round13_slot_check": {
+    "control_best": 6.447,
+    "decision": "NO_CHANGE",
+    "final_slot_page_opened": false,
+    "shift_best": 6.463,
+    "slot_a": 6.437,
+    "slot_b": 6.446
+  },
+  "rule_changed": false,
+  "rule_preregistered_at_utc": "2026-07-30T11:43:00Z",
+  "selected_on_kaggle": true,
+  "selection_performed": {
+    "at_utc": "2026-08-02T15:47Z",
+    "by": "Claude, on explicit user authorization given 2026-08-02 (final-slot selection is outside the standing submission authorization and was granted separately)",
+    "evidence": "docs/control_runs/2026-08-02/final_slot_evidence/kaggle_final_slots_20260802.png",
+    "method": "logged-in browser via CDP; checkbox input[name=<submission_id>] on the competition Submissions page",
+    "selected": [
+      {
+        "arm": "a=-0.55 shift",
+        "public_score": 6.437,
+        "submission_id": 55151528
+      },
+      {
+        "arm": "exact-BYOD control",
+        "public_score": 6.446,
+        "submission_id": 55056680
+      }
+    ],
+    "verified": "counter showed 2/2; page reloaded and both boxes still checked server-side"
+  },
+  "slot_a": {
+    "arm": "global shift a=-0.55",
+    "hidden_run": "independent rerun submitted 2026-08-01T02:05:44.757Z",
+    "kernel_ref": "jinzhouli/rogii-global-shift-0-55-draw-2-20260731",
+    "kernel_version": 1,
+    "public_score": 6.437,
+    "script_version_id": 339205409,
+    "submission_id": 55151528
+  },
+  "slot_b": {
+    "arm": "exact-BYOD control a=0",
+    "hidden_run": "independent rerun submitted 2026-07-28T13:52:52.097Z",
+    "kernel_ref": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+    "kernel_version": 1,
+    "public_score": 6.446,
+    "script_version_id": 338352660,
+    "submission_id": 55056680
+  },
+  "trigger": "No Round 13 score improved its same-arm selected slot: shift best 6.463 > slot A 6.437 and control best 6.447 > slot B 6.446. The final-slot page was not opened or changed."
+}

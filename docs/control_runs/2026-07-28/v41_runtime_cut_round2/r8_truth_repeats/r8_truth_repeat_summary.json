@@ -1,0 +1,64 @@
+{
+  "all_outputs_same_code_and_image": true,
+  "comparison_target_0_042": 0.042,
+  "max_pairwise_abs_rmse_difference": 0.20414520077525822,
+  "median_pairwise_abs_rmse_difference": 0.12451878422902585,
+  "n_runs": 3,
+  "pairwise": [
+    {
+      "abs_rmse_to_truth_difference": 0.20414520077525822,
+      "prediction_rmse_between_runs": 0.3188983996698409,
+      "run_a": "kaggle_output_v1",
+      "run_b": "kaggle_output_v2"
+    },
+    {
+      "abs_rmse_to_truth_difference": 0.07962641654623237,
+      "prediction_rmse_between_runs": 0.20070402102505497,
+      "run_a": "kaggle_output_v1",
+      "run_b": "kaggle_output_v3"
+    },
+    {
+      "abs_rmse_to_truth_difference": 0.12451878422902585,
+      "prediction_rmse_between_runs": 0.24695576716863224,
+      "run_a": "kaggle_output_v2",
+      "run_b": "kaggle_output_v3"
+    }
+  ],
+  "pooled_rmse_to_truth_mean": 5.827257859540228,
+  "pooled_rmse_to_truth_sample_sd": 0.10289197963352902,
+  "range_width": 0.20414520077525822,
+  "rmse_to_truth_range": [
+    5.717703197872133,
+    5.921848398647391
+  ],
+  "runs": [
+    {
+      "path": "docs/control_runs/2026-07-28/v41_runtime_cut_ablation/ablate-gold/kaggle_output_v1/submission.csv",
+      "pooled_rmse_to_truth": 5.921848398647391,
+      "rows": 14151,
+      "run": "kaggle_output_v1"
+    },
+    {
+      "path": "docs/control_runs/2026-07-28/v41_runtime_cut_ablation/ablate-gold/kaggle_output_v2/submission.csv",
+      "pooled_rmse_to_truth": 5.717703197872133,
+      "rows": 14151,
+      "run": "kaggle_output_v2"
+    },
+    {
+      "path": "docs/control_runs/2026-07-28/v41_runtime_cut_ablation/ablate-gold/kaggle_output_v3/submission.csv",
+      "pooled_rmse_to_truth": 5.842221982101159,
+      "rows": 14151,
+      "run": "kaggle_output_v3"
+    }
+  ],
+  "sample_sd_chi_square_95_interval": [
+    0.053571559773203235,
+    0.6466487943929071
+  ],
+  "scope_limit": "only 3 train wells that duplicate the public sample; not a 773-well distribution",
+  "three_duplicate_train_wells": [
+    "000d7d20",
+    "00bbac68",
+    "00e12e8b"
+  ]
+}

@@ -1,0 +1,1 @@
+jinzhouli/rogii-p3-sp45-w000-20260730 has status "KernelWorkerStatus.ERROR"

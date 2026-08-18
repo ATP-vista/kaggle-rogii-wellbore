@@ -1,0 +1,89 @@
+{
+  "c_lockbox": {
+    "performance_numbers_computed_locally": false,
+    "status": "SEALED",
+    "wells": 180
+  },
+  "control": "arnavsalkade/rogii-public-6-451-base@v1",
+  "development_only": {
+    "duplicate_well_row_id": 0,
+    "nan_control_tvt": 0,
+    "nan_ytrue": 0,
+    "pooled_rmse": 10.68001833391309,
+    "rows": 2900305,
+    "wells": 593
+  },
+  "full_oof": {
+    "fold_scores_from_kaggle": {
+      "catboost-1": [
+        9.753873437023763,
+        10.80825460121818,
+        9.548317660363415,
+        11.543571870223156,
+        11.080745949815642
+      ],
+      "catboost-2": [
+        9.814318421591885,
+        10.772469416724975,
+        9.508063916486375,
+        11.449819616894976,
+        11.09863585812093
+      ],
+      "lightgbm-1": [
+        9.639739449993666,
+        11.204347916634662,
+        9.845405916451504,
+        11.674014896420868,
+        11.31190591963693
+      ],
+      "lightgbm-2": [
+        9.46658313053839,
+        10.830967877928279,
+        9.541640850767845,
+        11.525874028041137,
+        10.903987053587308
+      ],
+      "lightgbm-3": [
+        9.440967372355802,
+        10.76979974969844,
+        9.539696510535858,
+        11.455079065826874,
+        11.005497850272551
+      ],
+      "ridge": [
+        9.497279619583988,
+        10.811786771017754,
+        9.383620523965778,
+        11.42772213662139,
+        10.822035548997539
+      ],
+      "ridge (pp)": [
+        10.372252680286161,
+        10.372252680286161,
+        10.372252680286161,
+        10.372252680286161,
+        10.372252680286161
+      ]
+    },
+    "local_performance_scan": "not performed; C rows were excluded at Arrow scan time",
+    "nan_control_tvt_from_kaggle_scores": 0,
+    "nan_ytrue_from_kaggle_scores": 0,
+    "overall_scores_from_kaggle": {
+      "catboost-1": 10.575040956891591,
+      "catboost-2": 10.555027391459404,
+      "lightgbm-1": 10.766785799946081,
+      "lightgbm-2": 10.485238926940431,
+      "lightgbm-3": 10.47332790043362,
+      "ridge": 10.419669100586482,
+      "ridge (pp)": 10.372252680286161
+    },
+    "pooled_rmse_from_kaggle_dump": 10.372239566515947,
+    "rows_from_parquet_metadata": 3783989,
+    "wells_from_kaggle_scores": 773
+  },
+  "public_page_score": 6.504,
+  "source_labels": [
+    "[\u516c\u5f00]",
+    "[\u81ea\u6d4b]"
+  ]
+}

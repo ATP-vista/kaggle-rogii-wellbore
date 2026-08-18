@@ -1,0 +1,1 @@
+Kernel log downloaded to docs/control_runs/2026-07-30/p3_sp45_w000/error_v1/output/rogii-p3-sp45-w000-20260730.log 

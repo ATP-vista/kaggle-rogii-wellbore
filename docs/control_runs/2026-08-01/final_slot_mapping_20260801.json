@@ -1,0 +1,53 @@
+{
+  "rule_preregistered_at_utc": "2026-07-30T11:43:00Z",
+  "mapping_updated_at_utc": "2026-08-01T11:58:00Z",
+  "rule_changed": false,
+  "mapping_changed": true,
+  "trigger": "Round 10 exploitation draw 55151528 scored 6.437, which enters the top two. The frozen rule ('update only when an actual score enters the top two') fires.",
+  "slot_a": {
+    "submission_id": 55151528,
+    "kernel_ref": "jinzhouli/rogii-global-shift-0-55-draw-2-20260731",
+    "kernel_version": 1,
+    "script_version_id": 339205409,
+    "public_score": 6.437,
+    "arm": "global shift a=-0.55",
+    "hidden_run": "independent rerun submitted 2026-08-01T02:05:44.757Z",
+    "previously": "55056680 / 6.446"
+  },
+  "slot_b": {
+    "submission_id": 55056680,
+    "kernel_ref": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+    "kernel_version": 1,
+    "script_version_id": 338352660,
+    "public_score": 6.446,
+    "arm": "exact-BYOD control a=0",
+    "hidden_run": "independent rerun submitted 2026-07-28T13:52:52.097Z",
+    "previously": "55110529 / 6.454"
+  },
+  "dropped_out": {
+    "submission_id": 55110529,
+    "public_score": 6.454
+  },
+  "different_hidden_runs": true,
+  "different_script_versions": true,
+  "selected_on_kaggle": false,
+  "leaderboard_context_at_update": {
+    "snapshot_utc": "2026-08-01T12:01:17Z",
+    "teams": 6034,
+    "gold": 5.648,
+    "silver": 6.379,
+    "bronze": 6.421,
+    "bronze_rank": 603,
+    "our_best": 6.437,
+    "our_rank": 727,
+    "gap_to_bronze_score": 0.016,
+    "gap_to_bronze_rank": 129
+  },
+  "open_conflict_for_2026-08-03": {
+    "summary": "Registered 2026-07-31: the frozen rule ranks by PUBLIC score, which may be the wrong objective if the public/private split is by well. Slot A now happens to land on the a=-0.55 arm, so the conflict self-resolves there; slot B is still a control draw and the conflict stands for it.",
+    "status": "PARTIALLY_SELF_RESOLVED_ON_SLOT_A",
+    "decision_owner": "user",
+    "decide_by": "2026-08-03 arm lock"
+  },
+  "note": "Mapping only. No final-score selection UI was opened or changed."
+}

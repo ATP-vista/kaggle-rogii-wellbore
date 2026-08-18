@@ -1,0 +1,28 @@
+# ── 白名单策略：默认忽略一切，只放行文档与源码 ──
+*
+!*/
+
+!*.md
+!*.py
+!*.json
+!*.ipynb
+!*.txt
+!*.toml
+!*.cfg
+!*.yml
+!*.yaml
+!.gitignore
+!LICENSE
+
+# ── 再排除重目录（竞赛数据派生物 / 本地环境）──
+# Kaggle 竞赛规则禁止转发竞赛数据；模型产物与云端 kernel 输出均由其派生
+data/
+models/
+submissions/
+**/kaggle_output_v1/
+**/cloud_source_v1/
+**/kernel_upload_v1/
+**/catboost_info/
+.venv/
+__pycache__/
+.DS_Store

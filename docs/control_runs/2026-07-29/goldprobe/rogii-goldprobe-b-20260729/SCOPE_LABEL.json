@@ -1,0 +1,18 @@
+{
+  "applies_recursively": true,
+  "artifact_bytes_rewritten": false,
+  "scope_labels": [
+    "C-CONTAMINATED",
+    "TRUTH-ACCESSIBLE",
+    "ARTIFACT-HOLDOUT-UNPROVEN",
+    "ARM-A SOURCE",
+    "PRE-BRANCH ONLY",
+    "MODEL-PATH-ONLY / DISJOINT-FROM-LB-PATH"
+  ],
+  "status": "EXPLORATORY",
+  "supersedes_interpretation_only": [
+    "c_lockbox_access: none",
+    "confirmatory",
+    "deployment-path"
+  ]
+}

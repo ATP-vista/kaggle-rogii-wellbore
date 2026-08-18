@@ -1,0 +1,31 @@
+{
+  "purpose": "Private exact-V8 validation only; no competition submission authorized",
+  "source_notebook": "docs/control_runs/2026-07-29/frontier_ii_v8_validation/source_exact_v8/rogii-public-score-frontier-ii-visuals-v8.ipynb",
+  "source_script_version_id": 338353575,
+  "source_notebook_sha256": "3efeed099bf16126fbb3ec436f2c2c7c51c07165f0a21e39961661d6faa605c4",
+  "upload_notebook": "docs/control_runs/2026-07-29/frontier_ii_v8_validation/private_exact_v8/kernel_upload_v1/rogii-frontier-ii-v8-fidelity-20260729a.ipynb",
+  "upload_notebook_sha256": "3efeed099bf16126fbb3ec436f2c2c7c51c07165f0a21e39961661d6faa605c4",
+  "notebook_diff": "byte-identical copy; filename only changed outside notebook bytes",
+  "metadata_fidelity": {
+    "docker_image": "gcr.io/kaggle-images/python@sha256:c370a5ff133d162d17c2dca332b50f3e85c0b0ed1471ee18e98e3009eee80b08",
+    "enable_gpu": false,
+    "dataset_sources": [
+      "phongnguyn23021656/koolbox-offline",
+      "nina2025/rogii-03",
+      "thbdh5765/rogii-v10-fresh-artifacts",
+      "fleongg/rogii-claude-models-pub",
+      "needless090/rogii-tabicl-mirror",
+      "ravaghi/wellbore-geology-prediction-artifacts"
+    ],
+    "kernel_sources": [
+      "packagemanager/pm-125564438-at-07-07-2026-07-28-00"
+    ]
+  },
+  "our_changes": [
+    "【我们的改动】new private id/title/code_file",
+    "【我们的改动】pin the exact historical default digest observed in V8 to prevent default-image drift",
+    "【我们的改动】private=true and zero-submit keywords"
+  ],
+  "competition_submit_authorized": false,
+  "c_lockbox_accessed": false
+}

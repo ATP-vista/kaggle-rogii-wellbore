@@ -1,0 +1,114 @@
+{
+  "appended_cells": 1,
+  "built_cells": 59,
+  "built_code_cells": 46,
+  "built_metadata": "docs/control_runs/2026-07-31/shape_probe_shells/s1_md_ramp/kernel_upload_v1/kernel-metadata.json",
+  "built_metadata_sha256": "fbec4b95dfbac8daf21afd4517ff74f61e471f4f458358803e972247b409673c",
+  "built_notebook": "docs/control_runs/2026-07-31/shape_probe_shells/s1_md_ramp/kernel_upload_v1/rogii-s1-md-ramp-shell-20260731.ipynb",
+  "built_notebook_sha256": "84635d595085666437a2db1d6748d92cbaa8442847825c8c19e3b6af9464f985",
+  "c": 1.0,
+  "confidence": ">0.999 for visible smoke-test invariants",
+  "estimated_runtime_increment": "<2 min; vectorized postprocessing and small per-well CSV reads",
+  "fail_closed_gates": {
+    "abs_dot_u_s2_s1_over_n_lt": null,
+    "abs_mean_u_lt": 1e-09,
+    "abs_rms_u_minus_1_lt": 1e-09,
+    "applied_rows_equals_submission_rows": true,
+    "finite_output": true,
+    "sample_row_count_and_id_order": true,
+    "truth_columns_read": []
+  },
+  "falsifier": "A hidden run fails any unit-RMS/centering/orthogonality, row-order, finite-value, all-row-application, or runtime gate.",
+  "kernel_version": null,
+  "metadata_fidelity": {
+    "dataset_sources": {
+      "built": [
+        "phongnguyn23021656/koolbox-offline",
+        "nina2025/rogii-03",
+        "pilkwang/rogii-model-package",
+        "thbdh5765/rogii-v10-fresh-artifacts",
+        "yuki16/rogii-model-package",
+        "fleongg/rogii-claude-models-pub",
+        "needless090/rogii-tabicl-mirror",
+        "ravaghi/wellbore-geology-prediction-artifacts"
+      ],
+      "equal": true,
+      "source": [
+        "phongnguyn23021656/koolbox-offline",
+        "nina2025/rogii-03",
+        "pilkwang/rogii-model-package",
+        "thbdh5765/rogii-v10-fresh-artifacts",
+        "yuki16/rogii-model-package",
+        "fleongg/rogii-claude-models-pub",
+        "needless090/rogii-tabicl-mirror",
+        "ravaghi/wellbore-geology-prediction-artifacts"
+      ]
+    },
+    "docker_image": {
+      "built": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+      "equal": true,
+      "source": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461"
+    },
+    "enable_gpu": {
+      "built": true,
+      "equal": true,
+      "source": true
+    },
+    "kernel_sources": {
+      "built": [],
+      "equal": true,
+      "source": []
+    }
+  },
+  "normalization_scope": "all submission rows inside the kernel",
+  "public_score": null,
+  "pushed": false,
+  "runtime_gate_seconds": 120.0,
+  "runtime_manifest_fields": {
+    "applied_rows": "computed and asserted equal to all submission rows",
+    "elapsed_seconds": "computed at runtime and must be <120",
+    "rms_u_raw": "computed on the hidden submission rows at runtime"
+  },
+  "script_version_id": null,
+  "shape": "S1_md_ramp",
+  "source_cells": 58,
+  "source_cells_unchanged": true,
+  "source_code_cells": 45,
+  "source_kernel_ref": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+  "source_kernel_version": 1,
+  "source_notebook": "docs/control_runs/2026-07-28/jinzhouli__rogii-arnav-control-byod-pin-20260728a/kernel_upload_v1/rogii-public-6-451-base.ipynb",
+  "source_notebook_sha256": "d3f8258e24effe67d29c5ea79b97ef6a981fda04c2e67cd33fd711d06688cb90",
+  "source_script_version_id": 338352660,
+  "submission_id": null,
+  "submitted": false,
+  "visible_smoke_test": {
+    "applied_rows": 14151,
+    "c": 1.0,
+    "changed_rows": 14150,
+    "delta_rms_ft": 1.0000000000000007,
+    "elapsed_seconds": 0.03942316584289074,
+    "mean_u": 0.0,
+    "output": "/private/var/folders/63/hd04z_fx2px_8skp4xf3nb_c0000gn/T/rogii-round9-smoke-dxjyi1ze/submission.csv",
+    "pushed": false,
+    "read_columns": [
+      "MD",
+      "TVT_input"
+    ],
+    "read_split": "test",
+    "rms_u": 1.0,
+    "rms_u_raw": 0.28873634044603474,
+    "rows": 14151,
+    "sha256": "9222f88f7d73ec31388e88003a6e752b7b47c06b6386f668f23fbff730e4a4e7",
+    "shape": "S1_md_ramp",
+    "source_submission": "/private/var/folders/63/hd04z_fx2px_8skp4xf3nb_c0000gn/T/rogii-round9-smoke-dxjyi1ze/submission_before_s1_shape.csv",
+    "status": "ok",
+    "submitted": false,
+    "truth_columns_read": [],
+    "well_rows": {
+      "000d7d20": 3836,
+      "00bbac68": 6014,
+      "00e12e8b": 4301
+    },
+    "wells": 3
+  }
+}

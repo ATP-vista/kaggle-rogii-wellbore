@@ -1,0 +1,108 @@
+{
+  "arnav_base_d_proxy_sigma1": 10.059772205180407,
+  "c_lockbox_access": "none; well universe came only from control_oof_arnav_dev593.parquet",
+  "deployment_scale_using_public_scores_6_439_and_13_190": {
+    "measured": {
+      "blended_rmse": 6.439,
+      "improvement_vs_base": 0.0,
+      "rho": 0.593518056698983,
+      "tamam_weight": 0.0
+    },
+    "rho_plus_0_10": {
+      "blended_rmse": 6.439,
+      "improvement_vs_base": 0.0,
+      "rho": 0.693518056698983,
+      "tamam_weight": 0.0
+    },
+    "rho_plus_0_15": {
+      "blended_rmse": 6.439,
+      "improvement_vs_base": 0.0,
+      "rho": 0.7435180566989831,
+      "tamam_weight": 0.0
+    }
+  },
+  "elapsed_seconds": 772.3368400000036,
+  "error_correlation_rho": 0.593518056698983,
+  "folds": [
+    {
+      "build_assets_seconds": 28.245776417199522,
+      "fit_wells": 474,
+      "fold": 0,
+      "predict_seconds": 112.19095737533644,
+      "rows": 589459,
+      "tamam_rmse": 14.220550374344922,
+      "total_seconds": 154.44071775022894,
+      "train_discriminator_seconds": 14.000234584324062,
+      "validation_wells": 119
+    },
+    {
+      "build_assets_seconds": 28.109277999959886,
+      "fit_wells": 474,
+      "fold": 1,
+      "predict_seconds": 112.62612750008702,
+      "rows": 580991,
+      "tamam_rmse": 14.032895299403062,
+      "total_seconds": 155.05854216683656,
+      "train_discriminator_seconds": 14.319301249925047,
+      "validation_wells": 119
+    },
+    {
+      "build_assets_seconds": 28.143893790896982,
+      "fit_wells": 474,
+      "fold": 2,
+      "predict_seconds": 111.24249154096469,
+      "rows": 572081,
+      "tamam_rmse": 12.72447278953188,
+      "total_seconds": 153.62557324999943,
+      "train_discriminator_seconds": 14.23543925024569,
+      "validation_wells": 119
+    },
+    {
+      "build_assets_seconds": 28.206398708280176,
+      "fit_wells": 475,
+      "fold": 3,
+      "predict_seconds": 112.43543841596693,
+      "rows": 565431,
+      "tamam_rmse": 12.512440112895007,
+      "total_seconds": 154.68060125038028,
+      "train_discriminator_seconds": 14.034880083054304,
+      "validation_wells": 118
+    },
+    {
+      "build_assets_seconds": 28.16939766705036,
+      "fit_wells": 475,
+      "fold": 4,
+      "predict_seconds": 111.63545458298177,
+      "rows": 564111,
+      "tamam_rmse": 12.196541091128916,
+      "total_seconds": 153.99461208377033,
+      "train_discriminator_seconds": 14.186297874897718,
+      "validation_wells": 118
+    }
+  ],
+  "proxy_scale_sensitivity": {
+    "measured": {
+      "blended_rmse": 9.842785975000844,
+      "improvement_vs_base": 0.21698623017956287,
+      "rho": 0.593518056698983,
+      "tamam_weight": 0.1917293295493891
+    },
+    "rho_plus_0_10": {
+      "blended_rmse": 10.012723702033236,
+      "improvement_vs_base": 0.04704850314717035,
+      "rho": 0.693518056698983,
+      "tamam_weight": 0.10188906137857849
+    },
+    "rho_plus_0_15": {
+      "blended_rmse": 10.055310652171402,
+      "improvement_vs_base": 0.004461553009004859,
+      "rho": 0.7435180566989831,
+      "tamam_weight": 0.03398262385782486
+    }
+  },
+  "rho_warning": "This rho is measured against the known-optimistic arnav base+d proxy, not the final 6.439 stack. Track B measured about 0.385 on this proxy but inferred about 0.48 on LB.",
+  "rows": 2872073,
+  "scope": "strict 5-fold well-level OOF on explicit arnav dev593 wells only",
+  "tamam_v4_proxy_sigma2": 13.176885020430037,
+  "wells": 593
+}

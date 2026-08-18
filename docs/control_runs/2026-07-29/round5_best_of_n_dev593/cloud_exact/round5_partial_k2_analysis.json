@@ -1,0 +1,42 @@
+{
+  "c1": {
+    "reason": "K=2 does not satisfy the preregistered K>=6 correlation design",
+    "status": "NOT_ESTIMABLE"
+  },
+  "c2_partial": {
+    "delta_average_vs_best_single": -0.021515125042624206,
+    "delta_average_vs_single_mean": -0.13309724830688552,
+    "single_rmse_best_oracle": 11.071636429447109,
+    "single_rmse_mean": 11.18321855271137,
+    "two_run_average": {
+      "rmse_full": 11.050121304404485,
+      "rmse_half_a": 11.230638932435886,
+      "rmse_half_b": 10.863503367050019
+    }
+  },
+  "c_lockbox_access": "none",
+  "competition_submission": "none",
+  "half_a_wells": 296,
+  "half_b_wells": 297,
+  "k": 2,
+  "runs": [
+    {
+      "rmse_full": 11.071636429447109,
+      "rmse_half_a": 11.283240223225905,
+      "rmse_half_b": 10.852256937222368,
+      "run": 1
+    },
+    {
+      "rmse_full": 11.294800675975631,
+      "rmse_half_a": 11.454725486096569,
+      "rmse_half_b": 11.129839900855998,
+      "run": 6
+    }
+  ],
+  "scope": "partial full-OOF result; only two valid runs because four new kernels lacked the competition input mount",
+  "split_seed": 20260729,
+  "valid_runs": [
+    1,
+    6
+  ]
+}

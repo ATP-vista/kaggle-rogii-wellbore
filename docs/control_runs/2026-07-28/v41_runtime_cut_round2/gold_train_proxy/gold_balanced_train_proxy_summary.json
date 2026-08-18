@@ -1,0 +1,10 @@
+{
+  "balanced_trigger_proxy_rate": 0.5769728331177232,
+  "balanced_trigger_proxy_wells": 446,
+  "candidate_scope": "poly U fits plus carry default; exact balanced thresholds and three-cut aggregation",
+  "eligible_wells": 773,
+  "exact_full_gold_replay": false,
+  "total_train_wells": 773,
+  "wilson_95_high": 0.611336022321955,
+  "wilson_95_low": 0.5418483591529815
+}

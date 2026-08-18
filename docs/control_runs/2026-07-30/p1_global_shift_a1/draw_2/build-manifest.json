@@ -1,0 +1,72 @@
+{
+  "appended_cells": 1,
+  "built_cells": 59,
+  "built_code_cells": 46,
+  "built_metadata": "docs/control_runs/2026-07-30/p1_global_shift_a1/draw_2/kernel_upload_v1/kernel-metadata.json",
+  "built_metadata_sha256": "71424205876b51bc7b51ac172a127cd5e991836e9aed25a220211c4f974c420b",
+  "built_notebook": "docs/control_runs/2026-07-30/p1_global_shift_a1/draw_2/kernel_upload_v1/rogii-p1-global-shift-a1-draw-2-20260730.ipynb",
+  "built_notebook_sha256": "32094b1df1342fe973b1c3e0f6610464e0d1324abe91ea8893f3285f159b195b",
+  "change_list": [
+    "append one fail-closed vectorized postprocessor cell",
+    "add +1.0 ft to every submission row"
+  ],
+  "draw": 2,
+  "estimated_runtime_increment": "<2 min; vectorized arithmetic only",
+  "global_shift_ft": 1.0,
+  "independent_kernel_id": "jinzhouli/rogii-p1-global-shift-a1-draw-2-20260730",
+  "kernel_version": 1,
+  "script_version_id": 339069642,
+  "metadata_fidelity": {
+    "dataset_sources": {
+      "built": [
+        "phongnguyn23021656/koolbox-offline",
+        "nina2025/rogii-03",
+        "pilkwang/rogii-model-package",
+        "thbdh5765/rogii-v10-fresh-artifacts",
+        "yuki16/rogii-model-package",
+        "fleongg/rogii-claude-models-pub",
+        "needless090/rogii-tabicl-mirror",
+        "ravaghi/wellbore-geology-prediction-artifacts"
+      ],
+      "equal": true,
+      "source": [
+        "phongnguyn23021656/koolbox-offline",
+        "nina2025/rogii-03",
+        "pilkwang/rogii-model-package",
+        "thbdh5765/rogii-v10-fresh-artifacts",
+        "yuki16/rogii-model-package",
+        "fleongg/rogii-claude-models-pub",
+        "needless090/rogii-tabicl-mirror",
+        "ravaghi/wellbore-geology-prediction-artifacts"
+      ]
+    },
+    "docker_image": {
+      "built": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+      "equal": true,
+      "source": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461"
+    },
+    "enable_gpu": {
+      "built": true,
+      "equal": true,
+      "source": true
+    },
+    "kernel_sources": {
+      "built": [],
+      "equal": true,
+      "source": []
+    }
+  },
+  "probe": "P-1",
+  "public_score": 6.632,
+  "pushed": true,
+  "runtime_gate_seconds": 120,
+  "source_cells": 58,
+  "source_cells_canonical_sha256": "40dfadcbc9c501cb2372a3b87080424fbe4ea593d63024a294c87e09f6374400",
+  "source_cells_unchanged": true,
+  "source_code_cells": 45,
+  "source_kernel_version": 338352660,
+  "source_notebook": "docs/control_runs/2026-07-28/jinzhouli__rogii-arnav-control-byod-pin-20260728a/kernel_upload_v1/rogii-public-6-451-base.ipynb",
+  "source_notebook_sha256": "d3f8258e24effe67d29c5ea79b97ef6a981fda04c2e67cd33fd711d06688cb90",
+  "submission_id": 55110427,
+  "submitted": true
+}

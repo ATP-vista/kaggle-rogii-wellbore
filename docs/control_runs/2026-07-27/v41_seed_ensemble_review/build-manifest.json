@@ -1,0 +1,15 @@
+{
+  "label": "OUR CHANGE - PF seed group mean",
+  "base_notebook": "docs/control_runs/2026-07-27/v41_devisualized_dynq0261_review/kernel_upload_v1/rogii-v41-devisualized-dynq0261-review.ipynb",
+  "base_notebook_sha256": "b35245ed78b5b277a4859937e845c7dfd4678e1f188d88c6ec1c4f1898a69dcd",
+  "candidate_notebook": "docs/control_runs/2026-07-27/v41_seed_ensemble_review/rogii-v41-seed-ensemble-review.ipynb",
+  "candidate_notebook_sha256": "c2e6ec608cb5f3ce3549674ba0bd91c607d6ea1c4cc3e3395994c53c127e8ed1",
+  "seed_bases": [
+    0,
+    128,
+    256
+  ],
+  "seeds_per_group": 128,
+  "runtime_decision": "BLOCKED: A1 measured F=499.828502s and base T_well,3=379.136696s; adding selector+learned lik-PF groups projects 3x128 to 16.181697h and 2x128 to 11.670794h, so neither satisfies the 9h or 2x-margin gate",
+  "push_or_submit": false
+}

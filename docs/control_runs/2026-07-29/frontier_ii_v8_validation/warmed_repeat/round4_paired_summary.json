@@ -1,0 +1,22 @@
+{
+  "acceptance_rule": "each frontier_ii_v8_m_seconds_per_well / control_m_seconds_per_well <= 1.0",
+  "repeat_1": {
+    "frontier_ii_v8_m_seconds_per_well": 71.75392163133331,
+    "control_m_seconds_per_well": 112.60952428000003,
+    "paired_ratio": 0.637192298698638,
+    "relative_reduction": 0.362807701301362,
+    "pass": true
+  },
+  "repeat_2": {
+    "frontier_ii_v8_m_seconds_per_well": 75.85017715133336,
+    "control_m_seconds_per_well": 116.83732951733334,
+    "paired_ratio": 0.6491947176872152,
+    "relative_reduction": 0.3508052823127848,
+    "pass": true
+  },
+  "overall_acceptance": "PASS",
+  "prediction_output_relevant": false,
+  "hidden_absolute_runtime_inference_authorized": false,
+  "competition_submit_authorized": false,
+  "c_lockbox_accessed": false
+}

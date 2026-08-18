@@ -1,0 +1,48 @@
+{
+  "provenance": {
+    "retrieved_date": "2026-07-28",
+    "source": "Kaggle logged-in page SDK kernelsService.listKernelVersions",
+    "kernel_id": 126680269,
+    "script_version_id": 337958590,
+    "viewer_url": "/code/prvsiyan/rogii-public-frontier-blend-research-visuals?scriptVersionId=337958590"
+  },
+  "version": {
+    "id": 200961307,
+    "version_number": 41,
+    "version_name": "CPU DYNQ0261 midpoint hedge",
+    "version_type": "batch",
+    "pinning_type": "unpinned"
+  },
+  "run": {
+    "id": 337958590,
+    "used_custom_docker_image": false,
+    "is_gpu_enabled": false,
+    "is_tpu_enabled": false,
+    "is_internet_enabled": false,
+    "accelerator_type": "none",
+    "run_time_seconds": 929.2310285,
+    "succeeded": true,
+    "docker_hub_url": "https://gcr.io/kaggle-images/python@sha256:dafd4ce5668bbf1ad422e4c109e0f18c9623c3a7c7f48b0235f13142755c40b9",
+    "docker_image_digest": "dafd4ce5668bbf1ad422e4c109e0f18c9623c3a7c7f48b0235f13142755c40b9",
+    "docker_image_id": "sha256:baf69fed26af6330ecb1c477f3aa0470f5d83a390ab86b63ac3239d5c153b624",
+    "docker_image_name": "gcr.io/kaggle-images/python@sha256:dafd4ce5668bbf1ad422e4c109e0f18c9623c3a7c7f48b0235f13142755c40b9"
+  },
+  "commit_settings": {
+    "is_internet_enabled": false,
+    "is_gpu_enabled": false,
+    "accelerator": "none",
+    "source_type": "notebook",
+    "language": "python",
+    "data_sources": [
+      "competitions/rogii-wellbore-geology-prediction",
+      "datasets/phongnguyn23021656/koolbox-offline",
+      "datasets/needless090/rogii-tabicl-mirror",
+      "datasets/thbdh5765/rogii-v10-fresh-artifacts",
+      "datasets/pilkwang/rogii-model-package",
+      "datasets/nina2025/rogii-03",
+      "datasets/ravaghi/wellbore-geology-prediction-artifacts",
+      "datasets/fleongg/rogii-claude-models-pub",
+      "notebooks/AmgedAlfaqih/7-091-public"
+    ]
+  }
+}

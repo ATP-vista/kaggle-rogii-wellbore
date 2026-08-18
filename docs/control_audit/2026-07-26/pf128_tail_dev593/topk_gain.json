@@ -1,0 +1,56 @@
+{
+  "base_rmse": 10.680018514244951,
+  "c_lockbox": "SEALED / not read / not scored",
+  "perfect_detection_truth_mean_oracle": {
+    "disaster_wells": 23,
+    "gain": 1.4884404860839275,
+    "rmse": 9.191578028161024
+  },
+  "precision": 0.3333333333333333,
+  "recall": 0.34782608695652173,
+  "scope": "arnav base+d proxy on authoritative dev593 only; not transferable to the 6.439/6.44 engine",
+  "selected_replacement_results": {
+    "cross_fitted_learned_constant": {
+      "gain": -0.18949421469276118,
+      "net_sse_improvement": -11843429.82078721,
+      "oracle": false,
+      "rmse": 10.869512728937712,
+      "selected_false_positive_sse_improvement": -5139761.619475465,
+      "selected_true_positive_sse_improvement": -6703668.201311745
+    },
+    "last_known_tvt_constant": {
+      "gain": -0.4811629429324995,
+      "net_sse_improvement": -30479816.85943475,
+      "oracle": false,
+      "rmse": 11.16118145717745,
+      "selected_false_positive_sse_improvement": -13544100.629678238,
+      "selected_true_positive_sse_improvement": -16935716.22975651
+    },
+    "public_prediction_mean_constant": {
+      "gain": -0.18685510690726126,
+      "net_sse_improvement": -11677054.791872978,
+      "oracle": false,
+      "rmse": 10.866873621152212,
+      "selected_false_positive_sse_improvement": -5148832.707443237,
+      "selected_true_positive_sse_improvement": -6528222.084429741
+    },
+    "public_prediction_median_constant": {
+      "gain": -0.22959488236666736,
+      "net_sse_improvement": -14376432.94189167,
+      "oracle": false,
+      "rmse": 10.909613396611618,
+      "selected_false_positive_sse_improvement": -5600921.111011505,
+      "selected_true_positive_sse_improvement": -8775511.830880165
+    },
+    "truth_mean_constant_ORACLE": {
+      "gain": 0.4356582566416769,
+      "net_sse_improvement": 26438826.63636017,
+      "oracle": true,
+      "rmse": 10.244360257603274,
+      "selected_false_positive_sse_improvement": -2966255.0876607895,
+      "selected_true_positive_sse_improvement": 29405081.724020958
+    }
+  },
+  "top_k": 24,
+  "true_positives": 8
+}

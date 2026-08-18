@@ -1,0 +1,141 @@
+{
+  "F_seconds": 525.889644561,
+  "T_292_hours": 6.040644159227317,
+  "T_292_seconds": 21746.318973218342,
+  "T_total_3_seconds": 743.907754102,
+  "T_well_3_seconds": 218.01810954100006,
+  "c_seconds_per_well": 72.67270318033336,
+  "disabled_or_unused_per_well_reports": [
+    "optional_oracle_ladder_report (disabled by flag)",
+    "optional_selector_sensitivity_report (disabled by flag)",
+    "optional_heel_rule_report (disabled by flag)",
+    "fig_tracker_vs_truth demo (definition only; calls removed)"
+  ],
+  "gate_under_9h": true,
+  "measurement_scope": "single private run, 3 public sample wells",
+  "per_well_loop_events": [
+    {
+      "label": "legacy_offset_imputer_train_wells",
+      "scalable_with_hidden_wells": false,
+      "seconds": 20.615185995999923,
+      "wells": 773
+    },
+    {
+      "label": "legacy_dense_imputer_train_wells",
+      "scalable_with_hidden_wells": false,
+      "seconds": 11.565011698000035,
+      "wells": 773
+    },
+    {
+      "label": "ridge_savgol_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.029644114000006994,
+      "wells": 3
+    },
+    {
+      "label": "selector_pf_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 1.1439999525464373e-06,
+      "wells": 3
+    },
+    {
+      "label": "projection_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.063281345000064,
+      "wells": 3
+    },
+    {
+      "label": "learned_plane_imputer_train_wells",
+      "scalable_with_hidden_wells": false,
+      "seconds": 12.633480961999908,
+      "wells": 773
+    },
+    {
+      "label": "learned_dense_imputer_train_wells",
+      "scalable_with_hidden_wells": false,
+      "seconds": 10.80980574199998,
+      "wells": 773
+    },
+    {
+      "label": "learned_likpf_parallel_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 54.94428731900007,
+      "wells": 3
+    },
+    {
+      "label": "learned_features_parallel_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 7.939308947999962,
+      "wells": 3
+    },
+    {
+      "label": "learned_savgol_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.006929029000048104,
+      "wells": 3
+    },
+    {
+      "label": "overlap_probe_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.025987852000071143,
+      "wells": 3
+    },
+    {
+      "label": "gold_calibration_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 154.4796279919999,
+      "wells": 3
+    },
+    {
+      "label": "gold_profile_output_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.027104714999950374,
+      "wells": 3
+    },
+    {
+      "label": "gold_profile_output_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.022253275000139183,
+      "wells": 3
+    },
+    {
+      "label": "gold_profile_output_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.022671833999993396,
+      "wells": 3
+    },
+    {
+      "label": "model_package_tcn_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.4481288960000711,
+      "wells": 3
+    },
+    {
+      "label": "model_package_savgol_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.008268530999885115,
+      "wells": 3
+    },
+    {
+      "label": "pf_branch_report_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 5.891999990126351e-06,
+      "wells": 0
+    },
+    {
+      "label": "dynq0261_applied_test_wells",
+      "scalable_with_hidden_wells": true,
+      "seconds": 0.0006086549999508861,
+      "wells": 0
+    }
+  ],
+  "runtime_anchor": {
+    "current_over_anchor_three_well_ratio": 0.919078625685997,
+    "hidden_run_result": "COMPLETE, self-tested score 6.566",
+    "hidden_runtime_hours_approx": 6.6,
+    "name": "jinzhouli/rogii-public-6-451-control-notebook-20260725@v1",
+    "three_well_seconds": 809.406
+  },
+  "safety_factor_9h_over_T292": 1.4899073282196489,
+  "submission_sha256": "fe81fa3a368ce3a5eda9cc4775fd92d67b98e609cddbb5dd2432899bc87cd77c"
+}

@@ -1,0 +1,167 @@
+{
+  "authorization": {
+    "scope": "five Kaggle competition draws on 2026-07-30 UTC",
+    "source": "user message accompanying codex-clipboard-3ee49232-609a-4433-83ae-153ea010ade8.png",
+    "interpretation": "P-1 x3, P-3 x1, and the otherwise-unused fifth slot as the exact-BYOD lottery fallback specified by docs/12 section 4"
+  },
+  "score_monitoring": false,
+  "score_dependent_analysis": "COMPLETED_2026-07-31_AFTER_USER_REPORTED_RESULTS_READY",
+  "score_readout_at_utc": "2026-07-31T02:43:12Z",
+  "draws": [
+    {
+      "order": 1,
+      "arm": "P-1 global shift a=+1.0",
+      "kernel_ref": "jinzhouli/rogii-p1-global-shift-a1-draw-1-20260730",
+      "kernel_version": 1,
+      "script_version_id": 339069616,
+      "independent_run": true,
+      "submit_message": "P-1 DRAW 1/3: exact-BYOD base plus sole final vectorized global shift a=+1.0 ft on every row. Independent kernel run; source 58 cells unchanged, metadata four fields preserved, local 14151/14151 rows moved exactly +1.0, runtime increment <2 min. Preregistered probe; score interpretation deferred.",
+      "submission_confirmed": true,
+      "submission_id": 55110404,
+      "submitted_at_utc": "2026-07-30T13:36:09.127Z",
+      "confirmation": "Kaggle CLI exit 0; response: 4 submissions remaining today",
+      "official_status": "COMPLETE",
+      "public_score": 6.713,
+      "running_account_min_after": 6.446
+    },
+    {
+      "order": 2,
+      "arm": "P-1 global shift a=+1.0",
+      "kernel_ref": "jinzhouli/rogii-p1-global-shift-a1-draw-2-20260730",
+      "kernel_version": 1,
+      "script_version_id": 339069642,
+      "independent_run": true,
+      "submit_message": "P-1 DRAW 2/3: exact-BYOD base plus sole final vectorized global shift a=+1.0 ft on every row. Independent kernel run; byte-identical notebook to P-1 draw 1 under a distinct kernel id, metadata four fields preserved. Preregistered probe; score interpretation deferred.",
+      "submission_confirmed": true,
+      "submission_id": 55110427,
+      "submitted_at_utc": "2026-07-30T13:37:06.510Z",
+      "confirmation": "Kaggle CLI exit 0; response: 3 submissions remaining today",
+      "official_status": "COMPLETE",
+      "public_score": 6.632,
+      "running_account_min_after": 6.446
+    },
+    {
+      "order": 3,
+      "arm": "P-1 global shift a=+1.0",
+      "kernel_ref": "jinzhouli/rogii-p1-global-shift-a1-draw-3-retry-20260730",
+      "kernel_version": 1,
+      "script_version_id": 339078747,
+      "independent_run": true,
+      "failed_authoring_ref": "jinzhouli/rogii-p1-global-shift-a1-draw-3-20260730",
+      "failed_authoring_versions": [
+        {
+          "version": 1,
+          "cause": "competition train mount empty; train_wids=0; KeyError wid"
+        },
+        {
+          "version": 2,
+          "cause": "competition train mount empty; train_wids=0; KeyError wid"
+        },
+        {
+          "version": 3,
+          "cause": "competition train mount empty; train_wids=0; KeyError wid"
+        },
+        {
+          "version": 4,
+          "cause": "competition train mount empty; train_wids=0; KeyError wid"
+        },
+        {
+          "version": 5,
+          "cause": "competition train mount empty; train_wids=0; KeyError wid"
+        }
+      ],
+      "submit_message": "P-1 DRAW 3/3: exact-BYOD base plus sole final vectorized global shift a=+1.0 ft on every row. Third independent kernel run; byte-identical P-1 code, metadata four fields preserved. Preregistered three-run mean probe; score interpretation deferred.",
+      "submission_confirmed": true,
+      "submission_id": 55111370,
+      "submitted_at_utc": "2026-07-30T14:13:51.857Z",
+      "confirmation": "Kaggle CLI exit 0; response: 1 submissions remaining today",
+      "official_status": "COMPLETE",
+      "public_score": 6.668,
+      "running_account_min_after": 6.446
+    },
+    {
+      "order": 4,
+      "arm": "P-3 SP45 blend weight 0.00",
+      "kernel_ref": "jinzhouli/rogii-p3-sp45-w000-retry-20260730",
+      "kernel_version": 1,
+      "script_version_id": 339079108,
+      "independent_run": true,
+      "failed_authoring_ref": "jinzhouli/rogii-p3-sp45-w000-20260730",
+      "failed_authoring_versions": [
+        {
+          "version": 1,
+          "cause": "competition train mount empty; train_wids=0; KeyError wid"
+        },
+        {
+          "version": 2,
+          "cause": "competition train mount empty; train_wids=0; KeyError wid"
+        }
+      ],
+      "submit_message": "P-3 SINGLE DRAW: exact-BYOD base with only SP45_BLEND_WEIGHT=0.00 and candidate weights including 0.00; all other cells and metadata four fields unchanged. This selects the learned trajectory before downstream guards. Preregistered high-risk probe; no intermediate-weight scan; score interpretation deferred.",
+      "submission_confirmed": true,
+      "submission_id": 55111374,
+      "submitted_at_utc": "2026-07-30T14:14:01.470Z",
+      "confirmation": "Kaggle CLI exit 0; response: 0 submissions remaining today",
+      "official_status": "COMPLETE",
+      "public_score": 6.553,
+      "running_account_min_after": 6.446
+    },
+    {
+      "order": 5,
+      "arm": "exact-BYOD lottery fallback",
+      "kernel_ref": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+      "kernel_version": 1,
+      "script_version_id": 338352660,
+      "independent_hidden_rerun": true,
+      "submit_message": "EXACT-BYOD LOTTERY FALLBACK: independent hidden rerun of unchanged kernel version 338352660. No code or metadata change. Uses the otherwise-unused fifth daily slot per docs/12 section 4; score interpretation and D-5 update deferred.",
+      "submission_confirmed": true,
+      "submission_id": 55110529,
+      "submitted_at_utc": "2026-07-30T13:41:39.853Z",
+      "confirmation": "Kaggle CLI exit 0; response: 2 submissions remaining today",
+      "official_status": "COMPLETE",
+      "public_score": 6.454,
+      "running_account_min_after": 6.446
+    }
+  ],
+  "frozen_criterion_results": {
+    "exact_byod_baseline_scores": [
+      6.524,
+      6.446,
+      6.565,
+      6.577,
+      6.503,
+      6.472,
+      6.56,
+      6.454
+    ],
+    "exact_byod_n": 8,
+    "exact_byod_mean": 6.512625,
+    "exact_byod_sample_sd": 0.051933852,
+    "p1_scores": [
+      6.713,
+      6.632,
+      6.668
+    ],
+    "p1_mean": 6.671,
+    "p1_sample_sd": 0.040583248,
+    "p1_delta_vs_baseline_mean": 0.158375,
+    "p1_inverted_bias_from_mean_mse": -0.543347313,
+    "p1_decision": "CLOSE_GLOBAL_SHIFT_LINE; DO_NOT_BUILD_OR_SUBMIT_P2",
+    "p3_score": 6.553,
+    "p3_delta_vs_baseline_mean": 0.040375,
+    "p3_delta_vs_account_best": 0.107,
+    "p3_band": "PARTIAL_MIGRATION_6.20_TO_6.60",
+    "p3_decision": "NO_INTERMEDIATE_WEIGHT_SCAN; CLOSE_W_SP45_LINE",
+    "d5_slot_a": {
+      "submission_id": 55056680,
+      "script_version_id": 338352660,
+      "public_score": 6.446
+    },
+    "d5_slot_b": {
+      "submission_id": 55110529,
+      "script_version_id": 338352660,
+      "public_score": 6.454
+    },
+    "final_slots_changed_on_kaggle": false
+  }
+}

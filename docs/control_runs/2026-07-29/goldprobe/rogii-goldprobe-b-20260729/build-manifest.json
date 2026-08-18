@@ -1,0 +1,27 @@
+{
+  "added_cells": [
+    "our-goldprobe-shadow-prologue",
+    "our-goldprobe-score-epilogue"
+  ],
+  "built_notebook_sha256": "07181160dbe7fbc002b8f598fe42e386f518aa9f07fc7a4891e2fa5f26dae35e",
+  "c_lockbox_access": "none",
+  "code_cells": 47,
+  "competition_submit_authorized": false,
+  "data_root_literals_redirected": 11,
+  "metadata_fidelity_fields_unchanged": [
+    "docker_image",
+    "enable_gpu",
+    "dataset_sources",
+    "kernel_sources",
+    "competition_sources",
+    "enable_internet",
+    "is_private",
+    "machine_shape"
+  ],
+  "n_eval_wells": 80,
+  "quota_probe": false,
+  "seed": 20260730,
+  "slug": "rogii-goldprobe-b-20260729",
+  "source_notebook": "docs/control_runs/2026-07-28/jinzhouli__rogii-arnav-control-byod-pin-20260728a/kernel_upload_v1/rogii-public-6-451-base.ipynb",
+  "source_notebook_sha256": "d3f8258e24effe67d29c5ea79b97ef6a981fda04c2e67cd33fd711d06688cb90"
+}

@@ -1,0 +1,157 @@
+{
+  "c_lockbox_access": "none",
+  "competition_submission": "none",
+  "components": {
+    "pf_ancc": {
+      "c1": {
+        "fisher_95_ci": [
+          -0.6472085811835475,
+          0.9038187488591075
+        ],
+        "n_run_pairs": 6,
+        "pearson_r": 0.34618746242409637,
+        "pearson_two_sided_p": 0.5014633559832753,
+        "rmse_full_sample_sd": 0.33286594463181607,
+        "rmse_half_a_sample_sd": 0.309105168668721,
+        "rmse_half_b_sample_sd": 0.4910239921406574
+      },
+      "c2": {
+        "all_six_mean_prediction_rmse": 13.366038199860785,
+        "delta_all_six_vs_best_single": -1.0363765783949557,
+        "delta_all_six_vs_single_mean": -1.3910791396807323,
+        "positive_vs_single_mean": true,
+        "single_rmse_best_oracle": 14.402414778255741,
+        "single_rmse_mean": 14.757117339541518,
+        "strict_positive_vs_best_single": true
+      },
+      "component": "pf_ancc"
+    },
+    "pf_z": {
+      "c1": {
+        "fisher_95_ci": [
+          0.26396794555941944,
+          0.9874773255536888
+        ],
+        "n_run_pairs": 6,
+        "pearson_r": 0.8857733892601296,
+        "pearson_two_sided_p": 0.018826379564830183,
+        "rmse_full_sample_sd": 0.2205048605793969,
+        "rmse_half_a_sample_sd": 0.19287374427504875,
+        "rmse_half_b_sample_sd": 0.2607857249721061
+      },
+      "c2": {
+        "all_six_mean_prediction_rmse": 16.772842787071713,
+        "delta_all_six_vs_best_single": -0.2826854022322287,
+        "delta_all_six_vs_single_mean": -0.5844820521948932,
+        "positive_vs_single_mean": true,
+        "single_rmse_best_oracle": 17.055528189303942,
+        "single_rmse_mean": 17.357324839266607,
+        "strict_positive_vs_best_single": true
+      },
+      "component": "pf_z"
+    }
+  },
+  "confidence_and_falsification": {
+    "falsified_by": "six valid full-path dev593 OOF runs giving materially different half-set correlation or averaging direction",
+    "measurement": "high for saved PF cloud bytes and fixed split",
+    "transfer": "limited because deterministic and learned full-path layers are absent"
+  },
+  "inputs": [
+    {
+      "path": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/private_pf_replays/run2/kaggle_output_v1/round5_c1_pf_predictions.parquet",
+      "run": 2,
+      "sha256": "866db1eb242848e0484764cdbeff9e1448bc696fe810c9f8dc82c9261ab857e5",
+      "summary": {
+        "c_lockbox_access": "none",
+        "competition_submit_authorized": false,
+        "development_wells": 593,
+        "elapsed_seconds": 256.0816423892975,
+        "pf_ancc_rmse_to_truth": 14.489986820429356,
+        "pf_z_rmse_to_truth": 17.2072876108154,
+        "rows": 2900305
+      }
+    },
+    {
+      "path": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/private_pf_replays/run3/kaggle_output_v1/round5_c1_pf_predictions.parquet",
+      "run": 3,
+      "sha256": "67b6c37ae5e8f543a95267c2a17c399cdfd7a9c821ec1984574bd8be64969eea",
+      "summary": {
+        "c_lockbox_access": "none",
+        "competition_submit_authorized": false,
+        "development_wells": 593,
+        "elapsed_seconds": 264.1022107601166,
+        "pf_ancc_rmse_to_truth": 14.834818116609615,
+        "pf_z_rmse_to_truth": 17.565315885705676,
+        "rows": 2900305
+      }
+    },
+    {
+      "path": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/private_pf_replays/run4/kaggle_output_v1/round5_c1_pf_predictions.parquet",
+      "run": 4,
+      "sha256": "db843294aec35e4c26a33fd17cd6ebcf15089d7f47605c217ba8a19ca5e5e2eb",
+      "summary": {
+        "c_lockbox_access": "none",
+        "competition_submit_authorized": false,
+        "development_wells": 593,
+        "elapsed_seconds": 397.436959028244,
+        "pf_ancc_rmse_to_truth": 14.57385285062424,
+        "pf_z_rmse_to_truth": 17.448462210867852,
+        "rows": 2900305
+      }
+    },
+    {
+      "path": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/private_pf_replays/run5/kaggle_output_v1/round5_c1_pf_predictions.parquet",
+      "run": 5,
+      "sha256": "ce309033a46f2ef68d4dd1b41856888614ee2f490f747edef2fb2f70db6f9da1",
+      "summary": {
+        "c_lockbox_access": "none",
+        "competition_submit_authorized": false,
+        "development_wells": 593,
+        "elapsed_seconds": 408.4725465774536,
+        "pf_ancc_rmse_to_truth": 14.402414778255741,
+        "pf_z_rmse_to_truth": 17.25161466119014,
+        "rows": 2900305
+      }
+    },
+    {
+      "path": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/private_pf_replays/run6/kaggle_output_v1/round5_c1_pf_predictions.parquet",
+      "run": 6,
+      "sha256": "8a92aa7e55787b7fce278f451c3624432110f6c79f88af906308935a0322151b",
+      "summary": {
+        "c_lockbox_access": "none",
+        "competition_submit_authorized": false,
+        "development_wells": 593,
+        "elapsed_seconds": 410.15222454071045,
+        "pf_ancc_rmse_to_truth": 14.95856633826476,
+        "pf_z_rmse_to_truth": 17.61574047771662,
+        "rows": 2900305
+      }
+    },
+    {
+      "path": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/private_pf_replays/run7/kaggle_output_v1/round5_c1_pf_predictions.parquet",
+      "run": 7,
+      "sha256": "0fcc03ade4262faf3c02bd881b3f320572d8bfad9c1bbd22ce65d486e3169fd6",
+      "summary": {
+        "c_lockbox_access": "none",
+        "competition_submit_authorized": false,
+        "development_wells": 593,
+        "elapsed_seconds": 391.92074060440063,
+        "pf_ancc_rmse_to_truth": 15.2830651330654,
+        "pf_z_rmse_to_truth": 17.055528189303942,
+        "rows": 2900305
+      }
+    }
+  ],
+  "rows": 2900305,
+  "scope": "six independent private Kaggle executions of the exact unseeded R8 run_pf_ancc/run_pf_z core on dev593; PF component only, not full-path C1",
+  "split": {
+    "half_a_rows": 1462203,
+    "half_a_well_ids_sha256": "7e6f211e01f026dec183c165713c606f3bb49fc4bee61a8a805f712884d118d5",
+    "half_a_wells": 296,
+    "half_b_rows": 1438102,
+    "half_b_well_ids_sha256": "1b3ce0d9a0d94600f906406f3c9b514dd65266cec54fe70bea0e5a8e4c35f6d2",
+    "half_b_wells": 297,
+    "seed": 20260729
+  },
+  "wells": 593
+}

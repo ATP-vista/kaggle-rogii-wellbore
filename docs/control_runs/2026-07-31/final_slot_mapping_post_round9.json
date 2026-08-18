@@ -1,0 +1,37 @@
+{
+  "rule_preregistered_at_utc": "2026-07-30T11:43:00Z",
+  "mapping_reviewed_at_utc": "2026-07-31T17:46:00Z",
+  "rule_changed": false,
+  "mapping_changed": false,
+  "reason": "Round 9 best public score was 6.474 (control 55128083); 6.475 for the best a=-0.55 draw. Neither enters the top two, so the frozen rule ('update only when an actual score enters the top two') does not fire.",
+  "slot_a": {
+    "submission_id": 55056680,
+    "kernel_ref": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+    "kernel_version": 1,
+    "script_version_id": 338352660,
+    "public_score": 6.446,
+    "arm": "exact-BYOD control a=0",
+    "hidden_run": "independent rerun submitted 2026-07-28T13:52:52.097Z"
+  },
+  "slot_b": {
+    "submission_id": 55110529,
+    "kernel_ref": "jinzhouli/rogii-arnav-control-byod-pin-20260728a",
+    "kernel_version": 1,
+    "script_version_id": 338352660,
+    "public_score": 6.454,
+    "arm": "exact-BYOD control a=0",
+    "hidden_run": "independent rerun submitted 2026-07-30T13:41:39.853Z"
+  },
+  "different_hidden_runs": true,
+  "selected_on_kaggle": false,
+  "open_conflict_for_2026-08-03": {
+    "summary": "The frozen rule ranks final slots by PUBLIC score. Round 9 established b_hat = -0.5129 (3.59 sigma), so the a=-0.55 arm has a lower expected mean than any control draw. Whether ranking by public score or by expected private is correct depends on the unresolved public/private split unit.",
+    "decomposition": "sigma_LB^2 = sigma_run^2 (transfers fully, same hidden run scores both halves) + sigma_subset^2 (public-subset sampling, does not transfer). Measured sigma_LB = 0.050257 cannot be decomposed without private scores.",
+    "if_row_split": "sigma_subset negligible over ~245k public rows; best-of-N on public transfers; keep the frozen public-score rule.",
+    "if_well_split": "~52 public wells; sigma_subset may dominate, so a low public score is largely public luck. Ranking by expected private would favour a=-0.55 draws over the current control-only pair.",
+    "status": "REGISTERED_NOT_RESOLVED",
+    "decision_owner": "user",
+    "decide_by": "2026-08-03 arm lock"
+  },
+  "note": "Mapping review only. No final-score selection UI was opened or changed."
+}

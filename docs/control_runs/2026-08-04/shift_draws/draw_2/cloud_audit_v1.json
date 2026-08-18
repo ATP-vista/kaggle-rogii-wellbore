@@ -1,0 +1,40 @@
+{
+  "applied_rows": 14151,
+  "before_sha256": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+  "changed_rows": 14151,
+  "cloud_kernel_ref": "jinzhouli/rogii-round13-neg055-draw-2-20260804",
+  "cloud_metadata_sha256": "5959041418dc0a0e3294282a66931b631aeb0c1f6d323fc5fe6c6e49faaf9904",
+  "cloud_notebook_sha256": "a98837022172616cdce70976aca41416ab0e9a3cf858a88ca72bcbed9237c300",
+  "cloud_title": "ROGII round13 neg055 draw 2 20260804",
+  "confidence": ">0.999",
+  "delta_rms_ft": 0.5499999999993079,
+  "deterministic_fingerprint_lines": [
+    ",{\"stream_name\":\"stdout\",\"time\":361.242587289,\"data\":\"Loaded lightgbm-1 with overall RMSE: 10.7668\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":367.496281792,\"data\":\"Loaded lightgbm-2 with overall RMSE: 10.4852\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":377.976163545,\"data\":\"Loaded lightgbm-3 with overall RMSE: 10.4733\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":385.995738507,\"data\":\"Loaded catboost-1 with overall RMSE: 10.5750\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":388.94977708,\"data\":\"Loaded catboost-2 with overall RMSE: 10.5550\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":392.116249234,\"data\":\"--- Fold 0 - root_mean_squared_error: 9.4973 - Time: 0.64 s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":392.962495111,\"data\":\"--- Fold 1 - root_mean_squared_error: 10.8118 - Time: 0.62 s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":393.830219156,\"data\":\"--- Fold 2 - root_mean_squared_error: 9.3836 - Time: 0.64 s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":394.690380094,\"data\":\"--- Fold 3 - root_mean_squared_error: 11.4277 - Time: 0.63 s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":395.374613422,\"data\":\"--- Fold 4 - root_mean_squared_error: 10.8220 - Time: 0.64 s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":395.374658889,\"data\":\"------ Overall root_mean_squared_error: 10.4197 - Mean root_mean_squared_error: 10.3885 \u00b1 0.8064 - Time: 6.29 s\\n\"}"
+  ],
+  "draw_dir": "docs/control_runs/2026-08-04/shift_draws/draw_2",
+  "falsifier": "Any exact source cell or fidelity field differs, output IDs/rows change, delta is not -0.55 on every row, or the runtime/log gate fails.",
+  "log_sha256": "25b5457d4ab8833ef069ce3a27f0058b7eba37695bd8cd7e59579566cff9ecff",
+  "max_delta_ft": -0.5499999999974534,
+  "metadata_fidelity": {
+    "dataset_sources": true,
+    "docker_image": true,
+    "enable_gpu": true,
+    "kernel_sources": true
+  },
+  "min_delta_ft": -0.5500000000010914,
+  "postprocessor_elapsed_seconds": 0.05229667300000074,
+  "rows": 14151,
+  "source_cells_unchanged": true,
+  "status": "PASS",
+  "submission_sha256": "a864d2567d97533602ad06c2572ad1ad7bcd55c61a3209521d18cea350980095"
+}

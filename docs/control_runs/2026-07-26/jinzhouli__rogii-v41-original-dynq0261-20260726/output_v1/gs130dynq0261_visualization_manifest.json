@@ -1,0 +1,40 @@
+{
+  "all_well_count": 3,
+  "branch_rows_displayed": 3,
+  "branch_rows_total": 3,
+  "displayed_wells": [
+    "00e12e8b",
+    "000d7d20",
+    "00bbac68"
+  ],
+  "figures": [
+    {
+      "bytes": 462336,
+      "name": "viz_01_gs130dynq0261_trajectory_atlas.png",
+      "sha256": "0f29dde89cae2f05fd047cc2612edc3a3f8858c496b893dad182ed9967fca1a7"
+    },
+    {
+      "bytes": 106465,
+      "name": "viz_02_gs130dynq0261_pf_uncertainty.png",
+      "sha256": "d04a9835af7e8f5f391d0f489cfa03555fe4e3be490f79bc0f822f828656ae81"
+    },
+    {
+      "bytes": 159960,
+      "name": "viz_03_gs130dynq0261_physical_geometry.png",
+      "sha256": "fe6062d5b226a818310bab048ec658cf5bf5e0f7cd9a5c98ce5b0588751721e2"
+    },
+    {
+      "bytes": 158672,
+      "name": "viz_04_gs130dynq0261_integrity_dashboard.png",
+      "sha256": "7e468c303f240c901b2fd05c4a0c68259ab57697b6bd7280392c60c2511a3fae"
+    }
+  ],
+  "hidden_shape_safe": true,
+  "label": "GS1.30+DYNQ0261",
+  "rows": 14151,
+  "scoring_code_cells": 48,
+  "submission_sha256_after_visuals": "3aa70259ad4c4064783c42893d94d3cbc82c1c1a07597edd480c51f647ab1d01",
+  "submission_sha256_before_visuals": "3aa70259ad4c4064783c42893d94d3cbc82c1c1a07597edd480c51f647ab1d01",
+  "submission_unchanged": true,
+  "verified_public_reference_score": 6.39
+}

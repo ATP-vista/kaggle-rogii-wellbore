@@ -1,0 +1,25 @@
+{
+  "experiment": "P0-d V41 DYN magnitude ablation",
+  "authorship": "Our ablation; not an original-author version",
+  "source": "prvsiyan/rogii-public-frontier-blend-research-visuals@V41",
+  "source_script_version_id": 337958590,
+  "source_notebook_sha256": "f7008bdbc77e7dd5e55967fe3c4a72ac70a49e6c8b7de2787b682475a08672af",
+  "source_extracted_code_sha256": "a5b416fdc9fdca491a633cb664e4840ddab01e3847f1e88a05da630aa7ea0848",
+  "ablation_notebook_sha256": "a7b0ce49c2bdb7da638608659c20b32c38c7a29c7d14f126bd4c52b2caa5a9a2",
+  "ablation_extracted_code_sha256": "45276f7c1761d6de4c848883b898a374742d0ded5ddc493b714a7e26c5f1f2f5",
+  "changed_notebook_cell_indices": [
+    48
+  ],
+  "changed_source_lines": 1,
+  "change": {
+    "from": "_DYN_EXTRA_MAGNITUDE_FT = 0.261",
+    "to": "_DYN_EXTRA_MAGNITUDE_FT = 0.0"
+  },
+  "all_other_notebook_cell_sources_equal": true,
+  "notebook_metadata_equal": true,
+  "execution_outputs_equal_before_push": true,
+  "is_private": true,
+  "enable_internet": false,
+  "enable_gpu": false,
+  "submitted_to_competition": false
+}

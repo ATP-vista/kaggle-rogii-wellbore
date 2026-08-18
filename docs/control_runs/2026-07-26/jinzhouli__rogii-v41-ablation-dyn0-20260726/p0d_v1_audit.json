@@ -1,0 +1,78 @@
+{
+  "ref": "jinzhouli/rogii-v41-ablation-dyn0-20260726",
+  "version": 1,
+  "status": "KernelWorkerStatus.COMPLETE",
+  "experiment": "P0-d V41 DYN magnitude ablation",
+  "authorship": "Our ablation; not an original-author version",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources_count": 7,
+  "kernel_sources": [
+    "AmgedAlfaqih/7-091-public"
+  ],
+  "source_v41_ipynb_sha256": "f7008bdbc77e7dd5e55967fe3c4a72ac70a49e6c8b7de2787b682475a08672af",
+  "ablation_uploaded_ipynb_sha256": "a7b0ce49c2bdb7da638608659c20b32c38c7a29c7d14f126bd4c52b2caa5a9a2",
+  "cloud_pulled_ipynb_sha256": "8cd39dca410c0ef176260d6d1d50630f1ead6804fef5eb74c0b431609cd4531d",
+  "source_v41_extracted_code_sha256": "a5b416fdc9fdca491a633cb664e4840ddab01e3847f1e88a05da630aa7ea0848",
+  "ablation_extracted_code_sha256": "45276f7c1761d6de4c848883b898a374742d0ded5ddc493b714a7e26c5f1f2f5",
+  "cloud_source_cells_equal_uploaded": true,
+  "cell_count": 56,
+  "code_cell_count": 48,
+  "changed_notebook_cell_indices": [
+    48
+  ],
+  "changed_source_lines": 1,
+  "change": {
+    "from": "_DYN_EXTRA_MAGNITUDE_FT = 0.261",
+    "to": "_DYN_EXTRA_MAGNITUDE_FT = 0.0"
+  },
+  "all_other_notebook_cell_sources_equal": true,
+  "notebook_metadata_equal": true,
+  "log_max_timestamp_seconds": 868.263739477,
+  "submission": {
+    "rows": 14151,
+    "columns": [
+      "id",
+      "tvt"
+    ],
+    "duplicate_id": 0,
+    "nan_tvt": 0,
+    "finite_tvt": true,
+    "id_order_matches_sample": true,
+    "sha256": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+    "named_output_byte_identical": true,
+    "byte_identical_to_own_before_dynamic": true,
+    "byte_identical_to_p0c_before_dynamic": true
+  },
+  "dynamic_transaction": {
+    "source_file_sha256": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+    "magnitude_ft": 0.0,
+    "applied_branch_count": 1,
+    "applied_well": "00e12e8b",
+    "reported_moved_rows": 4301,
+    "changed_rows": 0,
+    "unchanged_rows": 14151,
+    "non_branch_max_abs_move_ft": 0.0,
+    "visible_shape_constants_used": false
+  },
+  "p0c_vs_p0d": {
+    "p0c_submission_sha256": "3aa70259ad4c4064783c42893d94d3cbc82c1c1a07597edd480c51f647ab1d01",
+    "p0d_submission_sha256": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+    "changed_rows": 4301,
+    "absolute_delta_ft_min": 0.260999999998603,
+    "absolute_delta_ft_max": 0.261000000000422
+  },
+  "log_evidence": {
+    "projection": "projection applied to 3 wells",
+    "well_counts": "train wells: 773 | test wells: 3",
+    "guard": "GUARDED override done: overridden=3 skipped=0 (skipped = kept the blend)",
+    "pf_branch": "PF seed-branch hedge: {'applied': 1, 'skip_separation': 2}",
+    "traceback_count": 0,
+    "exception_count": 0,
+    "name_error_count": 0
+  },
+  "submitted_to_competition": false,
+  "published": false
+}

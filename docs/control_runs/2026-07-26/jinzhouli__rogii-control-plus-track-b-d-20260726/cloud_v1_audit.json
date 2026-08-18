@@ -1,0 +1,60 @@
+{
+  "checks": {
+    "cloud_cell_count_60": true,
+    "cloud_pull_has_no_execution_outputs": true,
+    "columns_exact": true,
+    "competition_submission_performed": false,
+    "control_copy_sha_matches_a_v2": true,
+    "control_weight_0_88": true,
+    "delta_stats_match_report": true,
+    "delta_std_guard_passed": true,
+    "duplicate_ids_zero": true,
+    "failed_wells_zero": true,
+    "fallback_wells_zero": true,
+    "finite_tvt": true,
+    "guard_overridden_3": true,
+    "guard_print_present": true,
+    "guard_skipped_0": true,
+    "id_order_matches_sample": true,
+    "kaggle_log_page_reports_success": true,
+    "local_cloud_cell_sources_equal": true,
+    "local_cloud_cell_types_equal": true,
+    "nan_tvt_zero": true,
+    "rows_match_sample": true,
+    "track_b_weight_0_12": true,
+    "well_report_fallback_zero": true,
+    "well_report_rows_3": true
+  },
+  "cloud_notebook_sha256": "1db06cbba86ecac9a95d9206e425eb4d77da9bdbd2956833ef57d158d49d3383",
+  "cloud_pull_execution_outputs": [],
+  "cloud_source_cells_equal_local": true,
+  "control_submission_sha256": "b192d3f348ae00680dc4df942b95cef5fd708c636a741f77dfb6b6e89b9ded4a",
+  "delta_mean_std_min_max": {
+    "max": 1.9170249888666149,
+    "mean": 0.005475578098722798,
+    "min": -3.11011707916623,
+    "std": 1.0475654001545116
+  },
+  "final_submission_sha256": "a62b20d078a059aac4ff0b063b7af8333cfc0afc217754078a3be21ab098faf3",
+  "guard_counts": {
+    "overridden": 3,
+    "skipped": 0
+  },
+  "kaggle_log_source": "authenticated Logs page read in full; review-critical lines saved in cloud_log_key_lines.txt",
+  "kernel_ref": "jinzhouli/rogii-control-plus-track-b-d-20260726",
+  "kernel_status": "COMPLETE",
+  "local_notebook_sha256": "c102e1366e30fdfd6fc116023db497c5d2b0147728f75043085572ca69029af5",
+  "notebook_version": 1,
+  "relevant_cloud_output_lines": [
+    "155 projection applied to 3 wells",
+    "160 train wells: 773 | test wells: 3",
+    "175 GUARDED override done: overridden=3 skipped=0 (skipped = kept the blend)",
+    "203 TRACK_B_DEPLOYMENT_WEIGHT: 0.12",
+    "204 CONTROL_DEPLOYMENT_WEIGHT: 0.88",
+    "207 CONTROL_TO_BLEND_DELTA_SUMMARY: {'mean': 0.00547557809871997, 'std': 1.0475654001545036, 'min': -3.110117079168049, 'max': 1.9170249888666149}",
+    "208 FINAL_HARD_CHECKS: {'rows': 14151, 'columns': ['id', 'tvt'], 'id_order_matches_sample': True, 'duplicate_ids': 0, 'nan_tvt': 0, 'finite_tvt': True, 'track_b_rows_covered': 14151, 'track_b_nonfinite': 0, 'failed_wells': 0}"
+  ],
+  "rows": 14151,
+  "source_label": "[\u81ea\u6d4b][\u79c1\u6709kernel v1\u8f93\u51fa\u5ba1\u8ba1]",
+  "submitted_to_competition": false
+}

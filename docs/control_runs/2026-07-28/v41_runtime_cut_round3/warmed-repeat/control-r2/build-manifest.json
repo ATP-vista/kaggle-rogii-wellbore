@@ -1,0 +1,64 @@
+{
+  "slug": "jinzhouli/rogii-r3-wr-control-r2-20260728",
+  "variant": "control",
+  "repeat": "r2",
+  "source_notebook": "docs/control_runs/2026-07-25/jinzhouli__rogii-public-6-451-control-20260725/kernel_upload_v2/rogii-public-6-451-base.ipynb",
+  "source_notebook_sha256": "d3f8258e24effe67d29c5ea79b97ef6a981fda04c2e67cd33fd711d06688cb90",
+  "built_notebook_sha256": "b2b6e937eb0df6cdccb673793dafc670de57ed5348d2f117c474f2ed887ef079",
+  "source_code_sha256": "26e5e0c1489da142eb874f817da6d4db9bbeb9ab2fb4750812b9df7de3f2e94d",
+  "built_code_sha256": "ac07e125349b316dbfdc9761e2e557c54ba1f1c18983d502c9e8be896bf713aa",
+  "loops": [
+    "selector",
+    "gold",
+    "likpf"
+  ],
+  "metadata_fidelity": {
+    "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+    "enable_gpu": true,
+    "dataset_sources": [
+      "phongnguyn23021656/koolbox-offline",
+      "nina2025/rogii-03",
+      "pilkwang/rogii-model-package",
+      "thbdh5765/rogii-v10-fresh-artifacts",
+      "yuki16/rogii-model-package",
+      "fleongg/rogii-claude-models-pub",
+      "needless090/rogii-tabicl-mirror",
+      "ravaghi/wellbore-geology-prediction-artifacts"
+    ],
+    "kernel_sources": []
+  },
+  "changes": [
+    {
+      "cell": 2,
+      "change": "insert private warmed-repeat timer helper"
+    },
+    {
+      "cell": 8,
+      "change": "disable guarded overlap override for hidden-path timing"
+    },
+    {
+      "cell": 28,
+      "change": "disable selector same-well train-copy branch"
+    },
+    {
+      "cell": 52,
+      "change": "disable Gold same-well contact candidate"
+    },
+    {
+      "cell": 28,
+      "change": "repeat selector loop N=6; retain final pass output"
+    },
+    {
+      "cell": 42,
+      "change": "repeat learned likPF test loop N=6; train path unchanged"
+    },
+    {
+      "cell": 52,
+      "change": "repeat Gold calibration loop N=6; retain final pass reports"
+    },
+    {
+      "cell": 59,
+      "change": "append Round3 summary and expected private-run stop"
+    }
+  ]
+}

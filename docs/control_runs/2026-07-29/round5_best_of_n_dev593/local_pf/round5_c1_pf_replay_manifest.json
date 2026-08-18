@@ -1,0 +1,29 @@
+{
+  "c_lockbox_access": "none",
+  "competition_submit_authorized": false,
+  "development_manifest": "data/processed/C_DEVELOPMENT_WELLS_593.json",
+  "development_well_ids_sha256": "e7c6ed048b7f9e14f854c01bf978b8e7aee2bbc0673fbad448ac5e5d7d6463d0",
+  "development_wells": 593,
+  "elapsed_seconds": 857.0620522499084,
+  "interpretation_limit": "PF-component proxy: the NumPy reference core clips at the public reference boundary and does not reproduce every notebook detail or every A1-noGold branch; it is not a hidden-LB submission",
+  "jobs": 12,
+  "n_particles": 500,
+  "output": "docs/control_runs/2026-07-29/round5_best_of_n_dev593/local_pf/round5_c1_dev593_pf_predictions.parquet",
+  "output_sha256": "09fefd9b451e7013263643342a424ec3df5f88771a7f7e14abe9b7acfe1db358",
+  "rows": 2900305,
+  "run_count": 6,
+  "run_seeds": [
+    2026072901,
+    2026072902,
+    2026072903,
+    2026072904,
+    2026072905,
+    2026072906
+  ],
+  "scope": "clean NumPy reproduction of the public U=TVT+Z PF core, using R8 run_pf_ancc motion/roughening parameters and explicit independent run seeds on authoritative dev593",
+  "source_cell_index": 15,
+  "source_notebook": "docs/control_audit/2026-07-25/private_kernel_control_oof_arnav/rogii-control-oof-arnav-private.ipynb",
+  "source_notebook_sha256": "07c6703cd35fd1cf78272b09d199741b9f823510612d5e6e52ce51b9a781b7df",
+  "source_pf_prefix_sha256": "d0a27b003a19676465d65636e42ec2590e8c001e91db16b0cec881569f122d04",
+  "well_seed_rule": "sha256(run_seed:well) first uint32 masked to signed int"
+}

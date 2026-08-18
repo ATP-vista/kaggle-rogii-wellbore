@@ -1,0 +1,96 @@
+{
+  "provenance": {
+    "retrieved_date": "2026-07-29",
+    "source": "Kaggle logged-in page SDK kernelsService.listKernelVersions",
+    "kernel_id": 126680965,
+    "script_version_id": 338353575,
+    "viewer_url": "/code/prvsiyan/rogii-public-score-frontier-ii-visuals?scriptVersionId=338353575"
+  },
+  "version": {
+    "id": 201288167,
+    "version_number": 8,
+    "version_name": "DYNQNEG1220 hidden-dynamic CPU frontier",
+    "version_type": "batch",
+    "pinning_type": "unpinned"
+  },
+  "run": {
+    "id": 338353575,
+    "used_custom_docker_image": false,
+    "is_gpu_enabled": false,
+    "is_tpu_enabled": false,
+    "is_internet_enabled": false,
+    "accelerator_type": "none",
+    "run_time_seconds": 500.8493253,
+    "succeeded": true,
+    "docker_hub_url": "https://gcr.io/kaggle-images/python@sha256:c370a5ff133d162d17c2dca332b50f3e85c0b0ed1471ee18e98e3009eee80b08",
+    "docker_image_digest": "c370a5ff133d162d17c2dca332b50f3e85c0b0ed1471ee18e98e3009eee80b08",
+    "docker_image_id": "sha256:2fcca70b576e40560bbe63611beb01e2967b97da1522c503f8994f1c93dad496",
+    "docker_image_name": "gcr.io/kaggle-images/python@sha256:c370a5ff133d162d17c2dca332b50f3e85c0b0ed1471ee18e98e3009eee80b08",
+    "output_size_bytes": 6931936
+  },
+  "commit_settings": {
+    "is_internet_enabled": false,
+    "is_gpu_enabled": false,
+    "accelerator": "none",
+    "source_type": "notebook",
+    "language": "python",
+    "data_sources": [
+      {
+        "source_id": 132265,
+        "source_type": "competition",
+        "dataset_id": null,
+        "databundle_version_id": 17009696,
+        "mount_slug": "competitions/rogii-wellbore-geology-prediction"
+      },
+      {
+        "source_id": 14001952,
+        "source_type": "datasetVersion",
+        "dataset_id": 8921727,
+        "databundle_version_id": null,
+        "mount_slug": "datasets/phongnguyn23021656/koolbox-offline"
+      },
+      {
+        "source_id": 16170053,
+        "source_type": "datasetVersion",
+        "dataset_id": 10367964,
+        "databundle_version_id": null,
+        "mount_slug": "datasets/needless090/rogii-tabicl-mirror"
+      },
+      {
+        "source_id": 16215026,
+        "source_type": "datasetVersion",
+        "dataset_id": 10396568,
+        "databundle_version_id": null,
+        "mount_slug": "datasets/thbdh5765/rogii-v10-fresh-artifacts"
+      },
+      {
+        "source_id": 16589367,
+        "source_type": "datasetVersion",
+        "dataset_id": 10361593,
+        "databundle_version_id": null,
+        "mount_slug": "datasets/nina2025/rogii-03"
+      },
+      {
+        "source_id": 16629729,
+        "source_type": "datasetVersion",
+        "dataset_id": 10389946,
+        "databundle_version_id": null,
+        "mount_slug": "datasets/ravaghi/wellbore-geology-prediction-artifacts"
+      },
+      {
+        "source_id": 16681285,
+        "source_type": "datasetVersion",
+        "dataset_id": 10678370,
+        "databundle_version_id": null,
+        "mount_slug": "datasets/fleongg/rogii-claude-models-pub"
+      },
+      {
+        "source_id": 333296065,
+        "source_type": "kernelVersion",
+        "dataset_id": null,
+        "databundle_version_id": null,
+        "mount_slug": "notebooks/packagemanager/pm-125564438-at-07-07-2026-07-28-00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "built_notebook_sha256": "3ba3be33888a0a5177e4807724d3a7df818f2dc2d13358ba3b9e4aebba3fd8ea",
+  "changes": [
+    {
+      "cell": 8,
+      "change": "select gold profile 'aggressive'"
+    }
+  ],
+  "code_cells": 45,
+  "custom_from": null,
+  "custom_overrides": null,
+  "gold_profile": "aggressive",
+  "metadata_fidelity_fields_unchanged": [
+    "docker_image",
+    "enable_gpu",
+    "dataset_sources",
+    "kernel_sources",
+    "competition_sources",
+    "enable_internet",
+    "is_private",
+    "machine_shape"
+  ],
+  "pushed": false,
+  "runtime_delta_expected": "none (all profiles already computed every run)",
+  "slug": "rogii-gold-aggressive-20260730",
+  "source_notebook_sha256": "d3f8258e24effe67d29c5ea79b97ef6a981fda04c2e67cd33fd711d06688cb90",
+  "submitted": false
+}
