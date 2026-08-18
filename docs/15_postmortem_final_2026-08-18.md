@@ -116,9 +116,9 @@ GR 变换（`GR' = a·GR + b`，逼模型看形状不看绝对值）、反向路
 
 **他自己也踩到了同一个陷阱，但选择相反**：
 
-> "Adding XY-neighbor information consistently improved local CV but hurt the public
-> leaderboard… None of these statistics explained the leaderboard degradation…
-> **I attribute the discrepancy to inconsistent labels and chose to trust the local CV**"
+他写道：XY 邻居特征稳定提升本地 CV 却拉低 public LB；他做了多项邻域质量统计去查原因，
+没有一项能解释这个背离。最后他把它归因于标签不一致，并且——用他自己的话说——
+**"chose to trust the local CV"**（Ruby, 1st Place Solution）。
 
 他的消融表把这件事量化到了极致：
 
